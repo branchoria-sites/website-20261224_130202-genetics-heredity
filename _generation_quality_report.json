@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-24T14:20:32.575534Z",
+  "generated_at_utc": "2026-12-24T19:44:41.704700Z",
   "report_schema_version": 1,
   "commerce_render_census": {
     "schema_version": 1,
@@ -73,9 +73,9 @@
     "total_attributed_conflict_sentences": 4,
     "total_sentences_below_floor": 40,
     "total_conflict_signals_below_floor": 0,
-    "total_markup_spans_removed": 5586,
-    "total_markup_chars_removed": 354047,
-    "total_surface_chars_removed": 535390,
+    "total_markup_spans_removed": 5628,
+    "total_markup_chars_removed": 354913,
+    "total_surface_chars_removed": 536237,
     "total_reference_block_sentences_removed": 143,
     "total_reference_block_source_labels_removed": 0,
     "total_source_labels_outside_conflict_sentences": 2,
@@ -109,7 +109,7 @@
     "measured_pages": 7,
     "total_commercial_units": 28,
     "unit_definition": "marked_elements",
-    "site_median_density_per_1k": 1.16,
+    "site_median_density_per_1k": 1.145,
     "site_relative_prong_status": "applied",
     "site_relative_prong_applied": true,
     "site_relative_prong_unavailable": false,
@@ -238,8 +238,8 @@
     "pages_needing_review": 0,
     "total_entity_encoded_liquid_hits": 0,
     "pages_hidden_from_navigation": 0,
-    "average_word_count": 3481,
-    "median_readability_grade": 79.76908333333334,
+    "average_word_count": 3520,
+    "median_readability_grade": 79.83160967116282,
     "pages_with_endnotes_heading": 7,
     "pages_with_structured_content_panels": 2,
     "total_content_enhancement_panels": 2,
@@ -293,11 +293,11 @@
       "basename": "Genetics_and_heredity_from_Mendel_b1954e",
       "title": "How heredity works from Mendel's peas to CRISPR",
       "permalink": "/genetics-and-heredity-from-mendel/",
-      "word_count": 4289,
+      "word_count": 4333,
       "word_count_source": "joined_page_body_lines_visible_text",
-      "word_count_input_sha256": "631c2824146d3500e2d8fbcdcbf7b37a418b77472d969bcd1f88ad85f1ea3732",
-      "char_count": 94712,
-      "readability_grade": 54.70312569832403,
+      "word_count_input_sha256": "4938034055b808ae9ad17542b8dc5c3a5d6a49bcea6db7c123c0982171b2ad6b",
+      "char_count": 94875,
+      "readability_grade": 54.76326199804923,
       "line_count": 160,
       "heading_count": 10,
       "h2_count": 10,
@@ -334,11 +334,11 @@
       "source_conflict_sentences_below_floor": 10,
       "source_conflict_conflict_signals_below_floor": 0,
       "source_labels_outside_conflict_sentences": 2,
-      "markup_spans_removed": 796,
-      "markup_chars_removed": 47236,
+      "markup_spans_removed": 802,
+      "markup_chars_removed": 47367,
       "source_conflict_uncertainty_marked_count": 0,
       "source_conflict_uncertainty_hedges_outside_count": 1,
-      "surface_chars_removed": 71612,
+      "surface_chars_removed": 71775,
       "reference_block_sentences_removed": 21,
       "reference_block_source_labels_removed": 0,
       "doi_destinations_checked": 0,
@@ -351,14 +351,14 @@
       "commercial_unit_role": "informational",
       "commercial_landing_marker": false,
       "commercial_unit_count": 4,
-      "commercial_unit_density_per_1k": 0.933,
-      "commercial_word_count": 4289,
+      "commercial_unit_density_per_1k": 0.923,
+      "commercial_word_count": 4333,
       "measurement": "measured_clear",
       "measurement_reason": "",
       "density_word_count_basis": {
         "field": "commercial_word_count",
         "source": "count_visible_words",
-        "raw_word_count": 4289
+        "raw_word_count": 4333
       },
       "density_unit_count_basis": {
         "field": "commercial_unit_count",
@@ -368,8 +368,8 @@
       "selected_youtube_video_count": 3,
       "selected_youtube_video_ids": [
         "6-imA51Qk0M",
-        "tMNxSgETeAY",
-        "lyoeohPoNH4"
+        "MdPh7dWcasc",
+        "2lxJzG3h7Cg"
       ],
       "selected_youtube_videos": [
         {
@@ -402,39 +402,8 @@
           "region_restricted_us_uk": false
         },
         {
-          "vid_id": "tMNxSgETeAY",
-          "title": "#genetics #inheritance #english",
-          "source_kind": "panel_main",
-          "origin": "public_youtube_search_fallback",
-          "selection_score": 2.4,
-          "selection_adjusted_score": 2.4,
-          "selection_score_breakdown": {
-            "source": 1.8,
-            "relevance": 3.6,
-            "relevance_floor": -3.45,
-            "popularity": 0.0,
-            "channel": 0.0,
-            "age": 0.0,
-            "duration": 0.0,
-            "language": 0.45,
-            "editorial_quality": 0.0,
-            "traction_floor": 0.0
-          },
-          "relevance_floor_flags": [
-            "partial_focus_title_match"
-          ],
-          "editorial_quality_flags": [],
-          "exact_focus_title_overlap": 1,
-          "exact_focus_token_count": 7,
-          "focus_overlap": 1,
-          "article_overlap": 11,
-          "fallback_reason": "",
-          "fallback_display_mode": "",
-          "region_restricted_us_uk": false
-        },
-        {
-          "vid_id": "lyoeohPoNH4",
-          "title": "Foundations of Genetics: From Mendel's Laws to CRISPR & DNA Profiling",
+          "vid_id": "MdPh7dWcasc",
+          "title": "Gregor Mendel Explained: How Pea Plants Revealed the Laws of Heredity",
           "source_kind": "panel_main",
           "origin": "public_youtube_search_fallback",
           "selection_score": 1.95,
@@ -458,7 +427,38 @@
           "exact_focus_title_overlap": 2,
           "exact_focus_token_count": 7,
           "focus_overlap": 2,
-          "article_overlap": 15,
+          "article_overlap": 11,
+          "fallback_reason": "",
+          "fallback_display_mode": "",
+          "region_restricted_us_uk": false
+        },
+        {
+          "vid_id": "2lxJzG3h7Cg",
+          "title": "\ud83e\uddec\ud83c\udf31 Mendelian Genetics | The Foundation of Modern Heredity \ud83d\udd2c\u26a1",
+          "source_kind": "panel_main",
+          "origin": "public_youtube_search_fallback",
+          "selection_score": 1.95,
+          "selection_adjusted_score": 1.95,
+          "selection_score_breakdown": {
+            "source": 1.8,
+            "relevance": 3.6,
+            "relevance_floor": -3.45,
+            "popularity": 0.0,
+            "channel": 0.0,
+            "age": 0.0,
+            "duration": 0.0,
+            "language": 0.0,
+            "editorial_quality": 0.0,
+            "traction_floor": 0.0
+          },
+          "relevance_floor_flags": [
+            "partial_focus_title_match"
+          ],
+          "editorial_quality_flags": [],
+          "exact_focus_title_overlap": 2,
+          "exact_focus_token_count": 7,
+          "focus_overlap": 2,
+          "article_overlap": 18,
           "fallback_reason": "",
           "fallback_display_mode": "",
           "region_restricted_us_uk": false
@@ -558,13 +558,13 @@
       },
       "citation_balance_grants_authority": false,
       "content_distinctiveness": {
-        "tokens": 5580,
-        "type_token_ratio": 0.205,
+        "tokens": 5619,
+        "type_token_ratio": 0.2036,
         "prose_sentences": 226,
         "distinct_prose_sentences": 222,
         "worst_repeated_sentence": "var markets    ebay au   campaign id   5339151051   domain label   ebay com au   label   australia   mkrid   705 53470 19255 0   tool id   10001   url template ",
         "worst_repeat_count": 1,
-        "repeated_span_token_share": 0.0195,
+        "repeated_span_token_share": 0.0194,
         "judged": true,
         "filler_suspect": false
       },
@@ -575,11 +575,11 @@
       "basename": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce",
       "title": "CRISPR gene editing: what it can and cannot settle",
       "permalink": "/crispr-gene-editing/",
-      "word_count": 3746,
+      "word_count": 3783,
       "word_count_source": "joined_page_body_lines_visible_text",
-      "word_count_input_sha256": "83b79e4de91a3f67a708fdea4ece2248f551b03c70302f7d86b39d70ada0a61c",
-      "char_count": 92287,
-      "readability_grade": 59.606146709773284,
+      "word_count_input_sha256": "9d225217342da1da94b352f29fb38b2120e0718179c897f3873470817d2b6dfb",
+      "char_count": 92371,
+      "readability_grade": 59.67231440263899,
       "line_count": 109,
       "heading_count": 8,
       "h2_count": 8,
@@ -616,11 +616,11 @@
       "source_conflict_sentences_below_floor": 6,
       "source_conflict_conflict_signals_below_floor": 0,
       "source_labels_outside_conflict_sentences": 0,
-      "markup_spans_removed": 768,
-      "markup_chars_removed": 48980,
+      "markup_spans_removed": 774,
+      "markup_chars_removed": 49093,
       "source_conflict_uncertainty_marked_count": 0,
       "source_conflict_uncertainty_hedges_outside_count": 1,
-      "surface_chars_removed": 74117,
+      "surface_chars_removed": 74201,
       "reference_block_sentences_removed": 25,
       "reference_block_source_labels_removed": 0,
       "doi_destinations_checked": 0,
@@ -633,14 +633,14 @@
       "commercial_unit_role": "informational",
       "commercial_landing_marker": false,
       "commercial_unit_count": 4,
-      "commercial_unit_density_per_1k": 1.068,
-      "commercial_word_count": 3746,
+      "commercial_unit_density_per_1k": 1.057,
+      "commercial_word_count": 3783,
       "measurement": "measured_clear",
       "measurement_reason": "",
       "density_word_count_basis": {
         "field": "commercial_word_count",
         "source": "count_visible_words",
-        "raw_word_count": 3746
+        "raw_word_count": 3783
       },
       "density_unit_count_basis": {
         "field": "commercial_unit_count",
@@ -650,8 +650,8 @@
       "selected_youtube_video_count": 3,
       "selected_youtube_video_ids": [
         "lyoeohPoNH4",
-        "6-imA51Qk0M",
-        "tMNxSgETeAY"
+        "a5-HKCKDVn8",
+        "6-imA51Qk0M"
       ],
       "selected_youtube_videos": [
         {
@@ -684,8 +684,8 @@
           "region_restricted_us_uk": false
         },
         {
-          "vid_id": "6-imA51Qk0M",
-          "title": "Gene Editing & The Future of Genetics | FULL DEBATE | Doha Debates",
+          "vid_id": "a5-HKCKDVn8",
+          "title": "\ud83e\uddec The Gene: From Mendel to CRISPR",
           "source_kind": "panel_main",
           "origin": "public_youtube_search_fallback",
           "selection_score": 5.4,
@@ -713,32 +713,30 @@
           "region_restricted_us_uk": false
         },
         {
-          "vid_id": "tMNxSgETeAY",
-          "title": "#genetics #inheritance #english",
+          "vid_id": "6-imA51Qk0M",
+          "title": "Gene Editing & The Future of Genetics | FULL DEBATE | Doha Debates",
           "source_kind": "panel_main",
           "origin": "public_youtube_search_fallback",
-          "selection_score": 2.4,
-          "selection_adjusted_score": 2.4,
+          "selection_score": 5.4,
+          "selection_adjusted_score": 5.4,
           "selection_score_breakdown": {
             "source": 1.8,
             "relevance": 3.6,
-            "relevance_floor": -3.45,
+            "relevance_floor": 0.0,
             "popularity": 0.0,
             "channel": 0.0,
             "age": 0.0,
             "duration": 0.0,
-            "language": 0.45,
+            "language": 0.0,
             "editorial_quality": 0.0,
             "traction_floor": 0.0
           },
-          "relevance_floor_flags": [
-            "partial_focus_title_match"
-          ],
+          "relevance_floor_flags": [],
           "editorial_quality_flags": [],
-          "exact_focus_title_overlap": 1,
+          "exact_focus_title_overlap": 3,
           "exact_focus_token_count": 11,
-          "focus_overlap": 1,
-          "article_overlap": 10,
+          "focus_overlap": 3,
+          "article_overlap": 8,
           "fallback_reason": "",
           "fallback_display_mode": "",
           "region_restricted_us_uk": false
@@ -826,13 +824,13 @@
       },
       "citation_balance_grants_authority": false,
       "content_distinctiveness": {
-        "tokens": 5065,
-        "type_token_ratio": 0.2071,
+        "tokens": 5106,
+        "type_token_ratio": 0.2049,
         "prose_sentences": 186,
         "distinct_prose_sentences": 179,
         "worst_repeated_sentence": "var markets    ebay au   campaign id   5339151051   domain label   ebay com au   label   australia   mkrid   705 53470 19255 0   tool id   10001   url template ",
         "worst_repeat_count": 1,
-        "repeated_span_token_share": 0.0215,
+        "repeated_span_token_share": 0.0213,
         "judged": true,
         "filler_suspect": false
       },
@@ -843,11 +841,11 @@
       "basename": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653",
       "title": "Check your understanding: genetics questions and explained answers",
       "permalink": "/self-test/",
-      "word_count": 2575,
+      "word_count": 2612,
       "word_count_source": "joined_page_body_lines_visible_text",
-      "word_count_input_sha256": "7927494f4ca2909dc180ffac41902d120635f1ccb77a32f6c86cce0f0098fc1b",
-      "char_count": 78874,
-      "readability_grade": 66.39062826980326,
+      "word_count_input_sha256": "ef1d275433d1fa5a2821051b1a77b8d53971cb2fafe762dc0a84a851fd0fdf47",
+      "char_count": 78958,
+      "readability_grade": 66.48200176218303,
       "line_count": 88,
       "heading_count": 7,
       "h2_count": 7,
@@ -884,11 +882,11 @@
       "source_conflict_sentences_below_floor": 7,
       "source_conflict_conflict_signals_below_floor": 0,
       "source_labels_outside_conflict_sentences": 0,
-      "markup_spans_removed": 650,
-      "markup_chars_removed": 43126,
+      "markup_spans_removed": 656,
+      "markup_chars_removed": 43239,
       "source_conflict_uncertainty_marked_count": 0,
       "source_conflict_uncertainty_hedges_outside_count": 0,
-      "surface_chars_removed": 66195,
+      "surface_chars_removed": 66279,
       "reference_block_sentences_removed": 16,
       "reference_block_source_labels_removed": 0,
       "doi_destinations_checked": 0,
@@ -901,14 +899,14 @@
       "commercial_unit_role": "informational",
       "commercial_landing_marker": false,
       "commercial_unit_count": 4,
-      "commercial_unit_density_per_1k": 1.553,
-      "commercial_word_count": 2575,
+      "commercial_unit_density_per_1k": 1.531,
+      "commercial_word_count": 2612,
       "measurement": "measured_clear",
       "measurement_reason": "",
       "density_word_count_basis": {
         "field": "commercial_word_count",
         "source": "count_visible_words",
-        "raw_word_count": 2575
+        "raw_word_count": 2612
       },
       "density_unit_count_basis": {
         "field": "commercial_unit_count",
@@ -918,8 +916,8 @@
       "selected_youtube_video_count": 3,
       "selected_youtube_video_ids": [
         "6-imA51Qk0M",
-        "tMNxSgETeAY",
-        "lyoeohPoNH4"
+        "lyoeohPoNH4",
+        "a5-HKCKDVn8"
       ],
       "selected_youtube_videos": [
         {
@@ -952,12 +950,12 @@
           "region_restricted_us_uk": false
         },
         {
-          "vid_id": "tMNxSgETeAY",
-          "title": "#genetics #inheritance #english",
+          "vid_id": "lyoeohPoNH4",
+          "title": "Foundations of Genetics: From Mendel's Laws to CRISPR & DNA Profiling",
           "source_kind": "panel_main",
           "origin": "public_youtube_search_fallback",
-          "selection_score": 2.4,
-          "selection_adjusted_score": 2.4,
+          "selection_score": 1.95,
+          "selection_adjusted_score": 1.95,
           "selection_score_breakdown": {
             "source": 1.8,
             "relevance": 3.6,
@@ -966,7 +964,7 @@
             "channel": 0.0,
             "age": 0.0,
             "duration": 0.0,
-            "language": 0.45,
+            "language": 0.0,
             "editorial_quality": 0.0,
             "traction_floor": 0.0
           },
@@ -974,17 +972,17 @@
             "partial_focus_title_match"
           ],
           "editorial_quality_flags": [],
-          "exact_focus_title_overlap": 1,
+          "exact_focus_title_overlap": 2,
           "exact_focus_token_count": 10,
-          "focus_overlap": 1,
-          "article_overlap": 10,
+          "focus_overlap": 2,
+          "article_overlap": 12,
           "fallback_reason": "",
           "fallback_display_mode": "",
           "region_restricted_us_uk": false
         },
         {
-          "vid_id": "lyoeohPoNH4",
-          "title": "Foundations of Genetics: From Mendel's Laws to CRISPR & DNA Profiling",
+          "vid_id": "a5-HKCKDVn8",
+          "title": "\ud83e\uddec The Gene: From Mendel to CRISPR",
           "source_kind": "panel_main",
           "origin": "public_youtube_search_fallback",
           "selection_score": 1.95,
@@ -1096,13 +1094,13 @@
       },
       "citation_balance_grants_authority": false,
       "content_distinctiveness": {
-        "tokens": 3793,
-        "type_token_ratio": 0.2062,
+        "tokens": 3834,
+        "type_token_ratio": 0.2037,
         "prose_sentences": 161,
         "distinct_prose_sentences": 152,
         "worst_repeated_sentence": "var markets    ebay au   campaign id   5339151051   domain label   ebay com au   label   australia   mkrid   705 53470 19255 0   tool id   10001   url template ",
         "worst_repeat_count": 1,
-        "repeated_span_token_share": 0.0287,
+        "repeated_span_token_share": 0.0284,
         "judged": true,
         "filler_suspect": false
       },
@@ -1113,11 +1111,11 @@
       "basename": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3",
       "title": "Further reading: Mendel, DNA and gene editing explained",
       "permalink": "/further-reading-mendel-dna-and-gene/",
-      "word_count": 3374,
+      "word_count": 3419,
       "word_count_source": "joined_page_body_lines_visible_text",
-      "word_count_input_sha256": "6a52fc121d9b643f28bc540496bd9046ef413bb0096707c130b96d2fd83860ad",
-      "char_count": 91765,
-      "readability_grade": 113.81887141535614,
+      "word_count_input_sha256": "0f133689d9503cf00811410104e3977635d38ffe5f2128d30ce32476e8811a81",
+      "char_count": 91882,
+      "readability_grade": 114.07304864226566,
       "line_count": 68,
       "heading_count": 6,
       "h2_count": 6,
@@ -1154,11 +1152,11 @@
       "source_conflict_sentences_below_floor": 2,
       "source_conflict_conflict_signals_below_floor": 0,
       "source_labels_outside_conflict_sentences": 0,
-      "markup_spans_removed": 746,
-      "markup_chars_removed": 50585,
+      "markup_spans_removed": 752,
+      "markup_chars_removed": 50696,
       "source_conflict_uncertainty_marked_count": 0,
       "source_conflict_uncertainty_hedges_outside_count": 0,
-      "surface_chars_removed": 77755,
+      "surface_chars_removed": 77872,
       "reference_block_sentences_removed": 14,
       "reference_block_source_labels_removed": 0,
       "doi_destinations_checked": 0,
@@ -1171,14 +1169,14 @@
       "commercial_unit_role": "informational",
       "commercial_landing_marker": false,
       "commercial_unit_count": 4,
-      "commercial_unit_density_per_1k": 1.186,
-      "commercial_word_count": 3374,
+      "commercial_unit_density_per_1k": 1.17,
+      "commercial_word_count": 3419,
       "measurement": "measured_clear",
       "measurement_reason": "",
       "density_word_count_basis": {
         "field": "commercial_word_count",
         "source": "count_visible_words",
-        "raw_word_count": 3374
+        "raw_word_count": 3419
       },
       "density_unit_count_basis": {
         "field": "commercial_unit_count",
@@ -1188,8 +1186,8 @@
       "selected_youtube_video_count": 3,
       "selected_youtube_video_ids": [
         "6-imA51Qk0M",
-        "tMNxSgETeAY",
-        "lyoeohPoNH4"
+        "lyoeohPoNH4",
+        "a5-HKCKDVn8"
       ],
       "selected_youtube_videos": [
         {
@@ -1222,37 +1220,6 @@
           "region_restricted_us_uk": false
         },
         {
-          "vid_id": "tMNxSgETeAY",
-          "title": "#genetics #inheritance #english",
-          "source_kind": "panel_main",
-          "origin": "public_youtube_search_fallback",
-          "selection_score": 2.4,
-          "selection_adjusted_score": 2.4,
-          "selection_score_breakdown": {
-            "source": 1.8,
-            "relevance": 3.6,
-            "relevance_floor": -3.45,
-            "popularity": 0.0,
-            "channel": 0.0,
-            "age": 0.0,
-            "duration": 0.0,
-            "language": 0.45,
-            "editorial_quality": 0.0,
-            "traction_floor": 0.0
-          },
-          "relevance_floor_flags": [
-            "partial_focus_title_match"
-          ],
-          "editorial_quality_flags": [],
-          "exact_focus_title_overlap": 1,
-          "exact_focus_token_count": 9,
-          "focus_overlap": 1,
-          "article_overlap": 8,
-          "fallback_reason": "",
-          "fallback_display_mode": "",
-          "region_restricted_us_uk": false
-        },
-        {
           "vid_id": "lyoeohPoNH4",
           "title": "Foundations of Genetics: From Mendel's Laws to CRISPR & DNA Profiling",
           "source_kind": "panel_main",
@@ -1279,6 +1246,37 @@
           "exact_focus_token_count": 9,
           "focus_overlap": 2,
           "article_overlap": 10,
+          "fallback_reason": "",
+          "fallback_display_mode": "",
+          "region_restricted_us_uk": false
+        },
+        {
+          "vid_id": "a5-HKCKDVn8",
+          "title": "\ud83e\uddec The Gene: From Mendel to CRISPR",
+          "source_kind": "panel_main",
+          "origin": "public_youtube_search_fallback",
+          "selection_score": 1.95,
+          "selection_adjusted_score": 1.95,
+          "selection_score_breakdown": {
+            "source": 1.8,
+            "relevance": 3.6,
+            "relevance_floor": -3.45,
+            "popularity": 0.0,
+            "channel": 0.0,
+            "age": 0.0,
+            "duration": 0.0,
+            "language": 0.0,
+            "editorial_quality": 0.0,
+            "traction_floor": 0.0
+          },
+          "relevance_floor_flags": [
+            "partial_focus_title_match"
+          ],
+          "editorial_quality_flags": [],
+          "exact_focus_title_overlap": 2,
+          "exact_focus_token_count": 9,
+          "focus_overlap": 2,
+          "article_overlap": 7,
           "fallback_reason": "",
           "fallback_display_mode": "",
           "region_restricted_us_uk": false
@@ -1366,13 +1364,13 @@
       },
       "citation_balance_grants_authority": false,
       "content_distinctiveness": {
-        "tokens": 4616,
-        "type_token_ratio": 0.1802,
+        "tokens": 4667,
+        "type_token_ratio": 0.1778,
         "prose_sentences": 162,
         "distinct_prose_sentences": 145,
         "worst_repeated_sentence": "and kashyap  h   from mendel to genome editing  how crop breeding strategies evolved and where they are heading  biochemjournal      accessed 23 december 2026  ",
         "worst_repeat_count": 12,
-        "repeated_span_token_share": 0.0702,
+        "repeated_span_token_share": 0.0694,
         "judged": true,
         "filler_suspect": false
       },
@@ -1383,11 +1381,11 @@
       "basename": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463",
       "title": "Genetics glossary: alleles, genotypes and CRISPR explained",
       "permalink": "/genetics-glossary-alleles-genotypes/",
-      "word_count": 3447,
+      "word_count": 3492,
       "word_count_source": "joined_page_body_lines_visible_text",
-      "word_count_input_sha256": "801ed8fef1669ff8ecae44ab5d5e95c95d6cd01fd2ecd38ac7accb278d1f6f99",
-      "char_count": 107649,
-      "readability_grade": 158.80738191632926,
+      "word_count_input_sha256": "2b3964281ac4a5fe06d6b5ca5ebfcd01ef4d77b8c78aa134eaee8cdf11bf407b",
+      "char_count": 107896,
+      "readability_grade": 159.2525282808434,
       "line_count": 111,
       "heading_count": 7,
       "h2_count": 7,
@@ -1424,11 +1422,11 @@
       "source_conflict_sentences_below_floor": 0,
       "source_conflict_conflict_signals_below_floor": 0,
       "source_labels_outside_conflict_sentences": 0,
-      "markup_spans_removed": 1080,
-      "markup_chars_removed": 63776,
+      "markup_spans_removed": 1086,
+      "markup_chars_removed": 63920,
       "source_conflict_uncertainty_marked_count": 0,
       "source_conflict_uncertainty_hedges_outside_count": 0,
-      "surface_chars_removed": 94151,
+      "surface_chars_removed": 94398,
       "reference_block_sentences_removed": 26,
       "reference_block_source_labels_removed": 0,
       "doi_destinations_checked": 0,
@@ -1441,14 +1439,14 @@
       "commercial_unit_role": "informational",
       "commercial_landing_marker": false,
       "commercial_unit_count": 4,
-      "commercial_unit_density_per_1k": 1.16,
-      "commercial_word_count": 3447,
+      "commercial_unit_density_per_1k": 1.145,
+      "commercial_word_count": 3492,
       "measurement": "measured_clear",
       "measurement_reason": "",
       "density_word_count_basis": {
         "field": "commercial_word_count",
         "source": "count_visible_words",
-        "raw_word_count": 3447
+        "raw_word_count": 3492
       },
       "density_unit_count_basis": {
         "field": "commercial_unit_count",
@@ -1458,8 +1456,8 @@
       "selected_youtube_video_count": 3,
       "selected_youtube_video_ids": [
         "6-imA51Qk0M",
-        "tMNxSgETeAY",
-        "lyoeohPoNH4"
+        "lyoeohPoNH4",
+        "_o-n5UfAJ6k"
       ],
       "selected_youtube_videos": [
         {
@@ -1492,37 +1490,6 @@
           "region_restricted_us_uk": false
         },
         {
-          "vid_id": "tMNxSgETeAY",
-          "title": "#genetics #inheritance #english",
-          "source_kind": "panel_main",
-          "origin": "public_youtube_search_fallback",
-          "selection_score": 2.4,
-          "selection_adjusted_score": 2.4,
-          "selection_score_breakdown": {
-            "source": 1.8,
-            "relevance": 3.6,
-            "relevance_floor": -3.45,
-            "popularity": 0.0,
-            "channel": 0.0,
-            "age": 0.0,
-            "duration": 0.0,
-            "language": 0.45,
-            "editorial_quality": 0.0,
-            "traction_floor": 0.0
-          },
-          "relevance_floor_flags": [
-            "partial_focus_title_match"
-          ],
-          "editorial_quality_flags": [],
-          "exact_focus_title_overlap": 1,
-          "exact_focus_token_count": 9,
-          "focus_overlap": 1,
-          "article_overlap": 10,
-          "fallback_reason": "",
-          "fallback_display_mode": "",
-          "region_restricted_us_uk": false
-        },
-        {
           "vid_id": "lyoeohPoNH4",
           "title": "Foundations of Genetics: From Mendel's Laws to CRISPR & DNA Profiling",
           "source_kind": "panel_main",
@@ -1549,6 +1516,37 @@
           "exact_focus_token_count": 9,
           "focus_overlap": 2,
           "article_overlap": 12,
+          "fallback_reason": "",
+          "fallback_display_mode": "",
+          "region_restricted_us_uk": false
+        },
+        {
+          "vid_id": "_o-n5UfAJ6k",
+          "title": "GATE & SET | GENETICS | Lecture 1 - Introduction to Genetics",
+          "source_kind": "panel_main",
+          "origin": "public_youtube_search_fallback",
+          "selection_score": 1.95,
+          "selection_adjusted_score": 1.95,
+          "selection_score_breakdown": {
+            "source": 1.8,
+            "relevance": 3.6,
+            "relevance_floor": -3.45,
+            "popularity": 0.0,
+            "channel": 0.0,
+            "age": 0.0,
+            "duration": 0.0,
+            "language": 0.0,
+            "editorial_quality": 0.0,
+            "traction_floor": 0.0
+          },
+          "relevance_floor_flags": [
+            "partial_focus_title_match"
+          ],
+          "editorial_quality_flags": [],
+          "exact_focus_title_overlap": 1,
+          "exact_focus_token_count": 9,
+          "focus_overlap": 1,
+          "article_overlap": 15,
           "fallback_reason": "",
           "fallback_display_mode": "",
           "region_restricted_us_uk": false
@@ -1645,13 +1643,13 @@
       },
       "citation_balance_grants_authority": false,
       "content_distinctiveness": {
-        "tokens": 4861,
-        "type_token_ratio": 0.16,
+        "tokens": 4918,
+        "type_token_ratio": 0.1586,
         "prose_sentences": 173,
         "distinct_prose_sentences": 160,
         "worst_repeated_sentence": "10    glossary of terms  124  genomics  124  cdc quot  centers for disease control and prevention archive      accessed 23 december 2026  source details in endn",
         "worst_repeat_count": 9,
-        "repeated_span_token_share": 0.0444,
+        "repeated_span_token_share": 0.0439,
         "judged": true,
         "filler_suspect": false
       },
@@ -1662,11 +1660,11 @@
       "basename": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2",
       "title": "Genetics learning path: from Mendel's peas to CRISPR",
       "permalink": "/genetics-learning-path-from-mendels-peas/",
-      "word_count": 3095,
+      "word_count": 3124,
       "word_count_source": "joined_page_body_lines_visible_text",
-      "word_count_input_sha256": "02cb160263fb451b39e0f61cbabb8b537c5630d2460750c0fab9f33e0f52276b",
-      "char_count": 81639,
-      "readability_grade": 79.76908333333334,
+      "word_count_input_sha256": "065e4205a40c716529d9e3c8f6f13686d1edf1fd5de8b33ff08dc4a43d9e9846",
+      "char_count": 81690,
+      "readability_grade": 79.83160967116282,
       "line_count": 87,
       "heading_count": 12,
       "h2_count": 9,
@@ -1703,11 +1701,11 @@
       "source_conflict_sentences_below_floor": 4,
       "source_conflict_conflict_signals_below_floor": 0,
       "source_labels_outside_conflict_sentences": 0,
-      "markup_spans_removed": 640,
-      "markup_chars_removed": 42354,
+      "markup_spans_removed": 646,
+      "markup_chars_removed": 42469,
       "source_conflict_uncertainty_marked_count": 0,
       "source_conflict_uncertainty_hedges_outside_count": 1,
-      "surface_chars_removed": 64725,
+      "surface_chars_removed": 64776,
       "reference_block_sentences_removed": 19,
       "reference_block_source_labels_removed": 0,
       "doi_destinations_checked": 0,
@@ -1720,14 +1718,14 @@
       "commercial_unit_role": "informational",
       "commercial_landing_marker": false,
       "commercial_unit_count": 4,
-      "commercial_unit_density_per_1k": 1.292,
-      "commercial_word_count": 3095,
+      "commercial_unit_density_per_1k": 1.28,
+      "commercial_word_count": 3124,
       "measurement": "measured_clear",
       "measurement_reason": "",
       "density_word_count_basis": {
         "field": "commercial_word_count",
         "source": "count_visible_words",
-        "raw_word_count": 3095
+        "raw_word_count": 3124
       },
       "density_unit_count_basis": {
         "field": "commercial_unit_count",
@@ -1737,8 +1735,8 @@
       "selected_youtube_video_count": 3,
       "selected_youtube_video_ids": [
         "6-imA51Qk0M",
-        "tMNxSgETeAY",
-        "lyoeohPoNH4"
+        "lyoeohPoNH4",
+        "a5-HKCKDVn8"
       ],
       "selected_youtube_videos": [
         {
@@ -1771,37 +1769,6 @@
           "region_restricted_us_uk": false
         },
         {
-          "vid_id": "tMNxSgETeAY",
-          "title": "#genetics #inheritance #english",
-          "source_kind": "panel_main",
-          "origin": "public_youtube_search_fallback",
-          "selection_score": 2.4,
-          "selection_adjusted_score": 2.4,
-          "selection_score_breakdown": {
-            "source": 1.8,
-            "relevance": 3.6,
-            "relevance_floor": -3.45,
-            "popularity": 0.0,
-            "channel": 0.0,
-            "age": 0.0,
-            "duration": 0.0,
-            "language": 0.45,
-            "editorial_quality": 0.0,
-            "traction_floor": 0.0
-          },
-          "relevance_floor_flags": [
-            "partial_focus_title_match"
-          ],
-          "editorial_quality_flags": [],
-          "exact_focus_title_overlap": 1,
-          "exact_focus_token_count": 10,
-          "focus_overlap": 1,
-          "article_overlap": 10,
-          "fallback_reason": "",
-          "fallback_display_mode": "",
-          "region_restricted_us_uk": false
-        },
-        {
           "vid_id": "lyoeohPoNH4",
           "title": "Foundations of Genetics: From Mendel's Laws to CRISPR & DNA Profiling",
           "source_kind": "panel_main",
@@ -1828,6 +1795,37 @@
           "exact_focus_token_count": 10,
           "focus_overlap": 2,
           "article_overlap": 13,
+          "fallback_reason": "",
+          "fallback_display_mode": "",
+          "region_restricted_us_uk": false
+        },
+        {
+          "vid_id": "a5-HKCKDVn8",
+          "title": "\ud83e\uddec The Gene: From Mendel to CRISPR",
+          "source_kind": "panel_main",
+          "origin": "public_youtube_search_fallback",
+          "selection_score": 1.95,
+          "selection_adjusted_score": 1.95,
+          "selection_score_breakdown": {
+            "source": 1.8,
+            "relevance": 3.6,
+            "relevance_floor": -3.45,
+            "popularity": 0.0,
+            "channel": 0.0,
+            "age": 0.0,
+            "duration": 0.0,
+            "language": 0.0,
+            "editorial_quality": 0.0,
+            "traction_floor": 0.0
+          },
+          "relevance_floor_flags": [
+            "partial_focus_title_match"
+          ],
+          "editorial_quality_flags": [],
+          "exact_focus_title_overlap": 2,
+          "exact_focus_token_count": 10,
+          "focus_overlap": 2,
+          "article_overlap": 9,
           "fallback_reason": "",
           "fallback_display_mode": "",
           "region_restricted_us_uk": false
@@ -1928,13 +1926,13 @@
       },
       "citation_balance_grants_authority": false,
       "content_distinctiveness": {
-        "tokens": 4346,
-        "type_token_ratio": 0.2437,
+        "tokens": 4377,
+        "type_token_ratio": 0.2413,
         "prose_sentences": 165,
         "distinct_prose_sentences": 159,
         "worst_repeated_sentence": "2023   quot the path to genetics quot  in how we get mendel wrong  and why it matters  taylor  amp  francis      accessed 23 december 2026  source details in en",
         "worst_repeat_count": 4,
-        "repeated_span_token_share": 0.0258,
+        "repeated_span_token_share": 0.0256,
         "judged": true,
         "filler_suspect": false
       },
@@ -1945,11 +1943,11 @@
       "basename": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133",
       "title": "Mendel's pea crosses: what Punnett squares can predict",
       "permalink": "/mendels-pea-crosses-what-punnett-squares/",
-      "word_count": 3840,
+      "word_count": 3875,
       "word_count_source": "joined_page_body_lines_visible_text",
-      "word_count_input_sha256": "1a50bcf7955a97edea3427418b0d0e7186a9debd5bcade5cdf91dc9d3f9d0d25",
-      "char_count": 102445,
-      "readability_grade": 91.51419733584892,
+      "word_count_input_sha256": "3908ce62d24a30dbb53cd1b1103e2f77ff1a75676978ec5cde3c24a5df493ecc",
+      "char_count": 102546,
+      "readability_grade": 91.63991262994914,
       "line_count": 146,
       "heading_count": 11,
       "h2_count": 9,
@@ -1986,11 +1984,11 @@
       "source_conflict_sentences_below_floor": 11,
       "source_conflict_conflict_signals_below_floor": 0,
       "source_labels_outside_conflict_sentences": 0,
-      "markup_spans_removed": 906,
-      "markup_chars_removed": 57990,
+      "markup_spans_removed": 912,
+      "markup_chars_removed": 58129,
       "source_conflict_uncertainty_marked_count": 0,
       "source_conflict_uncertainty_hedges_outside_count": 0,
-      "surface_chars_removed": 86835,
+      "surface_chars_removed": 86936,
       "reference_block_sentences_removed": 22,
       "reference_block_source_labels_removed": 0,
       "doi_destinations_checked": 0,
@@ -2003,14 +2001,14 @@
       "commercial_unit_role": "informational",
       "commercial_landing_marker": false,
       "commercial_unit_count": 4,
-      "commercial_unit_density_per_1k": 1.042,
-      "commercial_word_count": 3840,
+      "commercial_unit_density_per_1k": 1.032,
+      "commercial_word_count": 3875,
       "measurement": "measured_clear",
       "measurement_reason": "",
       "density_word_count_basis": {
         "field": "commercial_word_count",
         "source": "count_visible_words",
-        "raw_word_count": 3840
+        "raw_word_count": 3875
       },
       "density_unit_count_basis": {
         "field": "commercial_unit_count",
@@ -2020,8 +2018,8 @@
       "selected_youtube_video_count": 3,
       "selected_youtube_video_ids": [
         "6-imA51Qk0M",
-        "tMNxSgETeAY",
-        "lyoeohPoNH4"
+        "lyoeohPoNH4",
+        "a5-HKCKDVn8"
       ],
       "selected_youtube_videos": [
         {
@@ -2054,37 +2052,6 @@
           "region_restricted_us_uk": false
         },
         {
-          "vid_id": "tMNxSgETeAY",
-          "title": "#genetics #inheritance #english",
-          "source_kind": "panel_main",
-          "origin": "public_youtube_search_fallback",
-          "selection_score": 2.4,
-          "selection_adjusted_score": 2.4,
-          "selection_score_breakdown": {
-            "source": 1.8,
-            "relevance": 3.6,
-            "relevance_floor": -3.45,
-            "popularity": 0.0,
-            "channel": 0.0,
-            "age": 0.0,
-            "duration": 0.0,
-            "language": 0.45,
-            "editorial_quality": 0.0,
-            "traction_floor": 0.0
-          },
-          "relevance_floor_flags": [
-            "partial_focus_title_match"
-          ],
-          "editorial_quality_flags": [],
-          "exact_focus_title_overlap": 1,
-          "exact_focus_token_count": 11,
-          "focus_overlap": 1,
-          "article_overlap": 8,
-          "fallback_reason": "",
-          "fallback_display_mode": "",
-          "region_restricted_us_uk": false
-        },
-        {
           "vid_id": "lyoeohPoNH4",
           "title": "Foundations of Genetics: From Mendel's Laws to CRISPR & DNA Profiling",
           "source_kind": "panel_main",
@@ -2111,6 +2078,37 @@
           "exact_focus_token_count": 11,
           "focus_overlap": 2,
           "article_overlap": 10,
+          "fallback_reason": "",
+          "fallback_display_mode": "",
+          "region_restricted_us_uk": false
+        },
+        {
+          "vid_id": "a5-HKCKDVn8",
+          "title": "\ud83e\uddec The Gene: From Mendel to CRISPR",
+          "source_kind": "panel_main",
+          "origin": "public_youtube_search_fallback",
+          "selection_score": 1.95,
+          "selection_adjusted_score": 1.95,
+          "selection_score_breakdown": {
+            "source": 1.8,
+            "relevance": 3.6,
+            "relevance_floor": -3.45,
+            "popularity": 0.0,
+            "channel": 0.0,
+            "age": 0.0,
+            "duration": 0.0,
+            "language": 0.0,
+            "editorial_quality": 0.0,
+            "traction_floor": 0.0
+          },
+          "relevance_floor_flags": [
+            "partial_focus_title_match"
+          ],
+          "editorial_quality_flags": [],
+          "exact_focus_title_overlap": 2,
+          "exact_focus_token_count": 11,
+          "focus_overlap": 2,
+          "article_overlap": 5,
           "fallback_reason": "",
           "fallback_display_mode": "",
           "region_restricted_us_uk": false
@@ -2198,13 +2196,13 @@
       },
       "citation_balance_grants_authority": false,
       "content_distinctiveness": {
-        "tokens": 5102,
-        "type_token_ratio": 0.1499,
+        "tokens": 5141,
+        "type_token_ratio": 0.1482,
         "prose_sentences": 186,
         "distinct_prose_sentences": 176,
         "worst_repeated_sentence": "var markets    ebay au   campaign id   5339151051   domain label   ebay com au   label   australia   mkrid   705 53470 19255 0   tool id   10001   url template ",
         "worst_repeat_count": 1,
-        "repeated_span_token_share": 0.0214,
+        "repeated_span_token_share": 0.0212,
         "judged": true,
         "filler_suspect": false
       },
@@ -2239,7 +2237,7 @@
   },
   "brand_coherence": {
     "schema_version": 2,
-    "generated_at": "2026-12-24T14:20:32",
+    "generated_at": "2026-12-24T19:44:41",
     "brand_name": "Mendel to CRISPR",
     "brand_tokens_searched": [
       "mendel",
@@ -2248,12 +2246,12 @@
     "page_sources_scanned": 9,
     "page_sources_unread": 0,
     "page_sources_unread_paths": [],
-    "full_phrase_match_count": 3,
-    "token_match_count": 6,
+    "full_phrase_match_count": 6,
+    "token_match_count": 3,
     "verdict": "coherent",
     "warning": false,
     "brand_config_error": "",
-    "message": "Configured brand appears verbatim in page sources. evidence=index.md: \"...from-mendel/' | relative_url }}\" title=\"mendel to crispr\"> <div class=\"ct-node-thumb\">...\"; pages/Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3.md: \"...ion-1-dark.svg\" | relative_url }}\" alt=\"mendel to crispr reading route\" data-theme-src-dark=\"{{...\"; pages/Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2.md: \"...ource: genetics in the modern era: from mendel to crispr,&quot; hilaris publisher, https://www.h...\""
+    "message": "Configured brand appears verbatim in page sources. evidence=index.md: \"...from-mendel/' | relative_url }}\" title=\"mendel to crispr\"> <div class=\"ct-node-thumb\">...\"; pages/Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce.md: \"...vn8\" data-embed-title=\"\ud83e\uddec the gene: from mendel to crispr\"><button type=\"button\" class=\"youtube-e...\"; pages/Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653.md: \"...vn8\" data-embed-title=\"\ud83e\uddec the gene: from mendel to crispr\"><button type=\"button\" class=\"youtube-e...\"; pages/Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3.md: \"...ion-1-dark.svg\" | relative_url }}\" alt=\"mendel to crispr reading route\" data-theme-src-dark=\"{{...\"; pages/Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2.md: \"...ource: genetics in the modern era: from mendel to crispr,&quot; hilaris publisher, https://www.h...\"; +1 more"
   },
   "image_selection_relevance": {
     "schema_version": 1,
@@ -2263,6 +2261,11 @@
     "articles_audited": 8,
     "poor_choices": 8,
     "unreadable_rows": 0,
+    "image_seam_attributions": {
+      "selection": 0,
+      "generation": 0,
+      "unknown": 8
+    },
     "findings": [
       {
         "path": "Genetics_and_heredity_from_Mendel_b1954e.md",

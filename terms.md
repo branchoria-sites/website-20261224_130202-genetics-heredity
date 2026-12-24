@@ -3,7 +3,7 @@ layout: default
 title: "Terms"
 permalink: /terms/
 description: "Terms of use for this informational site."
-last_modified_at: "2026-12-24 14:19:32"
+last_modified_at: "2026-12-24 19:44:08"
 structured_data_article: false
 toc_items:
   - level: 2
@@ -27,26 +27,26 @@ toc_items:
 ---
 The information on Mendel to CRISPR is published for general informational and educational purposes. It is provided as-is, without warranties of any kind, and your use of the site is at your own discretion.
 
-## No professional advice
+## No professional advice {#no-professional-advice}
 
 Content on this site is not professional, legal, medical, financial or other specialist advice. Consult a qualified professional before making decisions that could have significant consequences.
 
-## AI-assisted content
+## AI-assisted content {#ai-assisted-content}
 
 Articles are researched and drafted with AI assistance and may contain errors or omissions, despite review. Wherever practical, sources are cited so that claims can be checked against the original material.
 
-## External links
+## External links {#external-links}
 
 Links to third-party sites (including retailer and video sites) are provided for convenience. We do not control and are not responsible for their content, terms or privacy practices, and linking does not imply endorsement.
 
-## Intellectual property
+## Intellectual property {#intellectual-property}
 
 The compilation, original text and design of Mendel to CRISPR are © 2026 Mendel to CRISPR. Third-party titles, cover images, trademarks and quoted material remain the property of their respective owners and are used for identification and review purposes.
 
-## Limitation of liability
+## Limitation of liability {#limitation-of-liability}
 
 To the maximum extent permitted by law, the site's operators are not liable for any loss or damage arising from use of, or reliance on, the site or its content, or from external sites reached through it.
 
-## Changes
+## Changes {#changes}
 
 These terms may be updated over time; the version published on this page applies to your visit.

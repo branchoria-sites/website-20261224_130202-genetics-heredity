@@ -12,8 +12,8 @@ permalink: /genetics-and-heredity-from-mendel-to-gene-editing/contents/
 description: Guide to sub-topic pages of Genetics and heredity from Mendel to gene
   editing, covering CRISPR Lesson, Self Test and Further Reading and more.
 breadcrumb_title: 'Genetics and heredity from Mendel to gene editing: All Topics'
-date: '2026-12-24 14:18:06'
-last_modified_at: '2026-12-24 14:18:06'
+date: '2026-12-24 19:42:59'
+last_modified_at: '2026-12-24 19:42:59'
 media_optional: true
 layout: default
 is_topic_index: true
@@ -32,8 +32,7 @@ social_image_alt: Preview card for "How heredity works from Mendel's peas to CRI
   with A pea plant beside a DNA double helix model and a classroom Punnett square
   on a lab bench beside the title.
 ---
-
-## Explore Topics in Genetics and heredity from Mendel to gene editing
+## Explore Topics in Genetics and heredity from Mendel to gene editing {#explore-topics-in-genetics-and-heredity-from-mendel-to-gene-editing}
 
 The following pages expand on the main [Genetics and heredity from Mendel to gene editing]({{ '/genetics-and-heredity-from-mendel/' | relative_url }}) page and cover its key branches in.
 

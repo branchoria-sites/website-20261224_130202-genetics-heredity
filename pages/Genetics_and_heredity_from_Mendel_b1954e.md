@@ -329,10 +329,10 @@ ui_strings:
   not_found_description: The page you were looking for does not exist or may have moved.
   not_found_home: Go to the homepage
   not_found_contents: Browse the full site index
-  home_stat_shape: Shape
+  home_stat_shape: Structure
   home_stat_pages: Pages
-  home_stat_depth: Depth
-  home_stat_widest_layer: Widest layer
+  home_stat_depth: Levels
+  home_stat_widest_layer: Broadest section
   home_stat_main_branches: Main branches
   home_stat_major_sections: Major sections
   levels_label: levels
@@ -457,8 +457,8 @@ toc_items:
   id: endnotes
 has_inline_related_reports_panel: true
 branch_nav_suppressed: false
-date: '2026-12-24 14:18:32'
-last_modified_at: '2026-12-24 14:18:32'
+date: '2026-12-24 19:43:44'
+last_modified_at: '2026-12-24 19:43:44'
 header:
   og_image: /assets/images/Genetics_and_heredity_from_Mendel_b1954e-overview-social-3be5dd28e4.jpg
   preview_image: /assets/images/Genetics_and_heredity_from_Mendel_b1954e-overview.webp
@@ -476,9 +476,6 @@ role_data:
   heading: Genetics and heredity from Mendel
 source_count: 11
 ---
-
-
-
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>
 
 <!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search retrieval=enabled sources=16 grounding=retrieved citations=from-retrieved-sources endpoint=https://api.beatapi.io/v1 -->
@@ -529,7 +526,7 @@ Mendel’s work was published in 1866 and rediscovered around 1900; later work c
 
 <figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/Genetics_and_heredity_from_Mendel_b1954e-Illustration-1-dark.svg" | relative_url }}" alt="Five Stages of Genetics Learning" data-theme-src-dark="{{ "/assets/images/Genetics_and_heredity_from_Mendel_b1954e-Illustration-1-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/Genetics_and_heredity_from_Mendel_b1954e-Illustration-1-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 1</span><span class="article-media-caption-text">Five Stages of Genetics Learning</span></figcaption></figure>
 
-## Stage 1 — Mendel’s pea crosses: discrete inheritance and Punnett squares
+## Stage 1 — Mendel’s pea crosses: discrete inheritance and Punnett squares {#stage-1--mendels-pea-crosses-discrete-inheritance-and-punnett-squares}
 
 **Learning objectives.** By the end of this stage, a learner should be able to define gene, allele, genotype and phenotype; explain why Mendel’s choice of pea plants and large numbers mattered; complete a monohybrid Punnett square; and interpret 3:1 and 1:2:1 ratios.
 
@@ -551,9 +548,9 @@ The genotype ratio is 1 TT: 2 Tt: 1 tt. The phenotype ratio is 3 tall: 1 short. 
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame youtube-embed-consent-gated" data-phoenix-embed="youtube" data-video-id="6-imA51Qk0M" data-embed-src="https://www.youtube-nocookie.com/embed/6-imA51Qk0M" data-embed-title="Gene Editing &amp; The Future of Genetics | FULL DEBATE | Doha Debates"><button type="button" class="youtube-embed-consent-play" data-phoenix-embed-play aria-label="Play video: Gene Editing &amp; The Future of Genetics | FULL DEBATE | Doha Debates"><span class="youtube-embed-link-kicker">YouTube</span><span class="youtube-embed-title">Gene Editing &amp; The Future of Genetics | FULL DEBATE | Doha Debates</span><span class="youtube-embed-consent-note">Play loads YouTube only after you consent.</span></button><noscript><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=6-imA51Qk0M" target="_blank" rel="noopener noreferrer">Open on YouTube</a></noscript></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=6-imA51Qk0M" target="_blank" rel="noopener noreferrer">Gene Editing &amp; The Future of Genetics | FULL DEBATE | Doha Debates</a></p><p class="youtube-embed-meta">Channel: Doha Debates</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=6-imA51Qk0M" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=6-imA51Qk0M">Open on YouTube</a></p></div></div></div>
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame youtube-embed-consent-gated" data-phoenix-embed="youtube" data-video-id="6-imA51Qk0M" data-embed-src="https://www.youtube-nocookie.com/embed/6-imA51Qk0M" data-embed-title="Gene Editing &amp; The Future of Genetics | FULL DEBATE | Doha Debates"><button type="button" class="youtube-embed-consent-play" data-phoenix-embed-play><span class="visually-hidden">Play video: Gene Editing &amp; The Future of Genetics | FULL DEBATE | Doha Debates</span><span class="youtube-embed-link-kicker">YouTube</span><span class="youtube-embed-title">Gene Editing &amp; The Future of Genetics | FULL DEBATE | Doha Debates</span><span class="youtube-embed-consent-note">Play loads YouTube only after you consent.</span></button><noscript><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=6-imA51Qk0M" target="_blank" rel="noopener noreferrer">Open on YouTube</a></noscript></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=6-imA51Qk0M" target="_blank" rel="noopener noreferrer">Gene Editing &amp; The Future of Genetics | FULL DEBATE | Doha Debates</a></p><p class="youtube-embed-meta">Channel: Doha Debates</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=6-imA51Qk0M" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=6-imA51Qk0M">Open on YouTube</a></p></div></div></div>
 
-## Stage 2 — From Mendel’s “factors” to DNA, chromosomes and gene expression
+## Stage 2 — From Mendel’s “factors” to DNA, chromosomes and gene expression {#stage-2--from-mendels-factors-to-dna-chromosomes-and-gene-expression}
 
 **Learning objectives.** Explain that genes are segments of DNA; describe the relationship between DNA, chromosomes, genes and alleles; outline the basic idea of gene expression; and explain why genotype is not a fixed verdict on phenotype.
 
@@ -565,7 +562,7 @@ Model organisms beyond peas matter here. Fungal genetics, for example, has long 
 
 **Mini worked example.** Suppose a single DNA base change alters a protein’s amino acid sequence. That may change the protein’s function, partly change it, or have no detectable effect, depending on where the change occurs and what the protein does. If the protein is one of many contributing to a trait, the visible outcome may be small or absent. This is a useful antidote to the idea that “one gene” always equals “one trait.”
 
-## Stage 3 — Beyond simple dominance: inheritance patterns and pedigrees
+## Stage 3 — Beyond simple dominance: inheritance patterns and pedigrees {#stage-3--beyond-simple-dominance-inheritance-patterns-and-pedigrees}
 
 **Learning objectives.** Recognise incomplete dominance, codominance, sex-linked inheritance, polygenic traits and environmental effects; use a simple pedigree to infer likely inheritance; and explain why pedigree evidence can be suggestive but not conclusive.
 
@@ -575,7 +572,7 @@ Simple dominant–recessive inheritance is a powerful model, but it is not the w
 
 Plant genetics shows the practical side of inheritance patterns: crop breeding uses genetic variation to improve yield, disease resistance and other traits, but traits are often polygenic and environment-sensitive<span class="citation-chip-wrap"><a class="citation-chip" href="https://en.wikipedia.org/wiki/Plant_genetics" target="_blank" rel="noopener noreferrer nofollow" aria-label="[9] View source: “Plant genetics,” Wikipedia, https://en.wikipedia.org/wiki/Plant_genetics , accessed 23 December 2026">[9]</a><span class="citation-popover" role="note"><span class="citation-popover-source">“Plant genetics,” Wikipedia, https://en.wikipedia.org/wiki/Plant_genetics , accessed 23 December 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. That is why breeding is rarely as simple as selecting one visible characteristic.
 
-## Stage 4 — Mutation, variation and population thinking
+## Stage 4 — Mutation, variation and population thinking {#stage-4--mutation-variation-and-population-thinking}
 
 **Learning objectives.** Explain mutation as a source of variation; distinguish mutation from selection, drift and migration; and interpret a simple Hardy–Weinberg calculation without treating it as a law of individual fate.
 
@@ -589,7 +586,7 @@ Hardy and Weinberg showed in 1908 that allele frequencies stay constant in an id
 
 <figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/Genetics_and_heredity_from_Mendel_b1954e-Illustration-2-dark.svg" | relative_url }}" alt="Somatic vs Germline Editing" data-theme-src-dark="{{ "/assets/images/Genetics_and_heredity_from_Mendel_b1954e-Illustration-2-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/Genetics_and_heredity_from_Mendel_b1954e-Illustration-2-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 2</span><span class="article-media-caption-text">Somatic vs Germline Editing</span></figcaption></figure>
 
-## Stage 5 — Gene editing with CRISPR: what it can and cannot settle
+## Stage 5 — Gene editing with CRISPR: what it can and cannot settle {#stage-5--gene-editing-with-crispr-what-it-can-and-cannot-settle}
 
 **Learning objectives.** Describe gene editing in plain terms; distinguish somatic from germline editing; identify technical uncertainties; and separate ethical disagreement from scientific fact.
 
@@ -626,9 +623,9 @@ Definitions below follow standard usage in the sources cited above<span class="c
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame youtube-embed-consent-gated" data-phoenix-embed="youtube" data-video-id="tMNxSgETeAY" data-embed-src="https://www.youtube-nocookie.com/embed/tMNxSgETeAY" data-embed-title="#genetics #inheritance #english"><button type="button" class="youtube-embed-consent-play" data-phoenix-embed-play aria-label="Play video: #genetics #inheritance #english"><span class="youtube-embed-link-kicker">YouTube</span><span class="youtube-embed-title">#genetics #inheritance #english</span><span class="youtube-embed-consent-note">Play loads YouTube only after you consent.</span></button><noscript><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=tMNxSgETeAY" target="_blank" rel="noopener noreferrer">Open on YouTube</a></noscript></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=tMNxSgETeAY" target="_blank" rel="noopener noreferrer">#genetics #inheritance #english</a></p><p class="youtube-embed-meta">Channel: Online edu.Center</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=tMNxSgETeAY" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=tMNxSgETeAY">Open on YouTube</a></p></div></div></div>
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame youtube-embed-consent-gated" data-phoenix-embed="youtube" data-video-id="MdPh7dWcasc" data-embed-src="https://www.youtube-nocookie.com/embed/MdPh7dWcasc" data-embed-title="Gregor Mendel Explained: How Pea Plants Revealed the Laws of Heredity"><button type="button" class="youtube-embed-consent-play" data-phoenix-embed-play><span class="visually-hidden">Play video: Gregor Mendel Explained: How Pea Plants Revealed the Laws of Heredity</span><span class="youtube-embed-link-kicker">YouTube</span><span class="youtube-embed-title">Gregor Mendel Explained: How Pea Plants Revealed the Laws of Heredity</span><span class="youtube-embed-consent-note">Play loads YouTube only after you consent.</span></button><noscript><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=MdPh7dWcasc" target="_blank" rel="noopener noreferrer">Open on YouTube</a></noscript></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=MdPh7dWcasc" target="_blank" rel="noopener noreferrer">Gregor Mendel Explained: How Pea Plants Revealed the Laws of Heredity</a></p><p class="youtube-embed-meta">Channel: Genetics Explained Simply</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=MdPh7dWcasc" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=MdPh7dWcasc">Open on YouTube</a></p></div></div></div>
 
-## Check your understanding
+## Check your understanding {#check-your-understanding}
 
 **1. In pea plants, tall (T) is dominant to short (t). Two heterozygous tall plants are crossed. What is the probability of a short offspring?**
 Answer: 25%. Explanation: each parent is Tt and can make T or t gametes; the Punnett square gives TT, Tt, Tt and tt, so one of four combinations is tt.
@@ -665,7 +662,7 @@ Answer: yes. Explanation: some non-coding regions do not change a protein sequen
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame youtube-embed-consent-gated" data-phoenix-embed="youtube" data-video-id="lyoeohPoNH4" data-embed-src="https://www.youtube-nocookie.com/embed/lyoeohPoNH4" data-embed-title="Foundations of Genetics: From Mendel&#x27;s Laws to CRISPR &amp; DNA Profiling"><button type="button" class="youtube-embed-consent-play" data-phoenix-embed-play aria-label="Play video: Foundations of Genetics: From Mendel&#x27;s Laws to CRISPR &amp; DNA Profiling"><span class="youtube-embed-link-kicker">YouTube</span><span class="youtube-embed-title">Foundations of Genetics: From Mendel&#x27;s Laws to CRISPR &amp; DNA Profiling</span><span class="youtube-embed-consent-note">Play loads YouTube only after you consent.</span></button><noscript><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=lyoeohPoNH4" target="_blank" rel="noopener noreferrer">Open on YouTube</a></noscript></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=lyoeohPoNH4" target="_blank" rel="noopener noreferrer">Foundations of Genetics: From Mendel&#x27;s Laws to CRISPR &amp; DNA Profiling</a></p><p class="youtube-embed-meta">Channel: Complex_podcast</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=lyoeohPoNH4" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=lyoeohPoNH4">Open on YouTube</a></p></div></div></div>
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame youtube-embed-consent-gated" data-phoenix-embed="youtube" data-video-id="2lxJzG3h7Cg" data-embed-src="https://www.youtube-nocookie.com/embed/2lxJzG3h7Cg" data-embed-title="🧬🌱 Mendelian Genetics | The Foundation of Modern Heredity 🔬⚡"><button type="button" class="youtube-embed-consent-play" data-phoenix-embed-play><span class="visually-hidden">Play video: 🧬🌱 Mendelian Genetics | The Foundation of Modern Heredity 🔬⚡</span><span class="youtube-embed-link-kicker">YouTube</span><span class="youtube-embed-title">🧬🌱 Mendelian Genetics | The Foundation of Modern Heredity 🔬⚡</span><span class="youtube-embed-consent-note">Play loads YouTube only after you consent.</span></button><noscript><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=2lxJzG3h7Cg" target="_blank" rel="noopener noreferrer">Open on YouTube</a></noscript></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=2lxJzG3h7Cg" target="_blank" rel="noopener noreferrer">🧬🌱 Mendelian Genetics | The Foundation of Modern Heredity 🔬⚡</a></p><p class="youtube-embed-meta">Channel: BioNova Science</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=2lxJzG3h7Cg" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=2lxJzG3h7Cg">Open on YouTube</a></p></div></div></div>
 
 
 <section class="further-reading-section" data-page-toc-exclude data-ebay-localized-links data-ebay-visual-market="EBAY_GB" aria-labelledby="merchant-block-title" data-commerce-family="ebay">
@@ -978,7 +975,7 @@ Answer: yes. Explanation: some non-coding regions do not change a protein sequen
 </script>
 </section>
 
-## Endnotes
+## Endnotes {#endnotes}
 
 1.<a id="endnote-1"></a>“Genetics,” Wikipedia, [https://en.wikipedia.org/wiki/Genetics](https://en.wikipedia.org/wiki/Genetics), accessed 23 December 2026.
 2.<a id="endnote-2"></a>“The foundations of genetics — heredity from Mendel to genome editing,” Genetics Foundation, [https://genetics.foundation/](https://genetics.foundation/), accessed 23 December 2026.
