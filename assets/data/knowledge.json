@@ -1,0 +1,1980 @@
+{
+ "schema": "phoenix-knowledge/1",
+ "page_count": 7,
+ "source_count": 0,
+ "pages": [
+  {
+   "url": "/genetics-and-heredity-from-mendel/",
+   "title": "How heredity works from Mendel's peas to CRISPR",
+   "description": "Genetics is the study of genes, genetic variation and heredity: how biological information is passed from one generation to the next and how it helps shape...",
+   "word_count": 2871,
+   "section_count": 10,
+   "sections": [
+    {
+     "level": 2,
+     "text": "[Learning path]({{ 'genetics-learning-path-from-mendels-peas/' | relative_url }}): five stages from peas to CRISPR"
+    },
+    {
+     "level": 2,
+     "text": "Stage 1 — Mendel’s pea crosses: discrete inheritance and Punnett squares"
+    },
+    {
+     "level": 2,
+     "text": "Stage 2 — From Mendel’s “factors” to DNA, chromosomes and gene expression"
+    },
+    {
+     "level": 2,
+     "text": "Stage 3 — Beyond simple dominance: inheritance patterns and pedigrees"
+    },
+    {
+     "level": 2,
+     "text": "Stage 4 — Mutation, variation and population thinking"
+    },
+    {
+     "level": 2,
+     "text": "Stage 5 — Gene editing with CRISPR: what it can and cannot settle"
+    },
+    {
+     "level": 2,
+     "text": "[Glossary]({{ 'genetics-glossary-alleles-genotypes/' | relative_url }}) of key terms"
+    },
+    {
+     "level": 2,
+     "text": "Check your understanding"
+    },
+    {
+     "level": 2,
+     "text": "[Further reading]({{ 'further-reading-mendel-dna-and-gene/' | relative_url }})"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 96,
+    "inference": 10,
+    "reported_fact": 11,
+    "speculation": 2
+   }
+  },
+  {
+   "url": "/crispr-gene-editing/",
+   "title": "CRISPR gene editing: what it can and cannot settle",
+   "description": "See how CRISPR targets DNA, what it can and cannot change, and why heritable human editing remains ethically contested.",
+   "word_count": 2070,
+   "section_count": 8,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "What you will be able to do"
+    },
+    {
+     "level": 2,
+     "text": "How CRISPR targets a chosen DNA sequence"
+    },
+    {
+     "level": 2,
+     "text": "Worked example: correcting one base in DOCK8 deficiency"
+    },
+    {
+     "level": 2,
+     "text": "Limits and off-target effects: what a cut does not guarantee"
+    },
+    {
+     "level": 2,
+     "text": "Somatic versus germline: where the ethical line falls"
+    },
+    {
+     "level": 2,
+     "text": "Practice questions with explained answers"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 72,
+    "reported_fact": 4,
+    "disputed": 1,
+    "inference": 4,
+    "speculation": 1
+   }
+  },
+  {
+   "url": "/self-test/",
+   "title": "Check your understanding: genetics questions and explained answers",
+   "description": "Test whether you can apply Mendelian ratios, read pedigrees, explain gene expression and weigh gene-editing claims.",
+   "word_count": 1338,
+   "section_count": 7,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "How to use the self-test"
+    },
+    {
+     "level": 2,
+     "text": "Inheritance and Punnett square questions"
+    },
+    {
+     "level": 2,
+     "text": "Molecular genetics and pedigree questions"
+    },
+    {
+     "level": 2,
+     "text": "Genetic engineering and ethics questions"
+    },
+    {
+     "level": 2,
+     "text": "What your mistakes are telling you"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 57,
+    "reported_fact": 5,
+    "inference": 5
+   }
+  },
+  {
+   "url": "/further-reading-mendel-dna-and-gene/",
+   "title": "Further reading: Mendel, DNA and gene editing explained",
+   "description": "Find annotated books, reviews and primary sources that take you deeper into genetics history, evidence and gene-editing debates.",
+   "word_count": 1556,
+   "section_count": 6,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "Start with a short historical route"
+    },
+    {
+     "level": 2,
+     "text": "Reviews on DNA, variation and inheritance"
+    },
+    {
+     "level": 2,
+     "text": "Gene editing, eugenics and the ethical caution"
+    },
+    {
+     "level": 2,
+     "text": "How to judge what you are reading"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 38,
+    "reported_fact": 5,
+    "inference": 2,
+    "speculation": 1,
+    "disputed": 1
+   }
+  },
+  {
+   "url": "/genetics-glossary-alleles-genotypes/",
+   "title": "Genetics glossary: alleles, genotypes and CRISPR explained",
+   "description": "Look up plain-language definitions for alleles, genotypes, chromosomes, gene expression, mutation, pedigrees and CRISPR.",
+   "word_count": 1376,
+   "section_count": 7,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "What this glossary covers and how to use it"
+    },
+    {
+     "level": 2,
+     "text": "Inheritance terms: gene, allele, genotype and phenotype"
+    },
+    {
+     "level": 2,
+     "text": "Molecular terms: DNA, chromosomes, gene expression and mutation"
+    },
+    {
+     "level": 2,
+     "text": "Analytical and editing terms: Punnett square, pedigree and CRISPR"
+    },
+    {
+     "level": 2,
+     "text": "Five confusions worth fixing"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 34,
+    "reported_fact": 2,
+    "inference": 2
+   }
+  },
+  {
+   "url": "/genetics-learning-path-from-mendels-peas/",
+   "title": "Genetics learning path: from Mendel's peas to CRISPR",
+   "description": "Follow a five-stage study route from pea crosses and Punnett squares to DNA, inheritance patterns, mutation and CRISPR gene editing.",
+   "word_count": 1866,
+   "section_count": 12,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "Five stages at a glance"
+    },
+    {
+     "level": 2,
+     "text": "Stage 1 — Mendel's crosses and Punnett squares"
+    },
+    {
+     "level": 2,
+     "text": "Stages 2–4 — DNA, expression, pedigrees and variation"
+    },
+    {
+     "level": 3,
+     "text": "Stage 2: DNA, chromosomes and gene expression"
+    },
+    {
+     "level": 3,
+     "text": "Stage 3: Non-Mendelian inheritance and pedigrees"
+    },
+    {
+     "level": 3,
+     "text": "Stage 4: Mutation, variation and populations"
+    },
+    {
+     "level": 2,
+     "text": "Stage 5 — CRISPR, limits and ethics"
+    },
+    {
+     "level": 2,
+     "text": "Checkpoints, pacing and two study routes"
+    },
+    {
+     "level": 2,
+     "text": "Free resources the path is built around"
+    },
+    {
+     "level": 2,
+     "text": "Where the evidence is thinner than it looks"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 46,
+    "inference": 11,
+    "speculation": 2,
+    "reported_fact": 4,
+    "disputed": 1
+   }
+  },
+  {
+   "url": "/mendels-pea-crosses-what-punnett-squares/",
+   "title": "Mendel's pea crosses: what Punnett squares can predict",
+   "description": "Learn how Mendel's pea experiments revealed discrete inheritance, then predict offspring ratios with Punnett squares and practice problems.",
+   "word_count": 1809,
+   "section_count": 11,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "The four-step method"
+    },
+    {
+     "level": 2,
+     "text": "What you will be able to do"
+    },
+    {
+     "level": 2,
+     "text": "Mendel’s pea experiments: why discrete units mattered"
+    },
+    {
+     "level": 2,
+     "text": "Key terms before you fill a square"
+    },
+    {
+     "level": 2,
+     "text": "Worked examples"
+    },
+    {
+     "level": 3,
+     "text": "Example 1: two heterozygous tall pea plants"
+    },
+    {
+     "level": 3,
+     "text": "Example 2: a cross with a short plant and a test cross"
+    },
+    {
+     "level": 2,
+     "text": "Practice set with explained answers"
+    },
+    {
+     "level": 2,
+     "text": "Common mistakes and troubleshooting"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 67,
+    "reported_fact": 5,
+    "inference": 6,
+    "speculation": 2
+   }
+  }
+ ],
+ "sources": [],
+ "claims": [
+  {
+   "page": "/genetics-and-heredity-from-mendel/",
+   "text": "Mendel’s work was published in 1866 and rediscovered around 1900; later work connected inheritance to chromosomes and DNA, and modern techniques have made it possible to read and edit DNA directly .",
+   "modality": "reported_fact",
+   "markers": [
+    3,
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-and-heredity-from-mendel/",
+   "text": "The path keeps that historical arc visible without treating it as a simple story of inevitable progress .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-and-heredity-from-mendel/",
+   "text": "Mendel was a Moravian Augustinian friar working in Brno, and his pea experiments are the starting point for modern genetics .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-and-heredity-from-mendel/",
+   "text": "His key move was quantitative: he counted offspring across many crosses and looked for consistent ratios, rather than relying on impressionistic descriptions .",
+   "modality": "reported_fact",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-and-heredity-from-mendel/",
+   "text": "His “Experiments on Plant Hybrids” was read in 1865 and published in 1866 .",
+   "modality": "reported_fact",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-and-heredity-from-mendel/",
+   "text": "The work was not widely appreciated at the time; its rediscovery in 1900 by Hugo de Vries, Carl Correns and Erich von Tschermak helped launch genetics as a modern discipline .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-and-heredity-from-mendel/",
+   "text": "The 150th anniversary of Mendel’s reading prompted fresh discussion of how far his pea work still frames plant genetics and breeding .",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-and-heredity-from-mendel/",
+   "text": "A dominant allele masks the effect of a recessive allele in a heterozygote; an organism’s genotype is its allele combination, while its phenotype is the observable trait .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-and-heredity-from-mendel/",
+   "text": "Independent assortment describes the independent inheritance of genes on different chromosomes; modern genetics qualifies this when genes are linked on the same chromosome .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-and-heredity-from-mendel/",
+   "text": "A gene can exist in different allele versions, and a change in the DNA sequence can create a new allele .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-and-heredity-from-mendel/",
+   "text": "DNA is copied with very high but not perfect fidelity; changes in sequence are the raw material of genetic variation .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-and-heredity-from-mendel/",
+   "text": "Expression is not uniform: which genes are switched on varies by tissue, developmental stage and environment .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-and-heredity-from-mendel/",
+   "text": "A gene is a contribution, not a verdict; most traits depend on many genes and on environmental conditions .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-and-heredity-from-mendel/",
+   "text": "Fungal genetics, for example, has long connected gene segregation to genomics and gene editing, showing that inheritance principles travel across very different branches of life .",
+   "modality": "statement",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-and-heredity-from-mendel/",
+   "text": "Modern genetic techniques have also expanded from classical crosses to molecular methods for reading and manipulating DNA .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-and-heredity-from-mendel/",
+   "text": "Human height, for example, is not a single-gene trait with a fixed outcome .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-and-heredity-from-mendel/",
+   "text": "Plant genetics shows the practical side of inheritance patterns: crop breeding uses genetic variation to improve yield, disease resistance and other traits, but traits are often polygenic and environment-sensitive .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-and-heredity-from-mendel/",
+   "text": "DNA copying is highly accurate but not perfect, and sequence changes supply the raw material on which evolutionary processes act .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-and-heredity-from-mendel/",
+   "text": "Selection, genetic drift, mutation and migration are among the things that can change frequencies .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-and-heredity-from-mendel/",
+   "text": "In simplified terms, a guide RNA helps direct an enzyme to a matching DNA sequence, where it can cut or otherwise modify the DNA; the cell’s repair systems then produce a change .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-and-heredity-from-mendel/",
+   "text": "But editing is not magic: a change may have unintended effects, may not work in every cell, and may fail to change a trait that is polygenic or strongly environmental .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-and-heredity-from-mendel/",
+   "text": "At a 2015 international summit, scientists and ethicists debated “deep and disturbing questions” around diseases, designer babies and eugenics as experiments moved closer to altering human heredity .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-and-heredity-from-mendel/",
+   "text": "Somatic therapy raises questions about safety and access; germline editing raises additional questions about consent, justice and unintended consequences for future generations .",
+   "modality": "inference",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-and-heredity-from-mendel/",
+   "text": "Science writing on heredity has also warned against looking to genes for quick fixes and has stressed that heredity is more complicated than popular accounts suggest .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-and-heredity-from-mendel/",
+   "text": "These are not all scientific questions; some are moral and political .",
+   "modality": "statement",
+   "markers": [
+    7,
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-and-heredity-from-mendel/",
+   "text": "Definitions below follow standard usage in the sources cited above .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-and-heredity-from-mendel/",
+   "text": "Explanation: a gene is a contribution, not a verdict; most traits depend on many genes and environmental conditions .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-and-heredity-from-mendel/",
+   "text": "Explanation: heritability measures variation in a population, never the fate of an individual .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-and-heredity-from-mendel/",
+   "text": "Explanation: germline editing raises additional questions about consent, unintended heritable effects and justice, which is why human heritable editing has been a focus of international debate .",
+   "modality": "inference",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-and-heredity-from-mendel/",
+   "text": "(2016), “The Full Breadth of Mendel’s Genetics.” A detailed reappraisal of Mendel’s experiments and their wider legacy; useful for learners who want to go beyond textbook summaries .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-and-heredity-from-mendel/",
+   "text": "Mendel – genetics founding father.” Places Mendel in his scientific and historical context and explains why his quantitative approach mattered; suits readers interested in the person behind the peas .",
+   "modality": "reported_fact",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-and-heredity-from-mendel/",
+   "text": "Author not stated (2016), “From Mendel’s discovery on pea to today’s plant genetics and breeding.” A 150th-anniversary perspective connecting Mendel’s work to modern plant breeding; useful for agricultural and botanical examples .",
+   "modality": "reported_fact",
+   "markers": [
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-and-heredity-from-mendel/",
+   "text": "Author not stated (n.d.), “Evolution of Genetic Techniques: Past, Present, and Beyond.” A review-style overview of how genetic methods developed; suitable for readers who want the techniques timeline after the classical genetics lessons .",
+   "modality": "reported_fact",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-and-heredity-from-mendel/",
+   "text": "Wikipedia contributors (n.d.), “Genetics.” A quick reference for definitions and broad orientation; best used as a first pass, not as a final authority .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-and-heredity-from-mendel/",
+   "text": "Wikipedia contributors (n.d.), “History of genetics.” A compact timeline from Mendel to the twentieth century; useful for checking dates and names .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-and-heredity-from-mendel/",
+   "text": "The Guardian (2015), “Scientists debate ethics of human gene editing at international summit.” A readable account of the 2015 summit and the “designer baby” and eugenics concerns; suits readers beginning the ethics module .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-and-heredity-from-mendel/",
+   "text": "The Guardian (2018), “Carl Zimmer: ‘We shouldn’t look to our genes for a quick way to make life better’.” An interview that challenges simple genetic determinism and discusses heredity and gene editing; useful for thinking critically about hype .",
+   "modality": "inference",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/crispr-gene-editing/",
+   "text": "CRISPR is a programmable gene-editing tool borrowed from bacteria: a guide RNA directs a Cas9 enzyme to a chosen DNA sequence, where it cuts, and the cell's own repair machinery then fixes the break .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/crispr-gene-editing/",
+   "text": "CRISPR has moved from obscure laboratory work into parliaments, courtrooms and ethics committees .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/crispr-gene-editing/",
+   "text": "CRISPR is an abbreviation of \"clustered regularly interspaced short palindromic repeats\" .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/crispr-gene-editing/",
+   "text": "The standard laboratory version is a simplified form of a bacterial antiviral defence system: a synthetic guide RNA matches a chosen DNA sequence, and the Cas9 enzyme cuts the DNA at that location, allowing existing genes to be removed or new DNA added .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/crispr-gene-editing/",
+   "text": "Classroom simulations often describe this as a \"search-and-replace\" tool for the genome .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/crispr-gene-editing/",
+   "text": "Earlier methods depended on random mutagenesis, transgenesis or difficult gene-targeting procedures, while CRISPR systems have made targeted modification of genes, regulatory elements and cellular activities possible in mammals, fish, insects, amphibians, reptiles and marine invertebrates .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/crispr-gene-editing/",
+   "text": "In plants it has been used to enhance specialised metabolites, including in medicinal species .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/crispr-gene-editing/",
+   "text": "The technique is often described as precise, cheap and efficient , and recent reporting notes that newer versions aim not just to cut DNA but to change existing genetic code or insert new chunks of DNA, with potential applications beyond genetic disease .",
+   "modality": "statement",
+   "markers": [
+    1,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/crispr-gene-editing/",
+   "text": "Early allogeneic haematopoietic stem cell transplantation is recommended, and CRISPR/Cas-based gene-editing strategies have been investigated as an alternative approach .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/crispr-gene-editing/",
+   "text": "The guide is the \"search\" half; it determines where Cas9 will cut .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/crispr-gene-editing/",
+   "text": "For this condition the relevant cells are blood stem cells, because transplantation of haematopoietic stem cells is already the recommended route .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/crispr-gene-editing/",
+   "text": "If edited cells are returned to the patient, this is a somatic edit: it affects body cells and is not passed to offspring .",
+   "modality": "statement",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/crispr-gene-editing/",
+   "text": "The literature reviewed here presents CRISPR/Cas strategies for DOCK8 deficiency as an area of research rather than routine treatment .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/crispr-gene-editing/",
+   "text": "Early work of this kind is often done in human cells in petri dishes or in model animals before it is considered for patients .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/crispr-gene-editing/",
+   "text": "A guide RNA matches a sequence by base pairing, so the intended site is chosen by sequence similarity .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/crispr-gene-editing/",
+   "text": "That is why the promise of editing is clearest for single-gene conditions, and why \"not all conditions are genetic\" is a necessary correction to over-broad claims .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/crispr-gene-editing/",
+   "text": "In 2025 the US Food and Drug Administration approved gene-edited pigs resistant to porcine reproductive and respiratory syndrome, developed by the company Genus .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/crispr-gene-editing/",
+   "text": "The same reporting notes that such animals are expensive to create, face regulatory barriers and do not always pay off, and that a faster-growing transgenic salmon took about 20 years to approve .",
+   "modality": "inference",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/crispr-gene-editing/",
+   "text": "| Well established | Open or contested | |---|---| | CRISPR-Cas9 can be directed to cut chosen DNA sequences in many organisms | How often a given guide cuts elsewhere, and what that means over time, depends on context and must be tested | | --- | --- | | Somatic edits in body cells are not inherited; germline edits could be passed to future generations | Whether and under what safeguards heritable human editing should ever be allowed | | --- | --- | | Gene-edited pigs resistant to PRRS were approved for food in the US in 2025 | How quickly edited animals and crops reach markets, and who bears the costs and benefits |",
+   "modality": "speculation",
+   "markers": [
+    1,
+    2,
+    5,
+    9,
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/crispr-gene-editing/",
+   "text": "In the UK, the law allows gene editing in body cells (somatic editing) but bans editing embryos, eggs or sperm to create a child, because those changes would pass to every future generation .",
+   "modality": "statement",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/crispr-gene-editing/",
+   "text": "Discussion of CRISPR has moved into courtrooms, parliaments, ethics committees and public debate precisely because it raises questions about health, equity, power and the limits of human intervention in nature .",
+   "modality": "inference",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/crispr-gene-editing/",
+   "text": "Some teach the molecular biology through a simulation and then have learners take roles in ethical scenarios , and others pose the question directly as \"how far should we go?\" .",
+   "modality": "statement",
+   "markers": [
+    11,
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/crispr-gene-editing/",
+   "text": "Answer: the guide directs Cas9 to a matching sequence ; the cell then repairs the cut, and repair can produce a correct edit, a random insertion or deletion, or no change.",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/crispr-gene-editing/",
+   "text": "UK law permits somatic editing and bans heritable editing to create a child .",
+   "modality": "statement",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/crispr-gene-editing/",
+   "text": "Answer: a single-gene disorder can be traced to one gene and one specific change .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/crispr-gene-editing/",
+   "text": "By contrast, the reporting reviewed here notes that not all conditions are genetic , and traits that are not caused by a single gene are not targeted by the same simple logic.",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/crispr-gene-editing/",
+   "text": "Answer: it means regulators have approved the animals for food use in the US in 2025 .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/crispr-gene-editing/",
+   "text": "It does not mean gene editing is cheap, fast or generally accepted; the same reporting notes high costs, regulatory barriers and a long approval history for other modified animals .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/crispr-gene-editing/",
+   "text": "Those are value and governance questions, which is why CRISPR debate has spread into parliaments and ethics committees .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/self-test/",
+   "text": "It matters because genetics questions often ask you to apply ratios, interpret evidence and explain mechanisms, not just recall definitions .",
+   "modality": "statement",
+   "markers": [
+    1,
+    5,
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/self-test/",
+   "text": "This page is modelled on exam-style and retrieval-practice questions that ask for explanation, ratios, Punnett squares and definitions .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2,
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/self-test/",
+   "text": "The four possible combinations are TT, Tt, Tt and tt; because T is dominant, TT and Tt plants are tall, while only tt plants are short .",
+   "modality": "statement",
+   "markers": [
+    1,
+    7,
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/self-test/",
+   "text": "Only bb shows the recessive phenotype, and it occupies one of the four equally likely Punnett-square cells .",
+   "modality": "inference",
+   "markers": [
+    1,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/self-test/",
+   "text": "A roughly 1:1 ratio of tall to short offspring fits a Tt × tt cross, in which half the expected offspring are Tt and half are tt .",
+   "modality": "inference",
+   "markers": [
+    1,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/self-test/",
+   "text": "Previous offspring do not change the probability for the next fertilisation; a 3:1 ratio is an expectation, not a guarantee for a small family .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/self-test/",
+   "text": "Explanation: the sequence of these bases carries genetic information, and complementary pairing allows DNA to be copied and read accurately .",
+   "modality": "statement",
+   "markers": [
+    1,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/self-test/",
+   "text": "The outcome depends on where the change occurs and on the role of the protein; a mutation can lead to a change in protein structure, but that is not the same as guaranteeing a visible change .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/self-test/",
+   "text": "A pedigree can suggest this pattern, but it does not by itself prove the mechanism .",
+   "modality": "statement",
+   "markers": [
+    7,
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/self-test/",
+   "text": "Explanation: genotype and phenotype are different concepts; a gene contributes to a trait, but it is not a fixed verdict on the observable characteristic .",
+   "modality": "statement",
+   "markers": [
+    3,
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/self-test/",
+   "text": "A typical somatic, or body, cell is diploid and carries two sets, so it has twice the number found in the sperm .",
+   "modality": "reported_fact",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/self-test/",
+   "text": "Answer: genetic engineering is the transfer or modification of DNA between organisms using biotechnology .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/self-test/",
+   "text": "Ordinary inheritance passes alleles from parents to offspring through reproduction; genetic engineering changes DNA directly in a laboratory or clinical setting, without waiting for a natural cross .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/self-test/",
+   "text": "Genetic engineering can alter DNA, but that does not guarantee a cure or eliminate environmental contributions to disease .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/self-test/",
+   "text": "A good answer separates what the technology can do from whether it should be used, and says which values or safeguards would need to be met .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/further-reading-mendel-dna-and-gene/",
+   "text": "If you want a reliable reading route from Mendel’s peas to modern gene editing, start with a short historical overview, then read a primary account of the pea experiments, a peer-reviewed crop-breeding review and a recent academic editorial, and finish with a bibliography on eugenics to understand how genetics has been misused .",
+   "modality": "statement",
+   "markers": [
+    1,
+    4,
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/further-reading-mendel-dna-and-gene/",
+   "text": "The historical narrative explains that modern genetics began with breeding experiments long before anyone knew DNA existed, and that blending inheritance was a common early idea before discrete inheritance was established .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/further-reading-mendel-dna-and-gene/",
+   "text": "Mendel’s pea experiments of 1865–1866 then become the point where crop breeding became a predictive science rather than selection by observation alone .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/further-reading-mendel-dna-and-gene/",
+   "text": "From there, a review of crop breeding and a 2024 editorial on gene-targeted diagnostics show how far the questions have travelled .",
+   "modality": "statement",
+   "markers": [
+    4,
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/further-reading-mendel-dna-and-gene/",
+   "text": "| Resource | Type and date | Why it is worth reading | Who it suits | |---|---|---|---| | Mendel’s 1865–1866 pea-hybrid experiments | Primary source; dates given in the crop-breeding review | The original reasoning behind discrete inheritance; read in a modern translation or scholarly edition so that nineteenth-century terms do not mislead | Advanced high-school and early-university students | | --- | --- | --- | --- | | Brem, “150 years Gregor Mendel – from counting peas to gene editing” | Lecture-based PDF, based on a 2016 Vienna lecture | Connects Mendel’s counting and ratios directly to modern gene editing; useful bridge between eighteenth- and twenty-first-century questions | Adults and teachers who want a readable bridge | | --- | --- | --- | --- | | Science-X, “The History of Genetics: From Mendel’s Peas to Genome Editing” | Web history; author and date not stated | Explains blending inheritance, the invisibility of early inheritance patterns and the journey to genome sequencing and editing | Beginners and general readers | | Frontiers in Molecular Medicine, “Celebrating the 200th Mendel’s anniversary: gene-targeted diagnostics and therapies for cancer” | Journal editorial, 2024 | Shows how Mendel’s quantitative work is treated as the foundation for gene-targeted diagnostics and cancer therapy | Early-university students and clinicians | | Ranga, Rohit, Kongbrailatpam and Kashyap, “From Mendel to genome editing: How crop breeding strategies evolved and where they are heading” | Peer-reviewed review, 2026 | Organises breeding history into six eras, from pre-Mendelian selection to genomic selection, and sets out yield and climate pressures | Students interested in agriculture, plants and food security | | Same crop-breeding review, PDF version | PDF, 2026 | Same evidence in a format that is easier to annotate or print | Readers who prefer offline study | | “Bibliography of eugenics” | Encyclopedic bibliography; date not stated | Covers scholarship on the ethics, science, law, culture and contemporary debates around eugenics, and makes clear that eugenics is largely discredited | Readers moving from technical genetics to its social history | | “Bibliography of the history of eugenics” | Companion bibliography named in the eugenics bibliography | Points to historical works on how genetics was used to justify forced sterilisation and other abuses | Advanced readers and ethics students |",
+   "modality": "reported_fact",
+   "markers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/further-reading-mendel-dna-and-gene/",
+   "text": "The most substantial item in this list is the crop-breeding review, which treats the history of breeding as six eras and notes that crop breeding has shaped food supply for around 12,000 years, yet only became predictive after Mendel’s 1865–1866 pea experiments .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/further-reading-mendel-dna-and-gene/",
+   "text": "It also grounds the modern urgency: yield gains in major cereals and oilseeds are below the roughly 2.4% a year needed to double production by 2050, and climate change adds further pressure .",
+   "modality": "inference",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/further-reading-mendel-dna-and-gene/",
+   "text": "Read the HTML version for links and the PDF for careful note-taking .",
+   "modality": "statement",
+   "markers": [
+    5,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/further-reading-mendel-dna-and-gene/",
+   "text": "It presents his quantitative analytical work as establishing the basic principles of heredity and the scientific foundations of classical genetics, then connects that legacy to modern gene-targeted diagnostics and therapies for cancer .",
+   "modality": "reported_fact",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/further-reading-mendel-dna-and-gene/",
+   "text": "It explains that early explanations of inheritance were speculative and that blending inheritance was a common idea before discrete factors were established .",
+   "modality": "speculation",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/further-reading-mendel-dna-and-gene/",
+   "text": "It then moves to genome sequencing, disease-associated variants and gene editing .",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/further-reading-mendel-dna-and-gene/",
+   "text": "That makes it suitable for a first read, but not for citation as a primary authority; the crop-breeding review and the Frontiers editorial carry more academic weight .",
+   "modality": "statement",
+   "markers": [
+    4,
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/further-reading-mendel-dna-and-gene/",
+   "text": "For finding further book reviews, a journal’s review section can be a useful model, though the one listed here is not genetics-specific and should be used as a way of locating review essays rather than as a core text .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/further-reading-mendel-dna-and-gene/",
+   "text": "The crop-breeding review brings the story to genome editing and asks where breeding is heading, but it does so mainly through agriculture and food security rather than through human heritable editing .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/further-reading-mendel-dna-and-gene/",
+   "text": "The Frontiers editorial connects Mendel to gene-targeted diagnostics and cancer therapies .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/further-reading-mendel-dna-and-gene/",
+   "text": "It describes eugenics as a largely discredited set of beliefs and practices that aimed to improve the genetic quality of a human population, and it records that eugenicists attempted to alter the frequency of phenotypes by inhibiting the fertility of those considered inferior, often through forced sterilisation, or promoting that of those considered superior .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/further-reading-mendel-dna-and-gene/",
+   "text": "The bibliography covers scholarship on ethics, science, law, culture and contemporary debates, and its companion list covers historical works, so it is a route into the social and ethical record rather than a single verdict .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/further-reading-mendel-dna-and-gene/",
+   "text": "A primary account of Mendel’s experiments is evidence for what Mendel reported; the crop-breeding review is a synthesis across eras ; the Frontiers piece is an editorial ; the Science-X article is a web history ; and the eugenics bibliography is a guide to scholarship .",
+   "modality": "reported_fact",
+   "markers": [
+    1,
+    3,
+    4,
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/further-reading-mendel-dna-and-gene/",
+   "text": "Mendel’s pea experiments and the subsequent quantitative tradition are well-established historical and scientific ground .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/further-reading-mendel-dna-and-gene/",
+   "text": "Eugenics is largely discredited, and its history includes forced sterilisation and other abuses .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/further-reading-mendel-dna-and-gene/",
+   "text": "That is enough for a first reading route, but a reader who wants a book-length treatment should use the eugenics bibliographies as a finding aid and look for specialist ethics and history collections .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-glossary-alleles-genotypes/",
+   "text": "This glossary explains the core vocabulary of genetics and heredity in plain language, from allele to CRISPR .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-glossary-alleles-genotypes/",
+   "text": "The definitions follow the sense used by reputable genetics glossaries, including the NHGRI Talking Glossary and the CDC genomics glossary .",
+   "modality": "statement",
+   "markers": [
+    3,
+    4,
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-glossary-alleles-genotypes/",
+   "text": "Where sources differ slightly in wording, the definition here keeps the simplest accurate version and points to an authoritative glossary for cross-checking .",
+   "modality": "statement",
+   "markers": [
+    4,
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-glossary-alleles-genotypes/",
+   "text": "The NHGRI Talking Glossary contains nearly 250 terms explained by scientists and professionals ; ThinkGenetic offers a patient-facing glossary of genetic terms ; and broader cellular and molecular biology glossaries help with terms that cross disciplinary boundaries .",
+   "modality": "statement",
+   "markers": [
+    7,
+    9,
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-glossary-alleles-genotypes/",
+   "text": "An outline of biology is useful for seeing how genetics sits within wider biological study .",
+   "modality": "statement",
+   "markers": [
+    13
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-glossary-alleles-genotypes/",
+   "text": "The distinction between a gene and an allele is central: a gene is a unit of heredity, while alleles are the different versions of that sequence found at a given location .",
+   "modality": "reported_fact",
+   "markers": [
+    4,
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-glossary-alleles-genotypes/",
+   "text": "Likewise, genotype describes the alleles an organism carries, while phenotype describes what can be observed .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-glossary-alleles-genotypes/",
+   "text": "| Term | Plain-language definition | |---|---| | Gene | A unit of heredity made of DNA; a segment that carries information used by the organism . | | --- | --- | | Allele | One of two or more versions of the DNA sequence at a given genomic location; an individual typically inherits two, one from each parent . | | --- | --- | | Locus | The position of a gene or DNA sequence on a chromosome; alleles are alternative forms at the same locus . | | Genotype | The combination of alleles an individual carries for a gene or set of genes . | | Phenotype | The observable or measurable characteristics of an individual . | | Homozygous | Having two identical alleles at a given genomic location . | | Heterozygous | Having two different alleles at a given genomic location . | | Dominant | An allele whose effect is expressed when only one copy is present; used in patterns such as autosomal dominant inheritance . | | Recessive | An allele whose associated trait typically appears only when two copies are present; carriers may have one copy without showing the trait . | | Carrier | A person who carries and can pass on a genomic variant associated with a disease or trait inherited in an autosomal recessive or sex-linked manner, but who does not show symptoms . | | Heredity | The passing of traits from parents to offspring . | | Trait | A specific characteristic of an organism, such as flower colour or blood group . |",
+   "modality": "statement",
+   "markers": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    8,
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-glossary-alleles-genotypes/",
+   "text": "DNA carries hereditary information; it is packaged into chromosomes containing many genes .",
+   "modality": "statement",
+   "markers": [
+    6,
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-glossary-alleles-genotypes/",
+   "text": "Humans have 23 pairs of chromosomes in most cells: 22 pairs of autosomes and one pair of sex chromosomes .",
+   "modality": "statement",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-glossary-alleles-genotypes/",
+   "text": "| Term | Plain-language definition | |---|---| | DNA | The molecule that carries hereditary information . | | --- | --- | | Base | One of the four chemical letters of DNA: adenine (A), cytosine (C), guanine (G) and thymine (T) . | | --- | --- | | Base pair | Two nucleotides chemically bound together on opposite complementary DNA or RNA strands . | | Chromosome | A packaged molecule of DNA containing a single long piece of DNA and many genes . | | Autosome | Any chromosome other than a sex chromosome; humans have 22 pairs . | | Sex chromosome | One of the pair of chromosomes that can be XX or XY in humans . | | Genome | The complete set of genetic material in an organism . | | Diploid | Having two sets of chromosomes; a zygote is diploid, and the cells arising from it are too . | | Gene expression | The process by which information in a gene is used to produce a functional product . | | Mutation | A change in DNA sequence . | | De novo mutation | A new DNA change that did not come from either parent; it can be passed on if present in the germline . | | Variation | Differences in DNA sequence or traits among individuals . |",
+   "modality": "statement",
+   "markers": [
+    1,
+    4,
+    6,
+    8,
+    10,
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-glossary-alleles-genotypes/",
+   "text": "A Punnett square predicts the probabilities of offspring genotypes and phenotypes in simple crosses .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-glossary-alleles-genotypes/",
+   "text": "A pedigree is used to analyse how a trait runs through a family, for example against autosomal dominant, recessive or X-linked patterns .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-glossary-alleles-genotypes/",
+   "text": "CRISPR belongs to the vocabulary of genetic engineering and biotechnology .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-glossary-alleles-genotypes/",
+   "text": "| Term | Plain-language definition | |---|---| | Punnett square | A grid used to predict the possible genotypes and phenotype probabilities of offspring from parental alleles, especially in monohybrid and dihybrid crosses . | | --- | --- | | Monohybrid cross | A cross that follows one gene or trait . | | --- | --- | | Dihybrid cross | A cross that follows two genes or traits . | | Pedigree | A family-tree diagram used to analyse the inheritance of a trait, such as autosomal dominant, recessive or X-linked patterns . | | Sex-linked trait | A trait associated with a gene on a sex chromosome; examples include haemophilia and colour blindness . | | CRISPR | A gene-editing technology used to modify DNA . | | Genetic engineering | The use of biotechnology to alter an organism's DNA . | | Gene therapy | An approach to treatment that aims to alter gene function in a patient's cells . | | Bioethics | The study of ethical questions raised by biology, medicine and biotechnology, including genetic engineering . |",
+   "modality": "statement",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-glossary-alleles-genotypes/",
+   "text": "A gene is the unit of inheritance; an allele is one version of it .",
+   "modality": "statement",
+   "markers": [
+    4,
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-glossary-alleles-genotypes/",
+   "text": "The genotype is the allele combination; the phenotype is what can be observed .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-glossary-alleles-genotypes/",
+   "text": "Homozygous means two identical alleles; heterozygous means two different alleles .",
+   "modality": "statement",
+   "markers": [
+    4,
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-glossary-alleles-genotypes/",
+   "text": "A chromosome contains a long piece of DNA with many genes .",
+   "modality": "statement",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-glossary-alleles-genotypes/",
+   "text": "A mutation is a change in DNA sequence; variation is the difference between individuals that may result from mutation and other processes .",
+   "modality": "statement",
+   "markers": [
+    1,
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-learning-path-from-mendels-peas/",
+   "text": "The staging follows the field's own trajectory from discrete units of inheritance to molecular genetics and precision editing , but it treats that history as a sequence of problems to solve rather than a list of dates to memorise.",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-learning-path-from-mendels-peas/",
+   "text": "The module order is modelled on existing open genetics pathways, which typically group study into themed tours such as chromosomes, cellular reproduction, Mendelian inheritance and non-Mendelian inheritance , and on study roadmaps that sequence DNA structure and replication before the central dogma of molecular biology .",
+   "modality": "statement",
+   "markers": [
+    2,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-learning-path-from-mendels-peas/",
+   "text": "His famous red-by-white flower cross produced all red offspring rather than the pink that a blending model predicted; the next generation included white-flowered plants again, which pointed to discrete dominant and recessive factors rather than blended colour .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-learning-path-from-mendels-peas/",
+   "text": "Those factors were later called genes, and alternative versions of a gene are alleles .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-learning-path-from-mendels-peas/",
+   "text": "Learners treat a 3:1 ratio as a guarantee for each family rather than a probability per offspring; they forget that \"dominant\" describes expression in a heterozygote and says nothing about how common an allele is in a population; and they blur genotype (allele combination) with phenotype (observable trait) .",
+   "modality": "inference",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-learning-path-from-mendels-peas/",
+   "text": "Historians of science argue that the tidy textbook Mendel, who apparently discovered modern genetics single-handed, misrepresents both his methods and the route genetics actually took .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-learning-path-from-mendels-peas/",
+   "text": "The historical markers give this stage its spine: Mendel's pea work in the 1850s–60s, DNA first isolated in 1869, genes proposed in the 1900s, DNA linked to inheritance around 1943, and the double helix solved in 1953 .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-learning-path-from-mendels-peas/",
+   "text": "The modules cover nucleotide composition and base-pairing rules, the double helix, chromosomes and genes, and the flow of information from DNA to RNA to protein .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-learning-path-from-mendels-peas/",
+   "text": "A useful classroom-scale exercise is to write the complementary strand for a short DNA sequence and then mark where a single base change would or would not alter the resulting protein; whether it matters depends on the position and on the protein's role .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-learning-path-from-mendels-peas/",
+   "text": "The final module raises the point that most traits depend on many genes and on environment, so genotype is a contribution rather than a verdict .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-learning-path-from-mendels-peas/",
+   "text": "Learners who want the whole-genome view should note that recent teaching emphasises studying genomes rather than isolated genes .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-learning-path-from-mendels-peas/",
+   "text": "Existing courses explicitly split Mendelian from non-Mendelian inheritance, covering incomplete dominance, codominance, sex-linked patterns and the many other factors that shape gene expression .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-learning-path-from-mendels-peas/",
+   "text": "Claims about editing's potential for health, food security and environmental sustainability are real and worth taking seriously , but they have to be weighed against off-target effects, delivery problems and the fact that many traits are polygenic and environmentally sensitive.",
+   "modality": "inference",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-learning-path-from-mendels-peas/",
+   "text": "Progress gates of the kind used here—modules with defined outcomes, with satisfactory completion required before advancing—are standard in staged professional curricula, even though those programmes sit far above this level .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-learning-path-from-mendels-peas/",
+   "text": "A genetics cluster of ten pathways, grouped into themed tours on chromosomes, cellular reproduction, Mendelian inheritance and non-Mendelian inheritance, covers much of Stages 1–3 .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-learning-path-from-mendels-peas/",
+   "text": "A school-level revision guide gives a compact account of Mendel, dominance and the later naming of genes .",
+   "modality": "reported_fact",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-learning-path-from-mendels-peas/",
+   "text": "A classroom lesson on Mendel and beyond supplies the timeline from the 1850s to 1953 and the shift towards whole genomes .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-learning-path-from-mendels-peas/",
+   "text": "A milestone-style study roadmap is useful for tracking progress and for its DNA-structure and central-dogma sequencing .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-learning-path-from-mendels-peas/",
+   "text": "Readers thinking ahead to health careers can look at professional genetics and genomics catalogues and clinical training curricula, which show how the same material becomes modular and assessed at a specialist level .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-learning-path-from-mendels-peas/",
+   "text": "First, no controlled trial shows that this particular five-stage sequence produces better learning than alternatives; the ordering rests on the logical dependence of the concepts and on published teaching sequences, not on experimental evidence for this exact curriculum .",
+   "modality": "reported_fact",
+   "markers": [
+    4,
+    7,
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-learning-path-from-mendels-peas/",
+   "text": "Second, the popular history of Mendel is contested, so the Stage 1 account should be treated as a model of inheritance rather than an accurate reconstruction of his practice .",
+   "modality": "disputed",
+   "markers": [
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/genetics-learning-path-from-mendels-peas/",
+   "text": "Claims about gene-editing applications are also still moving, which is why Stage 5 is framed around evaluating evidence rather than around settled conclusions .",
+   "modality": "inference",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mendels-pea-crosses-what-punnett-squares/",
+   "text": "For a cross between two heterozygous tall pea plants (Tt × Tt), the expected genotype ratio is 1 TT: 2 Tt: 1 tt and the phenotype ratio is 3 tall: 1 short, so each offspring has a 25% chance of being short .",
+   "modality": "statement",
+   "markers": [
+    1,
+    4,
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mendels-pea-crosses-what-punnett-squares/",
+   "text": "Each gamete carries one allele from each parent, not both .",
+   "modality": "statement",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mendels-pea-crosses-what-punnett-squares/",
+   "text": "Put one parent’s gametes across the top and the other’s down the side, combine them in each cell, then count genotypes and phenotypes separately .",
+   "modality": "statement",
+   "markers": [
+    1,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mendels-pea-crosses-what-punnett-squares/",
+   "text": "Gregor Mendel (1822–1884) studied inheritance in pea plants in the mid-nineteenth century .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mendels-pea-crosses-what-punnett-squares/",
+   "text": "When those offspring were crossed with each other, most produced red flowers but some produced white flowers again .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mendels-pea-crosses-what-punnett-squares/",
+   "text": "Mendel concluded that inheritance was determined by “units” passed to descendants unchanged; we now call those units genes .",
+   "modality": "reported_fact",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mendels-pea-crosses-what-punnett-squares/",
+   "text": "Mendel worked before chromosomes, genes and meiosis were understood, and he chose a simple biological system that allowed controlled crosses .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mendels-pea-crosses-what-punnett-squares/",
+   "text": "His paper “Experiments on plant hybrids” appeared in 1866, but its importance was not widely recognised until after his death .",
+   "modality": "statement",
+   "markers": [
+    6,
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mendels-pea-crosses-what-punnett-squares/",
+   "text": "A gene is a unit of inheritance; an allele is one version of that gene, such as the tall or short version in pea plants .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mendels-pea-crosses-what-punnett-squares/",
+   "text": "Genotype means the combination of alleles an organism carries, while phenotype means the observable characteristic—the difference between the letters and the look .",
+   "modality": "statement",
+   "markers": [
+    3,
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mendels-pea-crosses-what-punnett-squares/",
+   "text": "| Term | Meaning in this lesson | |---|---| | Gene | A unit of inheritance; Mendel’s “factor” | | --- | --- | | Allele | One alternative version of a gene, such as T or t | | --- | --- | | Genotype | The allele combination, for example TT, Tt or tt | | Phenotype | The observable trait, such as tall or short | | Homozygous | Having two identical alleles, such as TT or tt | | Heterozygous | Having two different alleles, such as Tt | | Dominant | An allele that is expressed in a heterozygote | | Recessive | An allele whose effect is hidden in a heterozygote but appears when two copies are present | | Gamete | A sex cell that carries one allele of each gene pair | | Monohybrid cross | A cross following one gene with two alleles | | Punnett square | A grid used to predict possible offspring genotypes and their probabilities | | Test cross | A cross used to infer an unknown genotype, usually by crossing with a homozygous recessive plant |",
+   "modality": "statement",
+   "markers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    9,
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mendels-pea-crosses-what-punnett-squares/",
+   "text": "TT and Tt plants are tall, while tt plants are short, so the phenotype ratio is 3 tall: 1 short .",
+   "modality": "statement",
+   "markers": [
+    1,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mendels-pea-crosses-what-punnett-squares/",
+   "text": "A family of four is not guaranteed to contain exactly three tall plants and one short plant; even with a 25% chance of short offspring, all four could be tall by chance .",
+   "modality": "speculation",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mendels-pea-crosses-what-punnett-squares/",
+   "text": "The genotype ratio is 1 Tt: 1 tt, and the phenotype ratio is 1 tall: 1 short .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mendels-pea-crosses-what-punnett-squares/",
+   "text": "If it is Tt, about half the offspring are expected to be short .",
+   "modality": "inference",
+   "markers": [
+    5,
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mendels-pea-crosses-what-punnett-squares/",
+   "text": "Explanation: a TT parent would produce only tall Tt offspring with a tt plant; a roughly 1:1 ratio of tall to short offspring fits a Tt × tt cross .",
+   "modality": "inference",
+   "markers": [
+    4,
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mendels-pea-crosses-what-punnett-squares/",
+   "text": "Explanation: each fertilisation is independent, so previous offspring do not change the probability for the next one .",
+   "modality": "statement",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mendels-pea-crosses-what-punnett-squares/",
+   "text": "For more practice, the University of Utah worksheet covers the basics of Mendelian inheritance and Punnett squares , and a graded problem set includes monohybrid crosses, working backwards, test crosses and more advanced cases .",
+   "modality": "statement",
+   "markers": [
+    5,
+    11
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mendels-pea-crosses-what-punnett-squares/",
+   "text": "A short revision guide also walks through Mendel’s laws, ratios and practice problems .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mendels-pea-crosses-what-punnett-squares/",
+   "text": "The top row and side column should list gametes, such as T and t, not parental genotypes such as Tt .",
+   "modality": "statement",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mendels-pea-crosses-what-punnett-squares/",
+   "text": "A gamete carries one allele of the gene in question, so Tt produces T or t gametes, not Tt gametes .",
+   "modality": "statement",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mendels-pea-crosses-what-punnett-squares/",
+   "text": "Count the letters first, then translate them into appearance .",
+   "modality": "statement",
+   "markers": [
+    1,
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mendels-pea-crosses-what-punnett-squares/",
+   "text": "Treating “dominant” as “more common” or “stronger.” Dominant means the allele is expressed in a heterozygote; it does not mean the allele is more frequent in a population .",
+   "modality": "statement",
+   "markers": [
+    2,
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mendels-pea-crosses-what-punnett-squares/",
+   "text": "The 3:1 ratio is an expected proportion, not a rule that every family of four must contain three tall plants and one short plant .",
+   "modality": "statement",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mendels-pea-crosses-what-punnett-squares/",
+   "text": "Most characteristics are influenced by multiple genes, and some are also affected by the environment; simple single-gene dominance is a model, not a universal description .",
+   "modality": "statement",
+   "markers": [
+    10
+   ],
+   "refs": []
+  },
+  {
+   "page": "/mendels-pea-crosses-what-punnett-squares/",
+   "text": "A Punnett square gives probabilities under a simple model; it does not predict the exact offspring of a particular couple or plant .",
+   "modality": "reported_fact",
+   "markers": [
+    10
+   ],
+   "refs": []
+  }
+ ]
+}

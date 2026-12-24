@@ -1,0 +1,62 @@
+{
+  "pages": [
+    {
+      "archetype": "educational",
+      "item_count": 0,
+      "page_role": "overview",
+      "source": "front_matter",
+      "title": "How heredity works from Mendel's peas to CRISPR"
+    },
+    {
+      "archetype": "educational",
+      "item_count": 5,
+      "page_role": "lesson",
+      "source": "front_matter",
+      "title": "CRISPR gene editing: what it can and cannot settle"
+    },
+    {
+      "archetype": "educational",
+      "item_count": 1,
+      "page_role": "check_understanding",
+      "source": "front_matter",
+      "title": "Check your understanding: genetics questions and explained answers"
+    },
+    {
+      "archetype": "educational",
+      "item_count": 34,
+      "page_role": "glossary",
+      "source": "front_matter",
+      "title": "Genetics glossary: alleles, genotypes and CRISPR explained"
+    },
+    {
+      "archetype": "educational",
+      "item_count": 7,
+      "page_role": "learning_path",
+      "source": "front_matter",
+      "title": "Genetics learning path: from Mendel's peas to CRISPR"
+    },
+    {
+      "archetype": "educational",
+      "item_count": 6,
+      "page_role": "lesson",
+      "source": "front_matter",
+      "title": "Mendel's pea crosses: what Punnett squares can predict"
+    }
+  ],
+  "role_counts": {
+    "check_understanding": 1,
+    "glossary": 1,
+    "learning_path": 1,
+    "lesson": 2,
+    "overview": 1
+  },
+  "schema_version": 1,
+  "site": {
+    "archetype": "educational",
+    "brief_chars": 914,
+    "confidence": "high",
+    "scores": {},
+    "source": "config",
+    "workflow_config_found": true
+  }
+}

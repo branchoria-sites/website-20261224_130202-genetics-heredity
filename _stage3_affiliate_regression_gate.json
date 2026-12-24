@@ -1,0 +1,120 @@
+{
+  "generated_at": "2026-12-24T13:09:47",
+  "passed": true,
+  "baseline": {
+    "article_pages": 8,
+    "amazon_specific_pages": 0,
+    "amazon_fallback_pages": 0,
+    "ebay_specific_pages": 0,
+    "ebay_fallback_pages": 0,
+    "pages": {
+      "Genetics_and_heredity_from_Mendel_b1954e": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Genetics_and_heredity_from_Mendel_b1954e_index": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      }
+    }
+  },
+  "current": {
+    "article_pages": 8,
+    "amazon_specific_pages": 0,
+    "amazon_fallback_pages": 0,
+    "ebay_specific_pages": 0,
+    "ebay_fallback_pages": 0,
+    "pages": {
+      "Genetics_and_heredity_from_Mendel_b1954e": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Genetics_and_heredity_from_Mendel_b1954e_index": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      }
+    }
+  },
+  "shared_pages_compared": 8,
+  "regressions": []
+}

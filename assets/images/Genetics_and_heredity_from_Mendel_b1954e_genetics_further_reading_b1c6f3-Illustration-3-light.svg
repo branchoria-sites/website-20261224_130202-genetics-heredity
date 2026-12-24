@@ -1,0 +1,451 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" data-theme="light" data-semantic-intent="taxonomy_list" data-relation-type="taxonomy" data-site-visual-identity="signal-cobalt" role="img">
+  <title>Six Eras of Crop Breeding Evolution</title>
+  <style>:root {
+    --background: #f8fafc;
+    --panel: #ffffff;
+    --primary-text: #0f172a;
+    --muted-text: #64748b;
+    --inverse-text: #ffffff;
+    --border: #e2e8f0;
+    --shadow-color: #000000;
+    --icon-glow-color: #ffffff;
+    --icon-pad-bg: #1e293b;
+    --art-glow: #0891b2;
+    --art-glow-opacity: 0.10;
+    --art-sheen: #ffffff;
+    --art-sheen-opacity: 0.34;
+    --art-shadow: #0f172a;
+    --art-shadow-opacity: 0.14;
+    --art-muted-line: #94a3b8;
+    --art-panel-tint: #f1f5f9;
+    --semantic-risk: #b91c1c;
+    --semantic-warning: #c2410c;
+    --semantic-uncertain: #a16207;
+    --semantic-evidence: #1d4ed8;
+    --semantic-claim: #6d28d9;
+    --semantic-positive: #15803d;
+    --semantic-outcome: #0e7490;
+    --onion-separator: #000000;
+    --font-family: 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    --radius-xl: 16px;
+    --font-family-headline: 'Segoe UI Variable Display', 'Aptos Display', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif;
+    --font-family-body: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif;
+    --font-heading: var(--font-family-headline);
+    --font-body: var(--font-family-body);
+    --font-size-h1: 64px;
+    --font-size-h2: 42px;
+    --font-size-h3: 29px;
+    --font-size-body: 21px;
+    --font-size-caption: 17px;
+    --secondary-text: var(--muted-text);
+    --panel-border: var(--border);
+    --font-weight-normal: 400;
+    --font-weight-medium: 500;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+    --spacing-gutter-pct: 0.07;
+    --spacing-top-pct: 0.15;
+    --spacing-bottom-pct: 0.07;
+    --spacing-title-y-pct: 0.055;
+    --accent-1: #1d4ed8;
+    --accent-text-1: #1d4ed8;
+    --accent-2: #2563eb;
+    --accent-text-2: #2563eb;
+    --accent-3: #4f46e5;
+    --accent-text-3: #4f46e5;
+    --accent-4: #6d28d9;
+    --accent-text-4: #6d28d9;
+    --accent-5: #0369a1;
+    --accent-text-5: #0369a1;
+    --accent-6: #c2410c;
+    --accent-text-6: #c2410c;
+    --accent-7: #1d4ed8;
+    --accent-text-7: #1d4ed8;
+    --accent-8: #2563eb;
+    --accent-text-8: #2563eb;
+    --accent-9: #4f46e5;
+    --accent-text-9: #4f46e5;
+    --accent-10: #6d28d9;
+    --accent-text-10: #6d28d9;
+    --accent-11: #0369a1;
+    --accent-text-11: #0369a1;
+    --accent-12: #c2410c;
+    --accent-text-12: #c2410c;
+}
+:root[data-theme="dark"] {
+    --background: #0f172a;
+    --panel: #1e293b;
+    --primary-text: #f1f5f9;
+    --muted-text: #94a3b8;
+    --inverse-text: #0f172a;
+    --border: #334155;
+    --shadow-color: #000000;
+    --icon-glow-color: #ffffff;
+    --icon-pad-bg: #1e293b;
+    --art-glow: #7dd3fc;
+    --art-glow-opacity: 0.18;
+    --art-sheen: #ffffff;
+    --art-sheen-opacity: 0.18;
+    --art-shadow: #000000;
+    --art-shadow-opacity: 0.28;
+    --art-muted-line: #64748b;
+    --art-panel-tint: #1e293b;
+    --semantic-risk: #f87171;
+    --semantic-warning: #fb923c;
+    --semantic-uncertain: #fbbf24;
+    --semantic-evidence: #60a5fa;
+    --semantic-claim: #c084fc;
+    --semantic-positive: #4ade80;
+    --semantic-outcome: #22d3ee;
+    --onion-separator: #ffffff;
+    --accent-1: #93c5fd;
+    --accent-text-1: #93c5fd;
+    --accent-2: #60a5fa;
+    --accent-text-2: #60a5fa;
+    --accent-3: #818cf8;
+    --accent-text-3: #818cf8;
+    --accent-4: #a78bfa;
+    --accent-text-4: #a78bfa;
+    --accent-5: #38bdf8;
+    --accent-text-5: #38bdf8;
+    --accent-6: #fb923c;
+    --accent-text-6: #fb923c;
+    --accent-7: #93c5fd;
+    --accent-text-7: #93c5fd;
+    --accent-8: #60a5fa;
+    --accent-text-8: #60a5fa;
+    --accent-9: #818cf8;
+    --accent-text-9: #818cf8;
+    --accent-10: #a78bfa;
+    --accent-text-10: #a78bfa;
+    --accent-11: #38bdf8;
+    --accent-text-11: #38bdf8;
+    --accent-12: #fb923c;
+    --accent-text-12: #fb923c;
+}
+:root[data-theme="light"] {
+    --background: #f8fafc;
+    --panel: #ffffff;
+    --primary-text: #0f172a;
+    --muted-text: #64748b;
+    --inverse-text: #ffffff;
+    --border: #e2e8f0;
+    --shadow-color: #000000;
+    --icon-glow-color: #ffffff;
+    --icon-pad-bg: #1e293b;
+    --art-glow: #0891b2;
+    --art-glow-opacity: 0.10;
+    --art-sheen: #ffffff;
+    --art-sheen-opacity: 0.34;
+    --art-shadow: #0f172a;
+    --art-shadow-opacity: 0.14;
+    --art-muted-line: #94a3b8;
+    --art-panel-tint: #f1f5f9;
+    --semantic-risk: #b91c1c;
+    --semantic-warning: #c2410c;
+    --semantic-uncertain: #a16207;
+    --semantic-evidence: #1d4ed8;
+    --semantic-claim: #6d28d9;
+    --semantic-positive: #15803d;
+    --semantic-outcome: #0e7490;
+    --onion-separator: #000000;
+    --accent-1: #1d4ed8;
+    --accent-text-1: #1d4ed8;
+    --accent-2: #2563eb;
+    --accent-text-2: #2563eb;
+    --accent-3: #4f46e5;
+    --accent-text-3: #4f46e5;
+    --accent-4: #6d28d9;
+    --accent-text-4: #6d28d9;
+    --accent-5: #0369a1;
+    --accent-text-5: #0369a1;
+    --accent-6: #c2410c;
+    --accent-text-6: #c2410c;
+    --accent-7: #1d4ed8;
+    --accent-text-7: #1d4ed8;
+    --accent-8: #2563eb;
+    --accent-text-8: #2563eb;
+    --accent-9: #4f46e5;
+    --accent-text-9: #4f46e5;
+    --accent-10: #6d28d9;
+    --accent-text-10: #6d28d9;
+    --accent-11: #0369a1;
+    --accent-text-11: #0369a1;
+    --accent-12: #c2410c;
+    --accent-text-12: #c2410c;
+}</style>
+  <rect x="0" y="0" width="1920" height="1080" fill="#f8fafc" stroke="none" id="programmatic_background"/>
+  <line id="HEADER_DECOR" x1="960.0" x2="1080.0" y1="85.0" y2="85.0" stroke="var(--accent-1)" stroke-width="6" stroke-linecap="round"/>
+  <defs>
+    <filter id="svg88b8298e-pillar-shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-opacity="0.3" flood-color="var(--shadow-color)"/>
+    </filter>
+    <pattern id="svg88b8298e-marble-hatch" patternUnits="userSpaceOnUse" width="10" height="10">
+      <path d="M 0 10 L 10 0 M -2 2 L 2 -2 M 8 12 L 12 8" fill="none" stroke="var(--primary-text)" stroke-width="1" stroke-opacity="0.05"/>
+    </pattern>
+    <radialGradient id="svg88b8298e-universal-edge-vignette" cx="50%" cy="50%" r="72%">
+      <stop offset="0%" stop-color="var(--background)" stop-opacity="0"/>
+      <stop offset="72%" stop-color="var(--background)" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="var(--primary-text)" stop-opacity="0.08"/>
+    </radialGradient>
+    <linearGradient id="svg88b8298e-universal-surface-sheen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="var(--art-sheen)" stop-opacity="var(--art-sheen-opacity)"/>
+      <stop offset="46%" stop-color="var(--art-sheen)" stop-opacity="0.035"/>
+      <stop offset="100%" stop-color="var(--art-panel-tint)" stop-opacity="0.14"/>
+    </linearGradient>
+    <radialGradient id="svg88b8298e-universal-icon-aura" cx="50%" cy="42%" r="64%">
+      <stop offset="0%" stop-color="var(--art-glow)" stop-opacity="var(--art-glow-opacity)"/>
+      <stop offset="100%" stop-color="var(--background)" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="svg88b8298e-parthenon-marble-glow" cx="50%" cy="56%" r="62%">
+      <stop offset="0%" stop-color="var(--inverse-text)" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="var(--background)" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="svg88b8298e-parthenon-column-sheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="var(--inverse-text)" stop-opacity="0.18"/>
+      <stop offset="50%" stop-color="var(--inverse-text)" stop-opacity="0.035"/>
+      <stop offset="100%" stop-color="var(--background)" stop-opacity="0.16"/>
+    </linearGradient>
+    <linearGradient id="svg88b8298e-parthenon-pediment-sheen" x1="18%" y1="0%" x2="86%" y2="100%">
+      <stop offset="0%" stop-color="var(--inverse-text)" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="var(--background)" stop-opacity="0.12"/>
+    </linearGradient>
+    <filter id="svg88b8298e-text-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="0" stdDeviation="2" flood-color="var(--shadow-color)" flood-opacity="0.4"/>
+    </filter>
+    <filter id="svg88b8298e-shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="var(--shadow-color)" flood-opacity="0.08"/>
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="var(--shadow-color)" flood-opacity="0.12"/>
+    </filter>
+    <marker id="svg88b8298e-arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 10 3.5, 0 7" fill="var(--muted-text)" opacity="0.6"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="var(--background)" id="CANVAS_BG"/>
+  <rect id="UNIVERSAL_EDGE_VIGNETTE" width="100%" height="100%" fill="url(#svg88b8298e-universal-edge-vignette)" opacity="0.62"/>
+  <text id="TITLE" x="960.0" y="88.0" font-size="56" font-weight="700" fill="#0f172a" text-anchor="middle" style="font-size: 63px; font-family: 'Segoe UI Variable Display', 'Aptos Display', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 800; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1; letter-spacing:-1.2px;" data-final-font-size="63" data-text-shrink-ratio="0.913">
+    <tspan x="960.0" dy="0.00px">Six Eras of Crop Breeding Evolution</tspan>
+  </text>
+  <rect id="TITLE_FRAME" x="134" y="25" width="1652" height="70" fill="none"/>
+  <!-- Architectural Foundation (Ground) -->
+  <g transform="translate(0, 0)">
+    <rect x="65.0" y="900" width="1790.0" height="30" fill="var(--panel)" stroke="var(--primary-text)" stroke-width="3" stroke-opacity="0.2"/>
+    <rect x="45.0" y="930" width="1830.0" height="30" fill="var(--panel)" stroke="var(--primary-text)" stroke-width="3" stroke-opacity="0.2"/>
+    <rect x="25.0" y="960" width="1870.0" height="30" fill="var(--panel)" stroke="var(--primary-text)" stroke-width="3" stroke-opacity="0.2"/>
+  </g>
+  <!-- Architectural Pediment (Roof) -->
+  <g transform="translate(0, 0)">
+    <!-- Base cornice -->
+    <rect x="45.0" y="260" width="1830.0" height="20" fill="var(--panel)" stroke="var(--primary-text)" stroke-width="3" stroke-opacity="0.3"/>
+    <!-- Triangle pediment -->
+    <polygon points="65.0,260 1855.0,260 960.0,100" fill="var(--panel)" fill-opacity="0.65" stroke="var(--primary-text)" stroke-width="4" stroke-opacity="0.4"/>
+    <!-- Abstract inner dashed triangle -->
+    <polygon points="105.0,245 1815.0,245 960.0,125" fill="none" stroke="var(--primary-text)" stroke-width="2" stroke-dasharray="6 6" stroke-opacity="0.3"/>
+  </g>
+  <g transform="translate(0, 0)">
+    <!-- Pillar Shaft -->
+    <rect x="165.0" y="280" width="240" height="620" fill="var(--panel)" fill-opacity="0.45" stroke="var(--accent-1)" stroke-width="3" filter="url(#svg88b8298e-pillar-shadow)"/>
+    <!-- Subtle vertical flutings -->
+    <line x1="225.0" y1="280" x2="225.0" y2="900" stroke="var(--accent-1)" stroke-width="1" stroke-opacity="0.3"/>
+    <line x1="345.0" y1="280" x2="345.0" y2="900" stroke="var(--accent-1)" stroke-width="1" stroke-opacity="0.3"/>
+    <line x1="285.0" y1="280" x2="285.0" y2="900" stroke="var(--accent-1)" stroke-width="1" stroke-opacity="0.15"/>
+    <!-- Capital -->
+    <rect x="155.0" y="280" width="260" height="15" fill="var(--background)" stroke="var(--accent-1)" stroke-width="3"/>
+    <rect x="160.0" y="295" width="250" height="10" fill="var(--panel)" stroke="var(--accent-1)" stroke-width="2"/>
+    <!-- Base -->
+    <rect x="160.0" y="875" width="250" height="10" fill="var(--panel)" stroke="var(--accent-1)" stroke-width="2"/>
+    <rect x="155.0" y="885" width="260" height="15" fill="var(--background)" stroke="var(--accent-1)" stroke-width="3"/>
+    <!-- Icon Placeholder -->
+    <circle id="ITEM_1_PAD" cx="292" cy="362" r="51.2" fill="var(--icon-pad-bg)" stroke="var(--accent-1)" opacity="1" fill-opacity="0.9" stroke-width="2" stroke-opacity="0.72" data-badge-layer="pad"/>
+    <circle id="ITEM_1_PAD_INNER" cx="292" cy="362" r="39.94" fill="var(--accent-1)" fill-opacity="0.12" stroke="none" data-badge-layer="tint"/>
+    <g id="ITEM_1_ICON" transform="translate(260.0, 330)" data-icon-size="64" fill="none" stroke="var(--accent-1)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" data-badge-treatment="clean">
+      <circle cx="32.0" cy="32.0" r="25.6" fill="none" stroke="var(--accent-1)" stroke-width="2" opacity="0.5"/>
+    </g>
+    <!-- Node Content -->
+    <rect id="ITEM_1_HEAD_FRAME" x="175.0" y="408" width="220" height="40" fill="none"/>
+    <rect id="ITEM_1_TEXT_BG" x="157" y="394" width="256" height="492" rx="22" fill="var(--panel)" fill-opacity="0.94" stroke="var(--accent-1)" stroke-width="2"/>
+    <rect id="PARTHENON_ART_PANEL_SHEEN_1" x="157" y="394" width="256" height="492" rx="18" fill="url(#svg88b8298e-universal-surface-sheen)" opacity="0.64"/>
+    <text id="ITEM_1_HEAD" x="285.0" y="408.0" font-weight="bold" font-size="22" fill="var(--accent-text-1)" text-anchor="middle" data-bg-id="ITEM_1_TEXT_BG" fill-opacity="1.0" style="font-size: 28px; font-family: 'Segoe UI Variable Display', 'Aptos Display', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 700; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1; letter-spacing:-0.4px;" data-final-font-size="28" data-text-shrink-ratio="0.903">
+      <tspan x="285.0" dy="0.00px">Pre-Mendelian</tspan>
+      <tspan x="285.0" dy="32.20px">Selection</tspan>
+    </text>
+    <rect id="ITEM_1_BODY_FRAME" x="175" y="448" width="220" height="420" fill="none"/>
+    <text id="ITEM_1_BODY" x="285.0" y="448.0" font-size="16" fill="var(--primary-text)" text-anchor="middle" data-bg-id="ITEM_1_TEXT_BG" style="font-size: 23px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="23">
+      <tspan x="285.0" dy="0.00px">Observation-based</tspan>
+      <tspan x="285.0" dy="26.45px">selection methods</tspan>
+      <tspan x="285.0" dy="26.45px">used early on</tspan>
+    </text>
+  </g>
+  <g transform="translate(0, 0)">
+    <!-- Pillar Shaft -->
+    <rect x="435.0" y="280" width="240" height="620" fill="var(--panel)" fill-opacity="0.45" stroke="var(--accent-2)" stroke-width="3" filter="url(#svg88b8298e-pillar-shadow)"/>
+    <!-- Subtle vertical flutings -->
+    <line x1="495.0" y1="280" x2="495.0" y2="900" stroke="var(--accent-2)" stroke-width="1" stroke-opacity="0.3"/>
+    <line x1="615.0" y1="280" x2="615.0" y2="900" stroke="var(--accent-2)" stroke-width="1" stroke-opacity="0.3"/>
+    <line x1="555.0" y1="280" x2="555.0" y2="900" stroke="var(--accent-2)" stroke-width="1" stroke-opacity="0.15"/>
+    <!-- Capital -->
+    <rect x="425.0" y="280" width="260" height="15" fill="var(--background)" stroke="var(--accent-2)" stroke-width="3"/>
+    <rect x="430.0" y="295" width="250" height="10" fill="var(--panel)" stroke="var(--accent-2)" stroke-width="2"/>
+    <!-- Base -->
+    <rect x="430.0" y="875" width="250" height="10" fill="var(--panel)" stroke="var(--accent-2)" stroke-width="2"/>
+    <rect x="425.0" y="885" width="260" height="15" fill="var(--background)" stroke="var(--accent-2)" stroke-width="3"/>
+    <!-- Icon Placeholder -->
+    <circle id="ITEM_2_PAD" cx="562" cy="362" r="51.2" fill="var(--icon-pad-bg)" stroke="var(--accent-2)" opacity="1" fill-opacity="0.9" stroke-width="2" stroke-opacity="0.72" data-badge-layer="pad"/>
+    <circle id="ITEM_2_PAD_INNER" cx="562" cy="362" r="39.94" fill="var(--accent-2)" fill-opacity="0.12" stroke="none" data-badge-layer="tint"/>
+    <g id="ITEM_2_ICON" transform="translate(530.0, 330)" data-icon-size="64" fill="none" stroke="var(--accent-2)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" data-badge-treatment="clean">
+      <circle cx="32.0" cy="32.0" r="25.6" fill="none" stroke="var(--accent-2)" stroke-width="2" opacity="0.5"/>
+    </g>
+    <!-- Node Content -->
+    <rect id="ITEM_2_HEAD_FRAME" x="445.0" y="408" width="220" height="40" fill="none"/>
+    <rect id="ITEM_2_TEXT_BG" x="427" y="394" width="256" height="492" rx="22" fill="var(--panel)" fill-opacity="0.94" stroke="var(--accent-2)" stroke-width="2"/>
+    <rect id="PARTHENON_ART_PANEL_SHEEN_2" x="427" y="394" width="256" height="492" rx="18" fill="url(#svg88b8298e-universal-surface-sheen)" opacity="0.64"/>
+    <text id="ITEM_2_HEAD" x="555.0" y="408.0" font-weight="bold" font-size="22" fill="var(--accent-text-2)" text-anchor="middle" data-bg-id="ITEM_2_TEXT_BG" fill-opacity="1.0" style="font-size: 31px; font-family: 'Segoe UI Variable Display', 'Aptos Display', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 700; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1; letter-spacing:-0.4px;" data-final-font-size="31">
+      <tspan x="555.0" dy="0.00px">Mendelian Era</tspan>
+    </text>
+    <rect id="ITEM_2_BODY_FRAME" x="445" y="448" width="220" height="420" fill="none"/>
+    <text id="ITEM_2_BODY" x="555.0" y="448.0" font-size="16" fill="var(--primary-text)" text-anchor="middle" data-bg-id="ITEM_2_TEXT_BG" style="font-size: 23px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="23">
+      <tspan x="555.0" dy="0.00px">Predictive science</tspan>
+      <tspan x="555.0" dy="26.45px">based on discrete</tspan>
+      <tspan x="555.0" dy="26.45px">inheritance</tspan>
+    </text>
+  </g>
+  <g transform="translate(0, 0)">
+    <!-- Pillar Shaft -->
+    <rect x="705.0" y="280" width="240" height="620" fill="var(--panel)" fill-opacity="0.45" stroke="var(--accent-3)" stroke-width="3" filter="url(#svg88b8298e-pillar-shadow)"/>
+    <!-- Subtle vertical flutings -->
+    <line x1="765.0" y1="280" x2="765.0" y2="900" stroke="var(--accent-3)" stroke-width="1" stroke-opacity="0.3"/>
+    <line x1="885.0" y1="280" x2="885.0" y2="900" stroke="var(--accent-3)" stroke-width="1" stroke-opacity="0.3"/>
+    <line x1="825.0" y1="280" x2="825.0" y2="900" stroke="var(--accent-3)" stroke-width="1" stroke-opacity="0.15"/>
+    <!-- Capital -->
+    <rect x="695.0" y="280" width="260" height="15" fill="var(--background)" stroke="var(--accent-3)" stroke-width="3"/>
+    <rect x="700.0" y="295" width="250" height="10" fill="var(--panel)" stroke="var(--accent-3)" stroke-width="2"/>
+    <!-- Base -->
+    <rect x="700.0" y="875" width="250" height="10" fill="var(--panel)" stroke="var(--accent-3)" stroke-width="2"/>
+    <rect x="695.0" y="885" width="260" height="15" fill="var(--background)" stroke="var(--accent-3)" stroke-width="3"/>
+    <!-- Icon Placeholder -->
+    <circle id="ITEM_3_PAD" cx="832" cy="362" r="51.2" fill="var(--icon-pad-bg)" stroke="var(--accent-3)" opacity="1" fill-opacity="0.9" stroke-width="2" stroke-opacity="0.72" data-badge-layer="pad"/>
+    <circle id="ITEM_3_PAD_INNER" cx="832" cy="362" r="39.94" fill="var(--accent-3)" fill-opacity="0.12" stroke="none" data-badge-layer="tint"/>
+    <g id="ITEM_3_ICON" transform="translate(800.0, 330)" data-icon-size="64" fill="none" stroke="var(--accent-3)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" data-badge-treatment="clean">
+      <circle cx="32.0" cy="32.0" r="25.6" fill="none" stroke="var(--accent-3)" stroke-width="2" opacity="0.5"/>
+    </g>
+    <!-- Node Content -->
+    <rect id="ITEM_3_HEAD_FRAME" x="715.0" y="408" width="220" height="40" fill="none"/>
+    <rect id="ITEM_3_TEXT_BG" x="697" y="394" width="256" height="492" rx="22" fill="var(--panel)" fill-opacity="0.94" stroke="var(--accent-3)" stroke-width="2"/>
+    <rect id="PARTHENON_ART_PANEL_SHEEN_3" x="697" y="394" width="256" height="492" rx="18" fill="url(#svg88b8298e-universal-surface-sheen)" opacity="0.64"/>
+    <text id="ITEM_3_HEAD" x="825.0" y="408.0" font-weight="bold" font-size="22" fill="var(--accent-text-3)" text-anchor="middle" data-bg-id="ITEM_3_TEXT_BG" fill-opacity="1.0" style="font-size: 28px; font-family: 'Segoe UI Variable Display', 'Aptos Display', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 700; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1; letter-spacing:-0.4px;" data-final-font-size="28" data-text-shrink-ratio="0.903">
+      <tspan x="825.0" dy="0.00px">Classical</tspan>
+      <tspan x="825.0" dy="32.20px">Breeding</tspan>
+    </text>
+    <rect id="ITEM_3_BODY_FRAME" x="715" y="448" width="220" height="420" fill="none"/>
+    <text id="ITEM_3_BODY" x="825.0" y="448.0" font-size="16" fill="var(--primary-text)" text-anchor="middle" data-bg-id="ITEM_3_TEXT_BG" style="font-size: 23px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="23">
+      <tspan x="825.0" dy="0.00px">Development of</tspan>
+      <tspan x="825.0" dy="26.45px">quantitative</tspan>
+      <tspan x="825.0" dy="26.45px">breeding techniques</tspan>
+    </text>
+  </g>
+  <g transform="translate(0, 0)">
+    <!-- Pillar Shaft -->
+    <rect x="975.0" y="280" width="240" height="620" fill="var(--panel)" fill-opacity="0.45" stroke="var(--accent-4)" stroke-width="3" filter="url(#svg88b8298e-pillar-shadow)"/>
+    <!-- Subtle vertical flutings -->
+    <line x1="1035.0" y1="280" x2="1035.0" y2="900" stroke="var(--accent-4)" stroke-width="1" stroke-opacity="0.3"/>
+    <line x1="1155.0" y1="280" x2="1155.0" y2="900" stroke="var(--accent-4)" stroke-width="1" stroke-opacity="0.3"/>
+    <line x1="1095.0" y1="280" x2="1095.0" y2="900" stroke="var(--accent-4)" stroke-width="1" stroke-opacity="0.15"/>
+    <!-- Capital -->
+    <rect x="965.0" y="280" width="260" height="15" fill="var(--background)" stroke="var(--accent-4)" stroke-width="3"/>
+    <rect x="970.0" y="295" width="250" height="10" fill="var(--panel)" stroke="var(--accent-4)" stroke-width="2"/>
+    <!-- Base -->
+    <rect x="970.0" y="875" width="250" height="10" fill="var(--panel)" stroke="var(--accent-4)" stroke-width="2"/>
+    <rect x="965.0" y="885" width="260" height="15" fill="var(--background)" stroke="var(--accent-4)" stroke-width="3"/>
+    <!-- Icon Placeholder -->
+    <circle id="ITEM_4_PAD" cx="1102" cy="362" r="51.2" fill="var(--icon-pad-bg)" stroke="var(--accent-1)" opacity="1" fill-opacity="0.9" stroke-width="2" stroke-opacity="0.72" data-badge-layer="pad"/>
+    <circle id="ITEM_4_PAD_INNER" cx="1102" cy="362" r="39.94" fill="var(--accent-1)" fill-opacity="0.12" stroke="none" data-badge-layer="tint"/>
+    <g id="ITEM_4_ICON" transform="translate(1070.0, 330)" data-icon-size="64" fill="none" stroke="var(--accent-4)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" data-badge-treatment="clean">
+      <circle cx="32.0" cy="32.0" r="25.6" fill="none" stroke="var(--accent-1)" stroke-width="2" opacity="0.5"/>
+    </g>
+    <!-- Node Content -->
+    <rect id="ITEM_4_HEAD_FRAME" x="985.0" y="408" width="220" height="40" fill="none"/>
+    <rect id="ITEM_4_TEXT_BG" x="967" y="394" width="256" height="492" rx="22" fill="var(--panel)" fill-opacity="0.94" stroke="var(--accent-4)" stroke-width="2"/>
+    <rect id="PARTHENON_ART_PANEL_SHEEN_4" x="967" y="394" width="256" height="492" rx="18" fill="url(#svg88b8298e-universal-surface-sheen)" opacity="0.64"/>
+    <text id="ITEM_4_HEAD" x="1095.0" y="408.0" font-weight="bold" font-size="22" fill="var(--accent-text-1)" text-anchor="middle" data-bg-id="ITEM_4_TEXT_BG" fill-opacity="1.0" style="font-size: 28px; font-family: 'Segoe UI Variable Display', 'Aptos Display', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 700; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1; letter-spacing:-0.4px;" data-final-font-size="28" data-text-shrink-ratio="0.903">
+      <tspan x="1095.0" dy="0.00px">Modern Selection</tspan>
+    </text>
+    <rect id="ITEM_4_BODY_FRAME" x="985" y="448" width="220" height="420" fill="none"/>
+    <text id="ITEM_4_BODY" x="1095.0" y="448.0" font-size="16" fill="var(--primary-text)" text-anchor="middle" data-bg-id="ITEM_4_TEXT_BG" style="font-size: 23px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="23">
+      <tspan x="1095.0" dy="0.00px">Focus on high-yield</tspan>
+      <tspan x="1095.0" dy="26.45px">cereal production</tspan>
+    </text>
+  </g>
+  <g transform="translate(0, 0)">
+    <!-- Pillar Shaft -->
+    <rect x="1245.0" y="280" width="240" height="620" fill="var(--panel)" fill-opacity="0.45" stroke="var(--accent-5)" stroke-width="3" filter="url(#svg88b8298e-pillar-shadow)"/>
+    <!-- Subtle vertical flutings -->
+    <line x1="1305.0" y1="280" x2="1305.0" y2="900" stroke="var(--accent-5)" stroke-width="1" stroke-opacity="0.3"/>
+    <line x1="1425.0" y1="280" x2="1425.0" y2="900" stroke="var(--accent-5)" stroke-width="1" stroke-opacity="0.3"/>
+    <line x1="1365.0" y1="280" x2="1365.0" y2="900" stroke="var(--accent-5)" stroke-width="1" stroke-opacity="0.15"/>
+    <!-- Capital -->
+    <rect x="1235.0" y="280" width="260" height="15" fill="var(--background)" stroke="var(--accent-5)" stroke-width="3"/>
+    <rect x="1240.0" y="295" width="250" height="10" fill="var(--panel)" stroke="var(--accent-5)" stroke-width="2"/>
+    <!-- Base -->
+    <rect x="1240.0" y="875" width="250" height="10" fill="var(--panel)" stroke="var(--accent-5)" stroke-width="2"/>
+    <rect x="1235.0" y="885" width="260" height="15" fill="var(--background)" stroke="var(--accent-5)" stroke-width="3"/>
+    <!-- Icon Placeholder -->
+    <circle id="ITEM_5_PAD" cx="1372" cy="362" r="51.2" fill="var(--icon-pad-bg)" stroke="var(--accent-2)" opacity="1" fill-opacity="0.9" stroke-width="2" stroke-opacity="0.72" data-badge-layer="pad"/>
+    <circle id="ITEM_5_PAD_INNER" cx="1372" cy="362" r="39.94" fill="var(--accent-2)" fill-opacity="0.12" stroke="none" data-badge-layer="tint"/>
+    <g id="ITEM_5_ICON" transform="translate(1340.0, 330)" data-icon-size="64" fill="none" stroke="var(--accent-5)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" data-badge-treatment="clean">
+      <circle cx="32.0" cy="32.0" r="25.6" fill="none" stroke="var(--accent-2)" stroke-width="2" opacity="0.5"/>
+    </g>
+    <!-- Node Content -->
+    <rect id="ITEM_5_HEAD_FRAME" x="1255.0" y="408" width="220" height="40" fill="none"/>
+    <rect id="ITEM_5_TEXT_BG" x="1237" y="394" width="256" height="492" rx="22" fill="var(--panel)" fill-opacity="0.94" stroke="var(--accent-5)" stroke-width="2"/>
+    <rect id="PARTHENON_ART_PANEL_SHEEN_5" x="1237" y="394" width="256" height="492" rx="18" fill="url(#svg88b8298e-universal-surface-sheen)" opacity="0.64"/>
+    <text id="ITEM_5_HEAD" x="1365.0" y="408.0" font-weight="bold" font-size="22" fill="var(--accent-text-2)" text-anchor="middle" data-bg-id="ITEM_5_TEXT_BG" fill-opacity="1.0" style="font-size: 28px; font-family: 'Segoe UI Variable Display', 'Aptos Display', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 700; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1; letter-spacing:-0.4px;" data-final-font-size="28" data-text-shrink-ratio="0.903">
+      <tspan x="1365.0" dy="0.00px">Genomic</tspan>
+      <tspan x="1365.0" dy="32.20px">Selection</tspan>
+    </text>
+    <rect id="ITEM_5_BODY_FRAME" x="1255" y="448" width="220" height="420" fill="none"/>
+    <text id="ITEM_5_BODY" x="1365.0" y="448.0" font-size="16" fill="var(--primary-text)" text-anchor="middle" data-bg-id="ITEM_5_TEXT_BG" style="font-size: 23px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="23">
+      <tspan x="1365.0" dy="0.00px">Uses molecular data</tspan>
+      <tspan x="1365.0" dy="26.45px">for trait</tspan>
+      <tspan x="1365.0" dy="26.45px">prediction</tspan>
+    </text>
+  </g>
+  <g transform="translate(0, 0)">
+    <!-- Pillar Shaft -->
+    <rect x="1515.0" y="280" width="240" height="620" fill="var(--panel)" fill-opacity="0.45" stroke="var(--accent-6)" stroke-width="3" filter="url(#svg88b8298e-pillar-shadow)"/>
+    <!-- Subtle vertical flutings -->
+    <line x1="1575.0" y1="280" x2="1575.0" y2="900" stroke="var(--accent-6)" stroke-width="1" stroke-opacity="0.3"/>
+    <line x1="1695.0" y1="280" x2="1695.0" y2="900" stroke="var(--accent-6)" stroke-width="1" stroke-opacity="0.3"/>
+    <line x1="1635.0" y1="280" x2="1635.0" y2="900" stroke="var(--accent-6)" stroke-width="1" stroke-opacity="0.15"/>
+    <!-- Capital -->
+    <rect x="1505.0" y="280" width="260" height="15" fill="var(--background)" stroke="var(--accent-6)" stroke-width="3"/>
+    <rect x="1510.0" y="295" width="250" height="10" fill="var(--panel)" stroke="var(--accent-6)" stroke-width="2"/>
+    <!-- Base -->
+    <rect x="1510.0" y="875" width="250" height="10" fill="var(--panel)" stroke="var(--accent-6)" stroke-width="2"/>
+    <rect x="1505.0" y="885" width="260" height="15" fill="var(--background)" stroke="var(--accent-6)" stroke-width="3"/>
+    <!-- Icon Placeholder -->
+    <circle id="ITEM_6_PAD" cx="1642" cy="362" r="51.2" fill="var(--icon-pad-bg)" stroke="var(--accent-6)" opacity="1" fill-opacity="0.9" stroke-width="2" stroke-opacity="0.72" data-badge-layer="pad"/>
+    <circle id="ITEM_6_PAD_INNER" cx="1642" cy="362" r="39.94" fill="var(--accent-6)" fill-opacity="0.12" stroke="none" data-badge-layer="tint"/>
+    <g id="ITEM_6_ICON" transform="translate(1610.0, 330)" data-icon-size="64" fill="none" stroke="var(--accent-6)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" data-badge-treatment="clean">
+      <circle cx="32.0" cy="32.0" r="25.6" fill="none" stroke="var(--accent-6)" stroke-width="2" opacity="0.5"/>
+    </g>
+    <!-- Node Content -->
+    <rect id="ITEM_6_HEAD_FRAME" x="1525.0" y="408" width="220" height="40" fill="none"/>
+    <rect id="ITEM_6_TEXT_BG" x="1507" y="394" width="256" height="492" rx="22" fill="var(--panel)" fill-opacity="0.94" stroke="var(--accent-6)" stroke-width="2"/>
+    <rect id="PARTHENON_ART_PANEL_SHEEN_6" x="1507" y="394" width="256" height="492" rx="18" fill="url(#svg88b8298e-universal-surface-sheen)" opacity="0.64"/>
+    <text id="ITEM_6_HEAD" x="1635.0" y="408.0" font-weight="bold" font-size="22" fill="var(--accent-text-6)" text-anchor="middle" data-bg-id="ITEM_6_TEXT_BG" fill-opacity="1.0" style="font-size: 28px; font-family: 'Segoe UI Variable Display', 'Aptos Display', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 700; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1; letter-spacing:-0.4px;" data-final-font-size="28" data-text-shrink-ratio="0.903">
+      <tspan x="1635.0" dy="0.00px">Climate-</tspan>
+      <tspan x="1635.0" dy="32.20px">Resilient</tspan>
+      <tspan x="1635.0" dy="32.20px">Editing</tspan>
+    </text>
+    <rect id="ITEM_6_BODY_FRAME" x="1525" y="448" width="220" height="420" fill="none"/>
+    <text id="ITEM_6_BODY" x="1635.0" y="448.0" font-size="16" fill="var(--primary-text)" text-anchor="middle" data-bg-id="ITEM_6_TEXT_BG" style="font-size: 23px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="23">
+      <tspan x="1635.0" dy="0.00px">Addresses modern</tspan>
+      <tspan x="1635.0" dy="26.45px">yield and climate</tspan>
+      <tspan x="1635.0" dy="26.45px">pressures</tspan>
+    </text>
+  </g>
+  <text id="SOURCE_NOTE" x="134.0" y="1058.0" fill="var(--muted-text)" opacity="1" style="font-size: 23px; font-family: 'Segoe UI Variable Text', 'Aptos', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 400; font-kerning: normal; font-feature-settings: &quot;kern&quot; 1, &quot;liga&quot; 1;" data-final-font-size="23">
+    <tspan x="134.0" dy="0.00px">Source: Genetics and heredity from Mendel genetics further reading</tspan>
+  </text>
+</svg>

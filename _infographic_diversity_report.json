@@ -1,0 +1,196 @@
+{
+  "generated_at_utc": "2026-12-24T13:09:44.285813Z",
+  "mode": "warn_only",
+  "summary": {
+    "pages_with_stage2_metadata": 7,
+    "pages_with_zero_infographics": 1,
+    "pages_review_recommended": 1,
+    "warning_reason_counts": {
+      "missing_infographic_metadata": 1
+    }
+  },
+  "pages": [
+    {
+      "basename": "Genetics_and_heredity_from_Mendel_b1954e_index",
+      "title": "Genetics and heredity from Mendel to gene editing: All Topics",
+      "infographic_count": 0,
+      "templates": [],
+      "roles": [],
+      "titles": [],
+      "role_diversity_count": 0,
+      "max_title_similarity": 0.0,
+      "review_recommended": true,
+      "warning_reasons": [
+        "missing_infographic_metadata"
+      ]
+    },
+    {
+      "basename": "Genetics_and_heredity_from_Mendel_b1954e",
+      "title": "How heredity works from Mendel's peas to CRISPR",
+      "infographic_count": 3,
+      "templates": [
+        "timeline_chain",
+        "versus",
+        "grid_stats"
+      ],
+      "roles": [
+        "chronology",
+        "comparison",
+        "data"
+      ],
+      "titles": [
+        "Five Stages of Genetics Learning",
+        "Somatic vs Germline Editing",
+        "Mendel's Monohybrid Cross Ratios"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.0,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce",
+      "title": "CRISPR gene editing: what it can and cannot settle",
+      "infographic_count": 3,
+      "templates": [
+        "process_steps",
+        "comparison_columns",
+        "fact_box_sidebar"
+      ],
+      "roles": [
+        "process",
+        "comparison",
+        "summary"
+      ],
+      "titles": [
+        "CRISPR DNA Correction Workflow",
+        "Somatic vs Germline Editing",
+        "CRISPR Precision and Limits"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.167,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653",
+      "title": "Check your understanding: genetics questions and explained answers",
+      "infographic_count": 3,
+      "templates": [
+        "timeline_staircase",
+        "diverging_bars",
+        "versus"
+      ],
+      "roles": [
+        "chronology",
+        "data",
+        "comparison"
+      ],
+      "titles": [
+        "Fundamental DNA Molecular Components",
+        "Inheritance vs Genetic Engineering",
+        "CRISPR Technology Ethical Evaluation"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.0,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3",
+      "title": "Further reading: Mendel, DNA and gene editing explained",
+      "infographic_count": 3,
+      "templates": [
+        "process_chevrons",
+        "myth_facts",
+        "parthenon"
+      ],
+      "roles": [
+        "process",
+        "myth_busting",
+        "other"
+      ],
+      "titles": [
+        "Mendel to CRISPR Reading Route",
+        "Genetic Literature Type Comparison",
+        "Six Eras of Crop Breeding Evolution"
+      ],
+      "role_diversity_count": 2,
+      "max_title_similarity": 0.0,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463",
+      "title": "Genetics glossary: alleles, genotypes and CRISPR explained",
+      "infographic_count": 3,
+      "templates": [
+        "quadrant",
+        "list_vertical",
+        "cards_grid"
+      ],
+      "roles": [
+        "comparison",
+        "summary",
+        "summary"
+      ],
+      "titles": [
+        "Genotype and Phenotype Differences",
+        "Molecular Structure of Human DNA",
+        "CRISPR Genetic Engineering Tools"
+      ],
+      "role_diversity_count": 2,
+      "max_title_similarity": 0.0,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2",
+      "title": "Genetics learning path: from Mendel's peas to CRISPR",
+      "infographic_count": 3,
+      "templates": [
+        "process_pipeline",
+        "tug_of_war",
+        "timeline_history"
+      ],
+      "roles": [
+        "process",
+        "other",
+        "chronology"
+      ],
+      "titles": [
+        "Five Stages of Genetics Mastery",
+        "Somatic vs Germline Editing",
+        "Genetics Study Time Estimates"
+      ],
+      "role_diversity_count": 2,
+      "max_title_similarity": 0.143,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133",
+      "title": "Mendel's pea crosses: what Punnett squares can predict",
+      "infographic_count": 3,
+      "templates": [
+        "timeline_horizon",
+        "tree_map",
+        "cards_grid"
+      ],
+      "roles": [
+        "chronology",
+        "taxonomy",
+        "summary"
+      ],
+      "titles": [
+        "Four Step Punnett Square Construction",
+        "Mendelian Genetics Key Terms",
+        "Heterozygous Tall Pea Cross Analysis"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.0,
+      "review_recommended": false,
+      "warning_reasons": []
+    }
+  ]
+}

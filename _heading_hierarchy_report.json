@@ -1,0 +1,891 @@
+{
+  "site_id": "captain-20261224-genetics-heredity",
+  "status": "measured",
+  "pages_read": 8,
+  "pages_with_violations": 0,
+  "total_violations": 0,
+  "pages": [
+    {
+      "path": "Genetics_and_heredity_from_Mendel_b1954e.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "How heredity works from Mendel's peas to CRISPR",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Learning path : five stages from peas to CRISPR",
+            "position": 700,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 2447,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 2592,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Stage 1 — Mendel’s pea crosses: discrete inheritance and Punnett squares",
+            "position": 7689,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Stage 2 — From Mendel’s “factors” to DNA, chromosomes and gene expression",
+            "position": 16923,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Stage 3 — Beyond simple dominance: inheritance patterns and pedigrees",
+            "position": 23473,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Stage 4 — Mutation, variation and population thinking",
+            "position": 26790,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Stage 5 — Gene editing with CRISPR: what it can and cannot settle",
+            "position": 30524,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Glossary of key terms",
+            "position": 38996,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Check your understanding",
+            "position": 43804,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Further reading",
+            "position": 49472,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 59904,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "SCIENCE ET VIE Number Extra Issue 1977 No. 120 Genetics And Anthropology Poster",
+            "position": 65711,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Vintage MITOSIS school chart CELL DIVISION roll down poster Genetics science",
+            "position": 70723,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "30. DNA Tree of Life Watercolor Science Art Poster Genetics Nature Print A1-A4 P",
+            "position": 74971,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "GATTACA - HAWKE / THURMAN / LAW / GENETICS - ORIGINAL LARGE FRENCH MOVIE POSTER",
+            "position": 79627,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 83859,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 18,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "CRISPR gene editing: what it can and cannot settle",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 995,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 3604,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 3749,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What you will be able to do",
+            "position": 5289,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How CRISPR targets a chosen DNA sequence",
+            "position": 6772,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Worked example: correcting one base in DOCK8 deficiency",
+            "position": 15667,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Limits and off-target effects: what a cut does not guarantee",
+            "position": 25208,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Somatic versus germline: where the ethical line falls",
+            "position": 38382,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Practice questions with explained answers",
+            "position": 44975,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 55648,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "vintage picture poster wall chart poster, biology, panel, genetics, DNA",
+            "position": 61441,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "GATTACA - HAWKE / THURMAN / LAW / GENETICS - ORIGINAL LARGE FRENCH MOVIE POSTER",
+            "position": 66852,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "SCIENCE ET VIE Number Extra Issue 1977 No. 120 Genetics And Anthropology Poster",
+            "position": 72265,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Vintage MITOSIS school chart CELL DIVISION roll down poster Genetics science",
+            "position": 77277,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 80738,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 16,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Check your understanding: genetics questions and explained answers",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 857,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 5186,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 5331,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How to use the self-test",
+            "position": 8439,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Inheritance and Punnett square questions",
+            "position": 13578,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Molecular genetics and pedigree questions",
+            "position": 23670,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Genetic engineering and ethics questions",
+            "position": 34758,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What your mistakes are telling you",
+            "position": 40504,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 42412,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "30. DNA Tree of Life Watercolor Science Art Poster Genetics Nature Print A1-A4 P",
+            "position": 47825,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "GATTACA - HAWKE / THURMAN / LAW / GENETICS - ORIGINAL LARGE FRENCH MOVIE POSTER",
+            "position": 52481,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "SCIENCE ET VIE Number Extra Issue 1977 No. 120 Genetics And Anthropology Poster",
+            "position": 57894,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "vintage picture poster wall chart poster, biology, panel, genetics, DNA",
+            "position": 63294,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 67524,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 15,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Further reading: Mendel, DNA and gene editing explained",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 1047,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1192,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2709,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Start with a short historical route",
+            "position": 7422,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Reviews on DNA, variation and inheritance",
+            "position": 24748,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Gene editing, eugenics and the ethical caution",
+            "position": 39746,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How to judge what you are reading",
+            "position": 47525,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 57553,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "Diy Dna Double Helix Structural Model Educational Toy Assembly Kit for Kids",
+            "position": 63305,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "DNA Model Kit, Double Helix Biology Classroom Model for Classroom",
+            "position": 68568,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "DNA Double Helix Structure Model Kit Plastic for Science Teaching",
+            "position": 73829,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Wooden Dna Double Helix Model Scientific Learning Toy for Children Assembly Kit",
+            "position": 78731,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 82113,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 14,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Genetics glossary: alleles, genotypes and CRISPR explained",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 813,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 7730,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 7875,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What this glossary covers and how to use it",
+            "position": 9396,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Inheritance terms: gene, allele, genotype and phenotype",
+            "position": 16030,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Molecular terms: DNA, chromosomes, gene expression and mutation",
+            "position": 33993,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Analytical and editing terms: Punnett square, pedigree and CRISPR",
+            "position": 51422,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Five confusions worth fixing",
+            "position": 65935,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 74223,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "SCIENCE ET VIE Number Extra Issue 1977 No. 120 Genetics And Anthropology Poster",
+            "position": 80030,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "30. DNA Tree of Life Watercolor Science Art Poster Genetics Nature Print A1-A4 P",
+            "position": 85050,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "GATTACA - HAWKE / THURMAN / LAW / GENETICS - ORIGINAL LARGE FRENCH MOVIE POSTER",
+            "position": 89706,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "vintage picture poster wall chart poster, biology, panel, genetics, DNA",
+            "position": 95105,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 99335,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 15,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Genetics learning path: from Mendel's peas to CRISPR",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 910,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1055,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2600,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Five stages at a glance",
+            "position": 4464,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Stage 1 — Mendel's crosses and Punnett squares",
+            "position": 9150,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Stages 2–4 — DNA, expression, pedigrees and variation",
+            "position": 16639,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Stage 2: DNA, chromosomes and gene expression",
+            "position": 17003,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Stage 3: Non-Mendelian inheritance and pedigrees",
+            "position": 21730,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Stage 4: Mutation, variation and populations",
+            "position": 23788,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Stage 5 — CRISPR, limits and ethics",
+            "position": 26014,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Checkpoints, pacing and two study routes",
+            "position": 27916,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Free resources the path is built around",
+            "position": 30823,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Where the evidence is thinner than it looks",
+            "position": 36018,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 43506,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "DNA Model Kit, Double Helix Biology Classroom Model for Classroom",
+            "position": 49244,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Dna Double Helix Model Kit for Science Class DIY Plastic Assorted Color Durable",
+            "position": 54515,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Educational Dna Double Helix Model Kit for Science Fair",
+            "position": 59725,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "DNA Double Helix Structure Model Kit Plastic for Science Teaching",
+            "position": 64965,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 69088,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 20,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Genetics_and_heredity_from_Mendel_b1954e_index.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Genetics and heredity from Mendel to gene editing: All Topics",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Explore Topics in Genetics and heredity from Mendel to gene editing",
+            "position": 71,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 2,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Mendel's pea crosses: what Punnett squares can predict",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 989,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The four-step method",
+            "position": 4553,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 4808,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 4953,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What you will be able to do",
+            "position": 9734,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Mendel’s pea experiments: why discrete units mattered",
+            "position": 11283,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Key terms before you fill a square",
+            "position": 18286,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Worked examples",
+            "position": 38567,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Example 1: two heterozygous tall pea plants",
+            "position": 38592,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Example 2: a cross with a short plant and a test cross",
+            "position": 43522,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Practice set with explained answers",
+            "position": 47558,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Common mistakes and troubleshooting",
+            "position": 56314,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 69874,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "Wooden Dna Double Helix Model Scientific Learning Toy for Children Assembly Kit",
+            "position": 75258,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Diy Dna Double Helix Structural Model Educational Toy Assembly Kit for Kids",
+            "position": 79787,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Dna Double Helix Model Kit for Science Class DIY Plastic Assorted Color Durable",
+            "position": 85056,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Educational Dna Double Helix Model Kit for Science Fair",
+            "position": 90266,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 94377,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 19,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    }
+  ]
+}

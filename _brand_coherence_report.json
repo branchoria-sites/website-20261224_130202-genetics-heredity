@@ -1,0 +1,18 @@
+{
+ "brand_config_error": "",
+ "brand_name": "Mendel to CRISPR",
+ "brand_tokens_searched": [
+  "mendel",
+  "crispr"
+ ],
+ "full_phrase_match_count": 3,
+ "generated_at": "2026-12-24T13:09:44",
+ "message": "Configured brand appears verbatim in page sources. evidence=index.md: \"...from-mendel/' | relative_url }}\" title=\"mendel to crispr\"> <div class=\"ct-node-thumb\">...\"; pages/Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3.md: \"...ion-1-dark.svg\" | relative_url }}\" alt=\"mendel to crispr reading route\" data-theme-src-dark=\"{{...\"; pages/Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2.md: \"...ource: genetics in the modern era: from mendel to crispr,&quot; hilaris publisher, https://www.h...\"",
+ "page_sources_scanned": 9,
+ "page_sources_unread": 0,
+ "page_sources_unread_paths": [],
+ "schema_version": 2,
+ "token_match_count": 6,
+ "verdict": "coherent",
+ "warning": false
+}

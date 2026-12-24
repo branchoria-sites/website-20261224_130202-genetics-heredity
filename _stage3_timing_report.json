@@ -1,0 +1,429 @@
+{
+  "version": 1,
+  "page_count": 7,
+  "total_page_seconds": 154.4433,
+  "average_page_seconds": 22.0633,
+  "phase_totals_seconds": {
+    "media_svg": 130.0595,
+    "monetization": 12.2743,
+    "content_assembly": 5.3292,
+    "internal_links": 2.2818,
+    "quality_write": 2.0759,
+    "content_cleanup_final": 1.236,
+    "youtube": 1.1518,
+    "content_cleanup_initial": 0.0212,
+    "preparation": 0.0136
+  },
+  "slowest_pages": [
+    {
+      "base_name": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 27.0292,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0006,
+        "internal_links": 0.1094,
+        "content_cleanup_final": 0.0382,
+        "media_svg": 20.1783,
+        "youtube": 0.2393,
+        "content_assembly": 2.6522,
+        "monetization": 3.5509,
+        "quality_write": 0.2603
+      }
+    },
+    {
+      "base_name": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 26.2756,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0176,
+        "internal_links": 1.2134,
+        "content_cleanup_final": 0.575,
+        "media_svg": 22.5061,
+        "youtube": 0.0921,
+        "content_assembly": 0.1921,
+        "monetization": 1.3578,
+        "quality_write": 0.3212
+      }
+    },
+    {
+      "base_name": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 22.8659,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0007,
+        "internal_links": 0.3613,
+        "content_cleanup_final": 0.1508,
+        "media_svg": 20.5362,
+        "youtube": 0.1641,
+        "content_assembly": 0.8939,
+        "monetization": 0.3798,
+        "quality_write": 0.379
+      }
+    },
+    {
+      "base_name": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 22.2597,
+      "phases": {
+        "preparation": 0.013,
+        "content_cleanup_initial": 0.0004,
+        "internal_links": 0.22,
+        "content_cleanup_final": 0.3149,
+        "media_svg": 21.0348,
+        "youtube": 0.0278,
+        "content_assembly": 0.3264,
+        "monetization": 0.1,
+        "quality_write": 0.2224
+      }
+    },
+    {
+      "base_name": "Genetics_and_heredity_from_Mendel_b1954e",
+      "level": 1,
+      "outcome": "rebuilt",
+      "total_seconds": 20.8134,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0007,
+        "internal_links": 0.1068,
+        "content_cleanup_final": 0.0589,
+        "media_svg": 15.2129,
+        "youtube": 0.1057,
+        "content_assembly": 0.3574,
+        "monetization": 4.7434,
+        "quality_write": 0.2275
+      }
+    },
+    {
+      "base_name": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 18.9509,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0006,
+        "internal_links": 0.1572,
+        "content_cleanup_final": 0.0559,
+        "media_svg": 15.5956,
+        "youtube": 0.2786,
+        "content_assembly": 0.415,
+        "monetization": 2.0263,
+        "quality_write": 0.4216
+      }
+    },
+    {
+      "base_name": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 16.2486,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0006,
+        "internal_links": 0.1137,
+        "content_cleanup_final": 0.0423,
+        "media_svg": 14.9956,
+        "youtube": 0.2442,
+        "content_assembly": 0.4922,
+        "monetization": 0.1161,
+        "quality_write": 0.2439
+      }
+    }
+  ],
+  "pages": [
+    {
+      "base_name": "Genetics_and_heredity_from_Mendel_b1954e",
+      "level": 1,
+      "outcome": "rebuilt",
+      "total_seconds": 20.8134,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0007,
+        "internal_links": 0.1068,
+        "content_cleanup_final": 0.0589,
+        "media_svg": 15.2129,
+        "youtube": 0.1057,
+        "content_assembly": 0.3574,
+        "monetization": 4.7434,
+        "quality_write": 0.2275
+      }
+    },
+    {
+      "base_name": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 27.0292,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0006,
+        "internal_links": 0.1094,
+        "content_cleanup_final": 0.0382,
+        "media_svg": 20.1783,
+        "youtube": 0.2393,
+        "content_assembly": 2.6522,
+        "monetization": 3.5509,
+        "quality_write": 0.2603
+      }
+    },
+    {
+      "base_name": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 18.9509,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0006,
+        "internal_links": 0.1572,
+        "content_cleanup_final": 0.0559,
+        "media_svg": 15.5956,
+        "youtube": 0.2786,
+        "content_assembly": 0.415,
+        "monetization": 2.0263,
+        "quality_write": 0.4216
+      }
+    },
+    {
+      "base_name": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 26.2756,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0176,
+        "internal_links": 1.2134,
+        "content_cleanup_final": 0.575,
+        "media_svg": 22.5061,
+        "youtube": 0.0921,
+        "content_assembly": 0.1921,
+        "monetization": 1.3578,
+        "quality_write": 0.3212
+      }
+    },
+    {
+      "base_name": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 16.2486,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0006,
+        "internal_links": 0.1137,
+        "content_cleanup_final": 0.0423,
+        "media_svg": 14.9956,
+        "youtube": 0.2442,
+        "content_assembly": 0.4922,
+        "monetization": 0.1161,
+        "quality_write": 0.2439
+      }
+    },
+    {
+      "base_name": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 22.8659,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0007,
+        "internal_links": 0.3613,
+        "content_cleanup_final": 0.1508,
+        "media_svg": 20.5362,
+        "youtube": 0.1641,
+        "content_assembly": 0.8939,
+        "monetization": 0.3798,
+        "quality_write": 0.379
+      }
+    },
+    {
+      "base_name": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 22.2597,
+      "phases": {
+        "preparation": 0.013,
+        "content_cleanup_initial": 0.0004,
+        "internal_links": 0.22,
+        "content_cleanup_final": 0.3149,
+        "media_svg": 21.0348,
+        "youtube": 0.0278,
+        "content_assembly": 0.3264,
+        "monetization": 0.1,
+        "quality_write": 0.2224
+      }
+    }
+  ],
+  "timed_pages": 7,
+  "denominator_scope": "timed_pages_only",
+  "parallel": {
+    "enabled": true,
+    "mode": "process",
+    "worker_count": 3,
+    "workers_raw": "auto",
+    "max_workers": 3,
+    "progress_interval_seconds": 60.0,
+    "queued_rebuild_pages": 7,
+    "reused_pages": 0,
+    "rebuilt_pages": 7,
+    "error_pages": 0,
+    "page_work_wall_seconds": 78.1004,
+    "rebuilt_pages_per_minute": 5.3777,
+    "queued_rebuild_pages_per_minute": 5.3777,
+    "apparent_page_work_speedup": 1.9775,
+    "worker_cpu_clock": "process",
+    "worker_cpu_seconds": 81.5936,
+    "worker_process_cpu_seconds": 81.5936,
+    "worker_thread_cpu_seconds": 81.5936,
+    "worker_cpu_to_wall_ratio": 1.0447,
+    "page_work_parallel_efficiency": 0.6592,
+    "worker_cpu_per_slot": 0.3482,
+    "youtube_cache_prepare": {
+      "entries": 4,
+      "updated": false,
+      "elapsed_seconds": 0.0023
+    },
+    "process_worker_diagnostics": {
+      "completed_pages": 7,
+      "successful_pages": 7,
+      "failed_pages": 0,
+      "worker_summary": {
+        "6836": {
+          "pages": 3,
+          "successes": 3,
+          "failures": 0,
+          "total_worker_seconds": 69.5053,
+          "max_worker_seconds": 26.3258,
+          "total_worker_process_cpu_seconds": 35.3281,
+          "total_worker_thread_cpu_seconds": 35.3281,
+          "total_worker_cpu_seconds": 35.3281,
+          "last_base_name": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133"
+        },
+        "27460": {
+          "pages": 2,
+          "successes": 2,
+          "failures": 0,
+          "total_worker_seconds": 43.3957,
+          "max_worker_seconds": 27.0967,
+          "total_worker_process_cpu_seconds": 23.2812,
+          "total_worker_thread_cpu_seconds": 23.2812,
+          "total_worker_cpu_seconds": 23.2812,
+          "last_base_name": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3"
+        },
+        "44340": {
+          "pages": 2,
+          "successes": 2,
+          "failures": 0,
+          "total_worker_seconds": 41.873,
+          "max_worker_seconds": 22.8965,
+          "total_worker_process_cpu_seconds": 22.9843,
+          "total_worker_thread_cpu_seconds": 22.9843,
+          "total_worker_cpu_seconds": 22.9843,
+          "last_base_name": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653"
+        }
+      },
+      "slowest_worker_pages": [
+        {
+          "base_name": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463",
+          "level": 2,
+          "success": true,
+          "worker_pid": 27460,
+          "worker_duration_seconds": 27.0967,
+          "worker_process_cpu_seconds": 11.7812,
+          "worker_thread_cpu_seconds": 11.7812,
+          "total_seconds": 27.0292,
+          "worker_started_at_utc": "2026-12-24T13:07:44.870654Z",
+          "worker_finished_at_utc": "2026-12-24T13:08:11.899944Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2",
+          "level": 2,
+          "success": true,
+          "worker_pid": 6836,
+          "worker_duration_seconds": 26.3258,
+          "worker_process_cpu_seconds": 11.5781,
+          "worker_thread_cpu_seconds": 11.5781,
+          "total_seconds": 26.2756,
+          "worker_started_at_utc": "2026-12-24T13:07:55.367626Z",
+          "worker_finished_at_utc": "2026-12-24T13:08:21.643275Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653",
+          "level": 2,
+          "success": true,
+          "worker_pid": 44340,
+          "worker_duration_seconds": 22.8965,
+          "worker_process_cpu_seconds": 11.3281,
+          "worker_thread_cpu_seconds": 11.3281,
+          "total_seconds": 22.8659,
+          "worker_started_at_utc": "2026-12-24T13:08:13.202498Z",
+          "worker_finished_at_utc": "2026-12-24T13:08:36.068481Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133",
+          "level": 2,
+          "success": true,
+          "worker_pid": 6836,
+          "worker_duration_seconds": 22.2898,
+          "worker_process_cpu_seconds": 11.7344,
+          "worker_thread_cpu_seconds": 11.7344,
+          "total_seconds": 22.2597,
+          "worker_started_at_utc": "2026-12-24T13:08:21.693770Z",
+          "worker_finished_at_utc": "2026-12-24T13:08:43.953493Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "Genetics_and_heredity_from_Mendel_b1954e",
+          "level": 1,
+          "success": true,
+          "worker_pid": 6836,
+          "worker_duration_seconds": 20.8897,
+          "worker_process_cpu_seconds": 12.0156,
+          "worker_thread_cpu_seconds": 12.0156,
+          "total_seconds": 20.8134,
+          "worker_started_at_utc": "2026-12-24T13:07:34.477530Z",
+          "worker_finished_at_utc": "2026-12-24T13:07:55.290939Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce",
+          "level": 2,
+          "success": true,
+          "worker_pid": 44340,
+          "worker_duration_seconds": 18.9765,
+          "worker_process_cpu_seconds": 11.6562,
+          "worker_thread_cpu_seconds": 11.6562,
+          "total_seconds": 18.9509,
+          "worker_started_at_utc": "2026-12-24T13:07:54.225615Z",
+          "worker_finished_at_utc": "2026-12-24T13:08:13.176606Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3",
+          "level": 2,
+          "success": true,
+          "worker_pid": 27460,
+          "worker_duration_seconds": 16.299,
+          "worker_process_cpu_seconds": 11.5,
+          "worker_thread_cpu_seconds": 11.5,
+          "total_seconds": 16.2486,
+          "worker_started_at_utc": "2026-12-24T13:08:11.967697Z",
+          "worker_finished_at_utc": "2026-12-24T13:08:28.216630Z",
+          "result_merge_seconds": 0.0
+        }
+      ],
+      "cpu_clock": "process",
+      "worker_cpu_seconds": 81.5936,
+      "total_worker_cpu_seconds": 81.5936,
+      "worker_process_cpu_seconds": 81.5936,
+      "worker_thread_cpu_seconds": 81.5936,
+      "total_worker_process_cpu_seconds": 81.5936,
+      "total_worker_thread_cpu_seconds": 81.5936
+    }
+  }
+}

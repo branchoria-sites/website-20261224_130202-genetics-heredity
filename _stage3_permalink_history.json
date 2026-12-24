@@ -1,0 +1,39 @@
+{
+  "contract_version": "SLUG_PERMALINK_HISTORY_V1",
+  "lifecycle_contract_version": "SLUG_LIFECYCLE_CONTRACT_V1",
+  "pages": {
+    "Genetics_and_heredity_from_Mendel_b1954e": {
+      "permalink": "/genetics-and-heredity-from-mendel/",
+      "title": "How heredity works from Mendel's peas to CRISPR"
+    },
+    "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce": {
+      "permalink": "/crispr-gene-editing/",
+      "title": "CRISPR gene editing: what it can and cannot settle"
+    },
+    "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653": {
+      "permalink": "/self-test/",
+      "title": "Check your understanding: genetics questions and explained answers"
+    },
+    "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3": {
+      "permalink": "/further-reading-mendel-dna-and-gene/",
+      "title": "Further reading: Mendel, DNA and gene editing explained"
+    },
+    "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463": {
+      "permalink": "/genetics-glossary-alleles-genotypes/",
+      "title": "Genetics glossary: alleles, genotypes and CRISPR explained"
+    },
+    "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2": {
+      "permalink": "/genetics-learning-path-from-mendels-peas/",
+      "title": "Genetics learning path: from Mendel's peas to CRISPR"
+    },
+    "Genetics_and_heredity_from_Mendel_b1954e_index": {
+      "permalink": "/genetics-and-heredity-from-mendel-to-gene-editing/contents/",
+      "title": "Genetics and heredity from Mendel to gene editing: All Topics"
+    },
+    "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133": {
+      "permalink": "/mendels-pea-crosses-what-punnett-squares/",
+      "title": "Mendel's pea crosses: what Punnett squares can predict"
+    }
+  },
+  "records": []
+}

@@ -1,0 +1,1038 @@
+{
+  "generated_at_utc": "2026-12-24T13:09:44.404114Z",
+  "report_schema_version": 1,
+  "summary": {
+    "total_pages_with_permalink": 8,
+    "visible_pages": 8,
+    "hidden_pages": 0,
+    "hidden_topic_index_pages": 0,
+    "hidden_flagged_pages": 0,
+    "visible_pages_without_inbound_links": 0,
+    "visible_orphan_pages": 0,
+    "visible_pages_with_empty_branch_sections": 0,
+    "visible_pages_with_missing_parent_target": 0,
+    "branch_navigation_coverage_percent": 100.0,
+    "inline_internal_edge_count": 24,
+    "inline_internal_target_page_count": 7,
+    "visible_pages_gaining_inbound_from_inline_links": 0,
+    "visible_pages_without_inline_inbound_links": 1,
+    "visible_pages_with_inline_outbound_links": 8,
+    "visible_pages_without_inline_outbound_links": 0,
+    "average_inline_inbound_links_per_visible_page": 3.0,
+    "unresolved_inline_internal_target_count": 0,
+    "related_report_edge_count": 35,
+    "related_report_cross_root_edge_count": 0,
+    "related_report_target_page_count": 8,
+    "visible_pages_with_related_report_panel": 7,
+    "visible_pages_without_related_report_panel": 1,
+    "related_report_panel_coverage_percent": 87.5,
+    "average_related_report_links_per_visible_page": 4.38,
+    "unresolved_related_report_target_count": 0,
+    "sample_edge_count": 110
+  },
+  "samples": {
+    "visible_without_inbound_links": [],
+    "visible_orphan_pages": [],
+    "visible_empty_branch_sections": [],
+    "visible_missing_parent_target": [],
+    "visible_gaining_inbound_from_inline_links": [],
+    "visible_without_inline_inbound_links": [
+      {
+        "basename": "Genetics_and_heredity_from_Mendel_b1954e_index",
+        "title": "All Topics",
+        "permalink": "/genetics-and-heredity-from-mendel-to-gene-editing/contents/"
+      }
+    ],
+    "visible_without_inline_outbound_links": [],
+    "visible_without_related_report_panel": [
+      {
+        "basename": "Genetics_and_heredity_from_Mendel_b1954e_index",
+        "title": "All Topics",
+        "permalink": "/genetics-and-heredity-from-mendel-to-gene-editing/contents/"
+      }
+    ],
+    "top_inline_internal_targets": [
+      {
+        "basename": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463",
+        "title": "Glossary",
+        "permalink": "/genetics-glossary-alleles-genotypes/",
+        "inline_inbound_count": 7
+      },
+      {
+        "basename": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce",
+        "title": "CRISPR Lesson",
+        "permalink": "/crispr-gene-editing/",
+        "inline_inbound_count": 5
+      },
+      {
+        "basename": "Genetics_and_heredity_from_Mendel_b1954e",
+        "title": "How heredity works from Mendel's peas to CRISPR",
+        "permalink": "/genetics-and-heredity-from-mendel/",
+        "inline_inbound_count": 3
+      },
+      {
+        "basename": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2",
+        "title": "Learning Path",
+        "permalink": "/genetics-learning-path-from-mendels-peas/",
+        "inline_inbound_count": 3
+      },
+      {
+        "basename": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653",
+        "title": "Self Test",
+        "permalink": "/self-test/",
+        "inline_inbound_count": 2
+      },
+      {
+        "basename": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3",
+        "title": "Further reading: Mendel, DNA and gene editing explained",
+        "permalink": "/further-reading-mendel-dna-and-gene/",
+        "inline_inbound_count": 2
+      },
+      {
+        "basename": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133",
+        "title": "Mendel Lesson",
+        "permalink": "/mendels-pea-crosses-what-punnett-squares/",
+        "inline_inbound_count": 2
+      }
+    ],
+    "top_related_report_targets": [
+      {
+        "basename": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce",
+        "title": "CRISPR Lesson",
+        "permalink": "/crispr-gene-editing/",
+        "related_panel_inbound_count": 6
+      },
+      {
+        "basename": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3",
+        "title": "Further reading: Mendel, DNA and gene editing explained",
+        "permalink": "/further-reading-mendel-dna-and-gene/",
+        "related_panel_inbound_count": 6
+      },
+      {
+        "basename": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2",
+        "title": "Learning Path",
+        "permalink": "/genetics-learning-path-from-mendels-peas/",
+        "related_panel_inbound_count": 6
+      },
+      {
+        "basename": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133",
+        "title": "Mendel Lesson",
+        "permalink": "/mendels-pea-crosses-what-punnett-squares/",
+        "related_panel_inbound_count": 6
+      },
+      {
+        "basename": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653",
+        "title": "Self Test",
+        "permalink": "/self-test/",
+        "related_panel_inbound_count": 5
+      },
+      {
+        "basename": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463",
+        "title": "Glossary",
+        "permalink": "/genetics-glossary-alleles-genotypes/",
+        "related_panel_inbound_count": 3
+      },
+      {
+        "basename": "Genetics_and_heredity_from_Mendel_b1954e",
+        "title": "How heredity works from Mendel's peas to CRISPR",
+        "permalink": "/genetics-and-heredity-from-mendel/",
+        "related_panel_inbound_count": 2
+      },
+      {
+        "basename": "Genetics_and_heredity_from_Mendel_b1954e_index",
+        "title": "All Topics",
+        "permalink": "/genetics-and-heredity-from-mendel-to-gene-editing/contents/",
+        "related_panel_inbound_count": 1
+      }
+    ],
+    "unresolved_inline_internal_targets": [],
+    "unresolved_related_report_targets": [],
+    "edge_samples": [
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce",
+        "type": "child"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653",
+        "type": "child"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3",
+        "type": "child"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463",
+        "type": "child"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2",
+        "type": "child"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_index",
+        "type": "child"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133",
+        "type": "child"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e",
+        "type": "parent"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce",
+        "type": "sibling"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653",
+        "type": "sibling"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3",
+        "type": "sibling"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2",
+        "type": "sibling"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133",
+        "type": "sibling"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e",
+        "type": "ancestor"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e",
+        "type": "parent"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653",
+        "type": "sibling"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3",
+        "type": "sibling"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463",
+        "type": "sibling"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2",
+        "type": "sibling"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133",
+        "type": "sibling"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e",
+        "type": "ancestor"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e",
+        "type": "parent"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce",
+        "type": "sibling"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653",
+        "type": "sibling"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3",
+        "type": "sibling"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463",
+        "type": "sibling"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133",
+        "type": "sibling"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e",
+        "type": "ancestor"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e",
+        "type": "parent"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce",
+        "type": "sibling"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653",
+        "type": "sibling"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463",
+        "type": "sibling"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2",
+        "type": "sibling"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133",
+        "type": "sibling"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e",
+        "type": "ancestor"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e",
+        "type": "parent"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce",
+        "type": "sibling"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3",
+        "type": "sibling"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463",
+        "type": "sibling"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2",
+        "type": "sibling"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133",
+        "type": "sibling"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e",
+        "type": "ancestor"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e",
+        "type": "parent"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce",
+        "type": "sibling"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653",
+        "type": "sibling"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3",
+        "type": "sibling"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463",
+        "type": "sibling"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2",
+        "type": "sibling"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e",
+        "type": "ancestor"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_index",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e",
+        "type": "parent"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_index",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e",
+        "type": "ancestor"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_index",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_index",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_index",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_index",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_index",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_index",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_index",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133",
+        "type": "related_report"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3",
+        "type": "related_report"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce",
+        "type": "related_report"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2",
+        "type": "related_report"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_index",
+        "type": "related_report"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3",
+        "type": "related_report"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce",
+        "type": "related_report"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2",
+        "type": "related_report"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133",
+        "type": "related_report"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653",
+        "type": "related_report"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133",
+        "type": "related_report"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3",
+        "type": "related_report"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2",
+        "type": "related_report"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653",
+        "type": "related_report"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463",
+        "type": "related_report"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e",
+        "type": "related_report"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3",
+        "type": "related_report"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce",
+        "type": "related_report"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133",
+        "type": "related_report"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653",
+        "type": "related_report"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463",
+        "type": "related_report"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce",
+        "type": "related_report"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2",
+        "type": "related_report"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133",
+        "type": "related_report"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653",
+        "type": "related_report"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce",
+        "type": "related_report"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3",
+        "type": "related_report"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2",
+        "type": "related_report"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133",
+        "type": "related_report"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463",
+        "type": "related_report"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e",
+        "type": "related_report"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2",
+        "type": "related_report"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce",
+        "type": "related_report"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3",
+        "type": "related_report"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653",
+        "type": "related_report"
+      }
+    ],
+    "inline_edge_samples": [
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_index",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_index",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_index",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_index",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_index",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_index",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_index",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133",
+        "type": "inline_internal"
+      }
+    ],
+    "related_report_edge_samples": [
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_index",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133",
+        "to": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653",
+        "type": "related_report",
+        "cross_root": false
+      }
+    ]
+  },
+  "findings": []
+}
