@@ -17,7 +17,7 @@
   },
   "release_id": "release-33e3f5dceca6994383d2",
   "previous_release_id": "",
-  "generated_at": "2026-12-24T13:31:37Z",
+  "generated_at": "2026-12-24T14:19:30Z",
   "entity_entrypoints": [],
   "pages": [
     {
@@ -42,7 +42,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:9cbdfaa2193ba9dd440091108af28d7ff6d479eac48cd45fda572f2ae9bf73b9",
       "reconciliation_fingerprint": "sha256:ecc40ee43302c81863a7cc4e699dc3834b660b2977509dcdebf3cd5d4a4e6db4",
-      "updated_at": "2026-12-24T13:29:59Z"
+      "updated_at": "2026-12-24T14:18:32Z"
     },
     {
       "id": "captain-20261224-genetics-heredity:page:0fec052e0a9553c536d3be5a",
@@ -67,7 +67,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:12863e01b73addf0d2ebd11d142e9a84528e246882a003f69f36387b1520f605",
       "reconciliation_fingerprint": "sha256:915f828a4edf69031196faa82e67f6b5f1ec68aedce461f7342fe1d2681bca86",
-      "updated_at": "2026-12-24T13:30:38Z"
+      "updated_at": "2026-12-24T14:18:55Z"
     },
     {
       "id": "captain-20261224-genetics-heredity:page:b6ae8f92212084902e050460",
@@ -92,7 +92,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:4f5d41442612830d1133cb54f5a9602806a4f85307f9a5efbd46f22b22b26e03",
       "reconciliation_fingerprint": "sha256:11efa44b51ff2ee512e70373a008f2403ef7027e149c1d7f9563fcb526d67509",
-      "updated_at": "2026-12-24T13:31:08Z"
+      "updated_at": "2026-12-24T14:19:16Z"
     },
     {
       "id": "captain-20261224-genetics-heredity:page:b54c49a97bef4a99689e9d4b",
@@ -117,7 +117,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:abdcf2517335cd2ec417c5306b2fe05be0d8ecf455b938611cfd2faa9c5bae4b",
       "reconciliation_fingerprint": "sha256:d3d16b635ef44ee78bde44cc2dd2d0768b79be8e6fc0a553eb9fadc86c0900f3",
-      "updated_at": "2026-12-24T13:31:07Z"
+      "updated_at": "2026-12-24T14:19:08Z"
     },
     {
       "id": "captain-20261224-genetics-heredity:page:1499a123c5a3e77d86072f2e",
@@ -142,7 +142,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:4ed57c3f1ecfa1f51380fe16e31f20599410ddd039f2bb14d879109f21ef59c3",
       "reconciliation_fingerprint": "sha256:463c22267b65cf345466fc2928654fbb0d853cdf6019c58892779a1b0012bf67",
-      "updated_at": "2026-12-24T13:30:16Z"
+      "updated_at": "2026-12-24T14:18:43Z"
     },
     {
       "id": "captain-20261224-genetics-heredity:page:e70bd71a7fb06d2f4796ac0a",
@@ -167,7 +167,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:4b842e56ea498170a508bb27a3e2175bc238fa60d718fa9b9defa3a73dd18beb",
       "reconciliation_fingerprint": "sha256:f4e8d386c2a1c890c17cfbb79bffdb3cd2bdc398248129f53fa598d8387e8b57",
-      "updated_at": "2026-12-24T13:30:51Z"
+      "updated_at": "2026-12-24T14:19:01Z"
     },
     {
       "id": "captain-20261224-genetics-heredity:page:4e586e93b9ad44c3f8615bae",
@@ -189,7 +189,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:2aa19e505fba2e7633c8311015040f9c73ad2df70f7cb7eefd49e621a6108e2e",
       "reconciliation_fingerprint": "sha256:f6cf2494b51f59af0f204a74cd6ca945df2afbe86e397275342e09ccaec5bf37",
-      "updated_at": "2026-12-24T13:29:12Z"
+      "updated_at": "2026-12-24T14:18:06Z"
     },
     {
       "id": "captain-20261224-genetics-heredity:page:3917f787a60b841401ac553f",
@@ -214,7 +214,7 @@
       "geography_ids": [],
       "content_fingerprint": "sha256:7ce2c96f3a7eae744d83b94aca4c501481243c57b634275138990be0c68e0fd8",
       "reconciliation_fingerprint": "sha256:fd7582e6ca477601d6a6b81722c49a0021c56c7d989c3c92892ceecd3116b946",
-      "updated_at": "2026-12-24T13:31:29Z"
+      "updated_at": "2026-12-24T14:19:26Z"
     }
   ]
 }

@@ -500,8 +500,8 @@ next_link:
   permalink: /self-test/
   short_title: Self Test
   heading_title: 'Check your understanding: genetics questions and explained answers'
-date: '2026-12-24 13:31:29'
-last_modified_at: '2026-12-24 13:31:29'
+date: '2026-12-24 14:19:26'
+last_modified_at: '2026-12-24 14:19:26'
 header:
   og_image: /assets/images/Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133-overview-social-2346b1935a.jpg
   preview_image: /assets/images/Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133-overview.webp

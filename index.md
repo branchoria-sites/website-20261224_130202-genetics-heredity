@@ -5,7 +5,7 @@ page_heading_title: "How heredity works from Mendel's peas to CRISPR"
 heading_title: "How heredity works from Mendel's peas to CRISPR"
 permalink: /
 home: true
-last_modified_at: "2026-12-24 13:31:45"
+last_modified_at: "2026-12-24 14:19:35"
 structured_data_article: false
 homepage_audience_mode: production
 homepage_copy_policy: polished

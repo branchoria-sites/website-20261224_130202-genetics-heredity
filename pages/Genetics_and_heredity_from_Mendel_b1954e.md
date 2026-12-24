@@ -457,8 +457,8 @@ toc_items:
   id: endnotes
 has_inline_related_reports_panel: true
 branch_nav_suppressed: false
-date: '2026-12-24 13:29:59'
-last_modified_at: '2026-12-24 13:29:59'
+date: '2026-12-24 14:18:32'
+last_modified_at: '2026-12-24 14:18:32'
 header:
   og_image: /assets/images/Genetics_and_heredity_from_Mendel_b1954e-overview-social-3be5dd28e4.jpg
   preview_image: /assets/images/Genetics_and_heredity_from_Mendel_b1954e-overview.webp

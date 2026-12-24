@@ -485,8 +485,8 @@ next_link:
   permalink: /genetics-glossary-alleles-genotypes/
   short_title: Glossary
   heading_title: 'Genetics glossary: alleles, genotypes and CRISPR explained'
-date: '2026-12-24 13:31:07'
-last_modified_at: '2026-12-24 13:31:07'
+date: '2026-12-24 14:19:08'
+last_modified_at: '2026-12-24 14:19:08'
 header:
   og_image: /assets/images/Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3-overview-social-0c2cf3eb42.jpg
   preview_image: /assets/images/Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3-overview.webp

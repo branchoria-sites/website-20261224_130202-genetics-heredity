@@ -488,8 +488,8 @@ next_link:
   permalink: /genetics-learning-path-from-mendels-peas/
   short_title: Learning Path
   heading_title: 'Genetics learning path: from Mendel''s peas to CRISPR'
-date: '2026-12-24 13:30:16'
-last_modified_at: '2026-12-24 13:30:16'
+date: '2026-12-24 14:18:43'
+last_modified_at: '2026-12-24 14:18:43'
 header:
   og_image: /assets/images/Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463-overview-social-c74ecaeed3.jpg
   preview_image: /assets/images/Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463-overview.webp
@@ -504,9 +504,6 @@ archetype: educational
 page_role: glossary
 role_data:
   terms:
-  - term: Term
-    definition: Plain-language definition
-    category: ''
   - term: Gene
     definition: A unit of heredity made of DNA; a segment that carries information used by the organism.
     category: ''
@@ -606,7 +603,7 @@ role_data:
   - term: Bioethics
     definition: The study of ethical questions raised by biology, medicine and biotechnology, including genetic engineering.
     category: ''
-  count: 34
+  count: 33
   heading: Genetics and heredity from Mendel genetics glossary
 source_count: 13
 ---
