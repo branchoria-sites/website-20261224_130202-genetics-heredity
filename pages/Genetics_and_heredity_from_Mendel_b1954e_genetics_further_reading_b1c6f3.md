@@ -485,8 +485,8 @@ next_link:
   permalink: /genetics-glossary-alleles-genotypes/
   short_title: Glossary
   heading_title: 'Genetics glossary: alleles, genotypes and CRISPR explained'
-date: '2026-12-24 13:08:27'
-last_modified_at: '2026-12-24 13:08:27'
+date: '2026-12-24 13:31:07'
+last_modified_at: '2026-12-24 13:31:07'
 header:
   og_image: /assets/images/Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3-overview-social-0c2cf3eb42.jpg
   preview_image: /assets/images/Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3-overview.webp
@@ -497,6 +497,54 @@ image: /assets/images/Genetics_and_heredity_from_Mendel_b1954e_genetics_further_
 share_hook: Find annotated books, reviews and primary sources that take you deeper into genetics history, evidence and gene-editing debates.
 social_card_layout: image
 social_image_alt: 'Preview card for "Further reading: Mendel, DNA and gene editing explained", with the selected article image beside the title.'
+archetype: educational
+page_role: further_reading
+role_data:
+  items:
+  - title: “Bibliography of eugenics,” Wikipedia,, accessed 23 December 2026.
+    author: ''
+    year: 23 December 2026
+    kind: Reference work
+    why: “Bibliography of eugenics,” Wikipedia, https://en.wikipedia.org/wiki/Bibliography_of_eugenics, accessed 23 December 2026.
+    url: https://en.wikipedia.org/wiki/Bibliography_of_eugenics
+  - title: Brem, “150 years Gregor Mendel – from counting peas to gene editing,” Lohmann Breeders,, accessed 23 December 2026.
+    author: ''
+    year: 23 December 2026
+    kind: Source
+    why: Brem, “150 years Gregor Mendel – from counting peas to gene editing,” Lohmann Breeders, https://lohmann-breeders.com/media/2020/08/Brem_1.pdf, accessed 23 December 2026.
+    url: https://lohmann-breeders.com/media/2020/08/Brem_1.pdf
+  - title: '“The History of Genetics: From Mendel’s Peas to Genome Editing,” Science-X,, accessed 23 December 2026.'
+    author: ''
+    year: 23 December 2026
+    kind: Source
+    why: '“The History of Genetics: From Mendel’s Peas to Genome Editing,” Science-X, https://science-x.net/post/the-history-of-genetics-from-mendels-peas-to-genome-editing, accessed 23 December 2026.'
+    url: https://science-x.net/post/the-history-of-genetics-from-mendels-peas-to-genome-editing
+  - title: '“Celebrating the 200th Mendel’s anniversary: gene-targeted diagnostics and therapies for cancer,” Frontiers in Molecular Medicine,, accessed 23 December 2026.'
+    author: ''
+    year: 23 December 2026
+    kind: Diary or memoir
+    why: '“Celebrating the 200th Mendel’s anniversary: gene-targeted diagnostics and therapies for cancer,” Frontiers in Molecular Medicine, https://www.frontiersin.org/journals/molecular-medicine/articles/10.3389/fmmed.2024.1366963/full, accessed 23 December 2026.'
+    url: https://www.frontiersin.org/journals/molecular-medicine/articles/10.3389/fmmed.2024.1366963/full
+  - title: 'Ranga, K., Rohit, Kongbrailatpam, R. S. and Kashyap, H., “From Mendel to genome editing: How crop breeding strategies evolved and where they are heading,” Biochemjournal…'
+    author: ''
+    year: 23 December 2026
+    kind: Source
+    why: 'Ranga, K., Rohit, Kongbrailatpam, R. S. and Kashyap, H., “From Mendel to genome editing: How crop breeding strategies evolved and where they are heading,” Biochemjournal…'
+    url: https://www.biochemjournal.com/special-issue/2026.v10.i12S.D.11266/from-mendel-to-genome-editing-how-crop-breeding-strategies-evolved-and-where-they-are-heading
+  - title: “Essay Reviews, Book Reviews, Further Books of Note, Article of Interest,” Journal of Scientific Exploration,, accessed 23 December 2026.
+    author: ''
+    year: 23 December 2026
+    kind: Diary or memoir
+    why: “Essay Reviews, Book Reviews, Further Books of Note, Article of Interest,” Journal of Scientific Exploration, https://journalofscientificexploration.org/index.php/jse/article/view/294, accessed 23 December 2026.
+    url: https://journalofscientificexploration.org/index.php/jse/article/view/294
+  - title: 'Ranga, K., Rohit, Kongbrailatpam, R. S. and Kashyap, H., “From Mendel to genome editing: How crop breeding strategies evolved and where they are heading,” PDF version…'
+    author: ''
+    year: 23 December 2026
+    kind: Archive item
+    why: 'Ranga, K., Rohit, Kongbrailatpam, R. S. and Kashyap, H., “From Mendel to genome editing: How crop breeding strategies evolved and where they are heading,” PDF version, Biochemjournal, https://www.biochemjournal.com/archives/2026/vol10issue12S/PartD/S-10-12-26-356.pdf, accessed 23 December 2026.'
+    url: https://www.biochemjournal.com/archives/2026/vol10issue12S/PartD/S-10-12-26-356.pdf
+  count: 7
+  heading: Genetics and heredity from Mendel genetics further reading
 source_count: 7
 ---
 

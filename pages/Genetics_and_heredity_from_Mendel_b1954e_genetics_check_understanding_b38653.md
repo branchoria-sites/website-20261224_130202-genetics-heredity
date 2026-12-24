@@ -482,8 +482,8 @@ prev_link:
   permalink: /mendels-pea-crosses-what-punnett-squares/
   short_title: Mendel Lesson
   heading_title: 'Mendel''s pea crosses: what Punnett squares can predict'
-date: '2026-12-24 13:08:34'
-last_modified_at: '2026-12-24 13:08:34'
+date: '2026-12-24 13:31:08'
+last_modified_at: '2026-12-24 13:31:08'
 header:
   og_image: /assets/images/Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653-overview-social-1f07664be8.jpg
   preview_image: /assets/images/Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653-overview.webp
@@ -498,11 +498,55 @@ archetype: educational
 page_role: check_understanding
 role_data:
   questions:
-  - question: '*10. What is genetic engineering, and how does it differ from ordinary inheritance?'
+  - question: In pea plants, tall (T) is dominant to short (t). Two heterozygous tall plants are crossed. State the expected genotype ratio and phenotype ratio
+    answer: '1 TT: 2 Tt: 1 tt, and 3 tall: 1 short.'
+    explanation: each parent is Tt and can produce T or t gametes. The four possible combinations are TT, Tt, Tt and tt; because T is dominant, TT and Tt plants are tall, while only tt plants are short.
+    options: []
+  - question: In a Bb × Bb cross, what proportion of offspring are expected to show the recessive phenotype?
+    answer: one quarter, or 25%.
+    explanation: the possible combinations are BB, Bb, Bb and bb. Only bb shows the recessive phenotype, and it occupies one of the four equally likely Punnett-square cells.
+    options: []
+  - question: A tall pea plant of unknown genotype is crossed with a short tt plant. The offspring are 104 tall and 98 short. Is the tall parent TT or Tt?
+    answer: Tt.
+    explanation: a TT parent crossed with tt would produce only tall Tt offspring. A roughly 1:1 ratio of tall to short offspring fits a Tt × tt cross, in which half the expected offspring are Tt and half are tt.
+    options: []
+  - question: In four offspring from a Tt × Tt cross, the first three are tall. What is the probability that the fourth is short?
+    answer: 25%, or 1/4.
+    explanation: a Punnett square gives a probability for each offspring under the simple model. Previous offspring do not change the probability for the next fertilisation; a 3:1 ratio is an expectation, not a guarantee for a small family.
+    options: []
+  - question: Name the four bases in DNA and state their pairing rules
+    answer: adenine (A) pairs with thymine (T), and cytosine (C) pairs with guanine (G).
+    explanation: the sequence of these bases carries genetic information, and complementary pairing allows DNA to be copied and read accurately.
+    options: []
+  - question: A mutation changes one DNA base in a coding region. Does it always change the organism’s phenotype?
+    answer: no.
+    explanation: a base change may alter an amino acid and change protein structure, or it may have no detectable effect on the protein or trait. The outcome depends on where the change occurs and on the role of the protein; a mutation can lead to a change in protein structure, but that is not the same as guaranteeing a visible change.
+    options: []
+  - question: Two unaffected parents have a child with a recessive condition. What are the likely parental genotypes and the child’s genotype?
+    answer: each parent is likely a carrier, Aa, and the child is aa.
+    explanation: an unaffected carrier has one dominant, working allele and one recessive allele. Two carriers can each pass on the recessive allele, giving a one-in-four chance of an aa child for each pregnancy. A pedigree can suggest this pattern, but it does not by itself prove the mechanism.
+    options: []
+  - question: Two people have the same genotype for a particular gene but different phenotypes. Give two possible reasons
+    answer: 'any two of: different environments, different alleles at other genes, different gene expression in different tissues or at different times, or chance developmental effects.'
+    explanation: genotype and phenotype are different concepts; a gene contributes to a trait, but it is not a fixed verdict on the observable characteristic.
+    options: []
+  - question: A sperm cell contains 8 chromosomes. How many chromosomes would be found in a typical body cell of the same organism?
+    answer: '16.'
+    explanation: a sperm cell is haploid and carries one set of chromosomes. A typical somatic, or body, cell is diploid and carries two sets, so it has twice the number found in the sperm.
+    options: []
+  - question: What is genetic engineering, and how does it differ from ordinary inheritance?
+    answer: genetic engineering is the transfer or modification of DNA between organisms using biotechnology. Ordinary inheritance passes alleles from parents to offspring through reproduction; genetic engineering changes DNA directly in a laboratory or clinical setting, without waiting for a natural cross.
+    explanation: ''
+    options: []
+  - question: A headline says CRISPR will soon eliminate all inherited disease. Give two reasons to treat that claim cautiously
+    answer: first, not all disease or variation is caused by a single gene, so a DNA edit may not remove the cause; second, even where a gene is involved, editing must be delivered to the right cells, must achieve the intended change and must avoid unintended effects. Genetic engineering can alter DNA, but that does not guarantee a cure or eliminate environmental contributions to disease.
+    explanation: ''
+    options: []
+  - question: “If gene editing is technically possible, it must be ethically acceptable.” Evaluate this statement
     answer: the statement does not follow. Technical possibility tells you what can be done; ethical acceptability depends on questions such as safety, consent, fairness and unintended consequences. For heritable human editing, changes could affect future generations, so the ethical questions go beyond the laboratory result. A good answer separates what the technology can do from whether it should be used, and says which values…
     explanation: ''
     options: []
-  count: 1
+  count: 12
   heading: Genetics and heredity from Mendel genetics check understanding
 source_count: 8
 ---

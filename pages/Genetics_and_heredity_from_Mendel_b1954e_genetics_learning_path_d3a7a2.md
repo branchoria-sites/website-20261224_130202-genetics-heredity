@@ -503,8 +503,8 @@ next_link:
   permalink: /mendels-pea-crosses-what-punnett-squares/
   short_title: Mendel Lesson
   heading_title: 'Mendel''s pea crosses: what Punnett squares can predict'
-date: '2026-12-24 13:08:19'
-last_modified_at: '2026-12-24 13:08:19'
+date: '2026-12-24 13:30:51'
+last_modified_at: '2026-12-24 13:30:51'
 header:
   og_image: /assets/images/Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2-overview-social-6d5d05feea.jpg
   preview_image: /assets/images/Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2-overview.webp

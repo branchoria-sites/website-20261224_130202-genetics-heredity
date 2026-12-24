@@ -488,8 +488,8 @@ next_link:
   permalink: /genetics-learning-path-from-mendels-peas/
   short_title: Learning Path
   heading_title: 'Genetics learning path: from Mendel''s peas to CRISPR'
-date: '2026-12-24 13:08:05'
-last_modified_at: '2026-12-24 13:08:05'
+date: '2026-12-24 13:30:16'
+last_modified_at: '2026-12-24 13:30:16'
 header:
   og_image: /assets/images/Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463-overview-social-c74ecaeed3.jpg
   preview_image: /assets/images/Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463-overview.webp

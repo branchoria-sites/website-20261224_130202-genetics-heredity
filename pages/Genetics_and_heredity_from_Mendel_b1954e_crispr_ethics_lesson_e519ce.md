@@ -485,8 +485,8 @@ next_link:
   permalink: /further-reading-mendel-dna-and-gene/
   short_title: Further Reading
   heading_title: 'Further reading: Mendel, DNA and gene editing explained'
-date: '2026-12-24 13:08:10'
-last_modified_at: '2026-12-24 13:08:10'
+date: '2026-12-24 13:30:38'
+last_modified_at: '2026-12-24 13:30:38'
 header:
   og_image: /assets/images/Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce-overview-social-4a8fc516c2.jpg
   preview_image: /assets/images/Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce-overview.webp

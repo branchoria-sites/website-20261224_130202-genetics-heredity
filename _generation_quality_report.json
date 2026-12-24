@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-24T13:09:44.277415Z",
+  "generated_at_utc": "2026-12-24T13:32:49.648174Z",
   "report_schema_version": 1,
   "commerce_render_census": {
     "schema_version": 1,
@@ -2239,7 +2239,7 @@
   },
   "brand_coherence": {
     "schema_version": 2,
-    "generated_at": "2026-12-24T13:09:44",
+    "generated_at": "2026-12-24T13:32:49",
     "brand_name": "Mendel to CRISPR",
     "brand_tokens_searched": [
       "mendel",

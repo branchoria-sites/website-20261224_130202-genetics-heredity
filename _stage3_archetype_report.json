@@ -16,10 +16,17 @@
     },
     {
       "archetype": "educational",
-      "item_count": 1,
+      "item_count": 12,
       "page_role": "check_understanding",
       "source": "front_matter",
       "title": "Check your understanding: genetics questions and explained answers"
+    },
+    {
+      "archetype": "educational",
+      "item_count": 7,
+      "page_role": "further_reading",
+      "source": "front_matter",
+      "title": "Further reading: Mendel, DNA and gene editing explained"
     },
     {
       "archetype": "educational",
@@ -45,6 +52,7 @@
   ],
   "role_counts": {
     "check_understanding": 1,
+    "further_reading": 1,
     "glossary": 1,
     "learning_path": 1,
     "lesson": 2,
