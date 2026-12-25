@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "links_scanned": 90,
+  "links_scanned": 92,
   "unreadable_destination_total": 20,
   "links": [
     {
@@ -91,6 +91,13 @@
       "page": "Genetics_and_heredity_from_Mendel_b1954e.md",
       "anchor": "https://www.nobelprize.org/prizes/chemistry/2020/press-release/",
       "target": "https://www.nobelprize.org/prizes/chemistry/2020/press-release/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Genetics_and_heredity_from_Mendel_b1954e.md",
+      "anchor": "https://www.nist.gov/genome-editing",
+      "target": "https://www.nist.gov/genome-editing",
       "generic": false,
       "probable_mismatch": false
     },
@@ -371,6 +378,13 @@
       "page": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3.md",
       "anchor": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/ethical-concerns",
       "target": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/ethical-concerns",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3.md",
+      "anchor": "https://www.nist.gov/biotechnology",
+      "target": "https://www.nist.gov/biotechnology",
       "generic": false,
       "probable_mismatch": false
     },

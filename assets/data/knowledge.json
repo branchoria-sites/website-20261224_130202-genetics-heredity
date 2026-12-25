@@ -1,13 +1,13 @@
 {
  "schema": "phoenix-knowledge/1",
  "page_count": 7,
- "source_count": 40,
+ "source_count": 42,
  "pages": [
   {
    "url": "/genetics-and-heredity-from-mendel/",
    "title": "How heredity works from Mendel's peas to CRISPR",
    "description": "Genetics is the study of genes, genetic variation and heredity: how biological information is passed from one generation to the next and how it helps shape...",
-   "word_count": 2677,
+   "word_count": 2709,
    "section_count": 10,
    "sections": [
     {
@@ -51,10 +51,10 @@
      "text": "Endnotes"
     }
    ],
-   "citation_count": 43,
-   "unique_sources": 13,
+   "citation_count": 44,
+   "unique_sources": 14,
    "modality_counts": {
-    "statement": 94,
+    "statement": 95,
     "inference": 9,
     "reported_fact": 10,
     "speculation": 2
@@ -64,7 +64,7 @@
    "url": "/crispr-gene-editing/",
    "title": "CRISPR gene editing: what it can and cannot settle",
    "description": "See how CRISPR targets DNA, what it can and cannot change, and why heritable human editing remains ethically contested.",
-   "word_count": 2043,
+   "word_count": 2079,
    "section_count": 8,
    "sections": [
     {
@@ -100,10 +100,10 @@
      "text": "Endnotes"
     }
    ],
-   "citation_count": 41,
+   "citation_count": 42,
    "unique_sources": 15,
    "modality_counts": {
-    "statement": 71,
+    "statement": 73,
     "reported_fact": 5,
     "disputed": 1,
     "speculation": 1,
@@ -150,7 +150,7 @@
    "url": "/further-reading-mendel-dna-and-gene/",
    "title": "Further reading: Mendel, DNA and gene editing explained",
    "description": "Find annotated books, reviews and primary sources that take you deeper into genetics history, evidence and gene-editing debates.",
-   "word_count": 546,
+   "word_count": 572,
    "section_count": 7,
    "sections": [
     {
@@ -182,10 +182,10 @@
      "text": "Endnotes"
     }
    ],
-   "citation_count": 14,
-   "unique_sources": 14,
+   "citation_count": 15,
+   "unique_sources": 15,
    "modality_counts": {
-    "statement": 18,
+    "statement": 19,
     "speculation": 1,
     "reported_fact": 3
    }
@@ -238,7 +238,7 @@
    "url": "/genetics-learning-path-from-mendels-peas/",
    "title": "Genetics learning path: from Mendel's peas to CRISPR",
    "description": "Follow a five-stage study route from pea crosses and Punnett squares to DNA, inheritance patterns, mutation and CRISPR gene editing.",
-   "word_count": 1703,
+   "word_count": 1704,
    "section_count": 12,
    "sections": [
     {
@@ -293,7 +293,7 @@
    "citation_count": 29,
    "unique_sources": 12,
    "modality_counts": {
-    "statement": 42,
+    "statement": 44,
     "inference": 11,
     "speculation": 2,
     "reported_fact": 3,
@@ -365,37 +365,37 @@
  "sources": [
   {
    "href": "https://openstax.org/books/biology-2e/pages/12-introduction",
-   "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026",
+   "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026",
    "domain": "openstax.org",
    "cited_by": 41
   },
   {
    "href": "https://www.genome.gov/genetics-glossary",
-   "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genetic Terms,\u201d https://www.genome.gov/genetics-glossary , accessed 25 December 2026",
+   "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genetic Terms,\u201d (2026) https://www.genome.gov/genetics-glossary , accessed 25 December 2026",
    "domain": "genome.gov",
    "cited_by": 38
   },
   {
    "href": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works",
-   "label": "National Human Genome Research Institute, \u201cHow Does Genome Editing Work?,\u201d https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works , accessed 25 December 2026",
+   "label": "National Human Genome Research Institute, \u201cHow Does Genome Editing Work?,\u201d (2019) https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works , accessed 25 December 2026",
    "domain": "genome.gov",
    "cited_by": 22
   },
   {
    "href": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
-   "label": "OpenStax, *Biology 2e*, \u201c12.3 Laws of Inheritance,\u201d https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance , accessed 25 December 2026",
+   "label": "OpenStax, *Biology 2e*, \u201c12.3 Laws of Inheritance,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance , accessed 25 December 2026",
    "domain": "openstax.org",
    "cited_by": 20
   },
   {
    "href": "https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability",
-   "label": "OpenStax, *Biology 2e*, \u201c12.1 Mendel\u2019s Experiments and the Laws of Probability,\u201d https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability , accessed 25 December 2026",
+   "label": "OpenStax, *Biology 2e*, \u201c12.1 Mendel\u2019s Experiments and the Laws of Probability,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability , accessed 25 December 2026",
    "domain": "openstax.org",
    "cited_by": 14
   },
   {
    "href": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits",
-   "label": "OpenStax, *Biology 2e*, \u201c12.2 Characteristics and Traits,\u201d https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits , accessed 25 December 2026",
+   "label": "OpenStax, *Biology 2e*, \u201c12.2 Characteristics and Traits,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits , accessed 25 December 2026",
    "domain": "openstax.org",
    "cited_by": 13
   },
@@ -407,13 +407,13 @@
   },
   {
    "href": "https://www.nature.com/scitable/topicpage/gregor-mendel-and-the-principles-of-inheritance-593/",
-   "label": "*Nature Education Scitable*",
+   "label": "*Nature Education Scitable*, (2014",
    "domain": "nature.com",
    "cited_by": 8
   },
   {
    "href": "https://www.who.int/health-topics/human-genome-editing",
-   "label": "World Health Organization, \u201cHuman genome editing,\u201d https://www.who.int/health-topics/human-genome-editing , accessed 25 December 2026",
+   "label": "World Health Organization, \u201cHuman genome editing,\u201d (2021) https://www.who.int/health-topics/human-genome-editing , accessed 25 December 2026",
    "domain": "who.int",
    "cited_by": 7
   },
@@ -425,31 +425,31 @@
   },
   {
    "href": "https://www.nobelprize.org/prizes/chemistry/2020/press-release/",
-   "label": "The Nobel Prize, \u201cThe Nobel Prize in Chemistry 2020,\u201d https://www.nobelprize.org/prizes/chemistry/2020/press-release/ , accessed 25 December 2026",
+   "label": "The Nobel Prize, \u201cThe Nobel Prize in Chemistry 2020,\u201d (2020) https://www.nobelprize.org/prizes/chemistry/2020/press-release/ , accessed 25 December 2026",
    "domain": "nobelprize.org",
    "cited_by": 7
   },
   {
    "href": "https://www.hfea.gov.uk/about-us/30th-anniversary-expert-series/embryos-genes-regulation-the-impact-of-scientific-progress-on-future-reproductive-medicine-and-the-hfea/",
-   "label": "Human Fertilisation and Embryology Authority, \u201cEmbryos, genes & regulation: the impact of scientific progress on future reproductive medicine and the HFEA,\u201d https://www.hfea.gov.uk/about-us/30th-anniversary-expert-series/embryos-genes-regulation-the-impact-of-scientific-progress-on-future-reproductive-medicine-and-the-hfea/ , accessed 25 December 2026",
+   "label": "Human Fertilisation and Embryology Authority, \u201cEmbryos, genes & regulation: the impact of scientific progress on future reproductive medicine and the HFEA,\u201d (2021) https://www.hfea.gov.uk/about-us/30th-anniversary-expert-series/embryos-genes-regulation-the-impact-of-scientific-progress-on-future-reproductive-medicine-and-the-hfea/ , accessed 25 December 2026",
    "domain": "hfea.gov.uk",
    "cited_by": 6
   },
   {
    "href": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/document/downloadFoi/16887",
-   "label": "US Food and Drug Administration, \u201cFOI Summary for the Original Approval of NADA 141-609: Deletion of Exon 7 of CD163 Gene in Domestic Pigs\u201d (29 April 2025), https://animaldrugsatfda.fda.gov/adafda/app/search/public/document/downloadFoi/16887 , accessed 25 December 2026",
+   "label": "US Food and Drug Administration, \u201cFOI Summary for the Original Approval of NADA 141-609: Deletion of Exon 7 of CD163 Gene in Domestic Pigs\u201d (29 April 2025), (2025) https://animaldrugsatfda.fda.gov/adafda/app/search/public/document/downloadFoi/16887 , accessed 25 December 2026",
    "domain": "animaldrugsatfda.fda.gov",
    "cited_by": 6
   },
   {
    "href": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/ethical-concerns",
-   "label": "National Human Genome Research Institute, \u201cWhat are the Ethical Concerns of Genome Editing?,\u201d https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/ethical-concerns , accessed 25 December 2026",
+   "label": "National Human Genome Research Institute, \u201cWhat are the Ethical Concerns of Genome Editing?,\u201d (2019) https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/ethical-concerns , accessed 25 December 2026",
    "domain": "genome.gov",
    "cited_by": 6
   },
   {
    "href": "https://www.genome.gov/about-genomics/policy-issues/what-is-Genome-Editing",
-   "label": "National Human Genome Research Institute, \u201cWhat is genome editing?,\u201d https://www.genome.gov/about-genomics/policy-issues/what-is-Genome-Editing , accessed 25 December 2026",
+   "label": "National Human Genome Research Institute, \u201cWhat is genome editing?,\u201d (2019) https://www.genome.gov/about-genomics/policy-issues/what-is-Genome-Editing , accessed 25 December 2026",
    "domain": "genome.gov",
    "cited_by": 5
   },
@@ -473,7 +473,7 @@
   },
   {
    "href": "https://www.rcpath.org/static/aa607900-52ef-45ee-8b548d1512958275/Genetics-HSST-Curriculum-for-Clinical-Scientists-incorporating-FRCPath.pdf",
-   "label": "Royal College of Pathologists, \u201cGenetics HSST Curriculum for Clinical Scientists,\u201d https://www.rcpath.org/static/aa607900-52ef-45ee-8b548d1512958275/Genetics-HSST-Curriculum-for-Clinical-Scientists-incorporating-FRCPath.pdf , accessed 25 December 2026",
+   "label": "Royal College of Pathologists, \u201cGenetics HSST Curriculum for Clinical Scientists,\u201d (2023) https://www.rcpath.org/static/aa607900-52ef-45ee-8b548d1512958275/Genetics-HSST-Curriculum-for-Clinical-Scientists-incorporating-FRCPath.pdf , accessed 25 December 2026",
    "domain": "rcpath.org",
    "cited_by": 4
   },
@@ -497,37 +497,43 @@
   },
   {
    "href": "https://www.genome.gov/sites/default/files/media/files/2022-05/NHGRI-Talking-Glossary.pdf",
-   "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genomic and Genetic Terms\u201d (PDF), https://www.genome.gov/sites/default/files/media/files/2022-05/NHGRI-Talking-Glossary.pdf , accessed 25 December 2026",
+   "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genomic and Genetic Terms\u201d (PDF), (2022) https://www.genome.gov/sites/default/files/media/files/2022-05/NHGRI-Talking-Glossary.pdf , accessed 25 December 2026",
    "domain": "genome.gov",
    "cited_by": 3
   },
   {
    "href": "https://www.nature.com/scitable/topicpage/gregor-mendel-a-private-scientist-6618227/",
-   "label": "*Nature Education Scitable*",
+   "label": "*Nature Education Scitable*, (2014",
    "domain": "nature.com",
    "cited_by": 3
   },
   {
    "href": "http://cjgpb.agriculturejournals.cz/artkey/cjg-201402-0002_gregor-j-mendel-genetics-founding-father.php",
-   "label": "Schwarzbach, E. et al., \u201cGregor J. Mendel \u2013 genetics founding father,\u201d *Czech Journal of Genetics and Plant Breeding*, http://cjgpb.agriculturejournals.cz/artkey/cjg-201402-0002_gregor-j-mendel-genetics-founding-father.php , accessed 25 December 2026",
+   "label": "Schwarzbach, E. et al., \u201cGregor J. Mendel \u2013 genetics founding father,\u201d *Czech Journal of Genetics and Plant Breeding*, (2014) http://cjgpb.agriculturejournals.cz/artkey/cjg-201402-0002_gregor-j-mendel-genetics-founding-father.php , accessed 25 December 2026",
    "domain": "cjgpb.agriculturejournals.cz",
    "cited_by": 2
   },
   {
    "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5161265/",
-   "label": "van Dijk, P. J. et al., \u201cThe Full Breadth of Mendel\u2019s Genetics,\u201d *Genetics* (PMC), https://pmc.ncbi.nlm.nih.gov/articles/PMC5161265/ , accessed 25 December 2026",
+   "label": "van Dijk, P. J. et al., \u201cThe Full Breadth of Mendel\u2019s Genetics,\u201d *Genetics* (PMC), (2016) https://pmc.ncbi.nlm.nih.gov/articles/PMC5161265/ , accessed 25 December 2026",
    "domain": "pmc.ncbi.nlm.nih.gov",
    "cited_by": 2
   },
   {
    "href": "https://researchportal.murdoch.edu.au/esploro/outputs/journalArticle/From-Mendels-discovery-on-pea-to/991005542096707891",
-   "label": "Murdoch University Research Portal",
+   "label": "Murdoch University Research Portal, (2026",
    "domain": "researchportal.murdoch.edu.au",
    "cited_by": 2
   },
   {
    "href": "https://doi.org/10.1126/science.1231143",
    "label": "Cong, L. et al., \u201cMultiplex genome engineering using CRISPR/Cas systems,\u201d *Science* 339, 819\u2013823 (2013), https://doi.org/10.1126/science.1231143 , accessed 25 December 2026",
+   "domain": "doi.org",
+   "cited_by": 2
+  },
+  {
+   "href": "https://doi.org/10.1038/s41586-019-1711-4",
+   "label": "Anzalone, A. V. et al., \u201cSearch-and-replace genome editing without double-strand breaks or donor DNA,\u201d *Nature* 576, 149\u2013157 (2019), https://doi.org/10.1038/s41586-019-1711-4 , accessed 25 December 2026",
    "domain": "doi.org",
    "cited_by": 2
   },
@@ -539,26 +545,32 @@
   },
   {
    "href": "https://mymds.bham.ac.uk/genetics/glossary.htm",
-   "label": "University of Birmingham, \u201cGlossary of Genetic Terms,\u201d https://mymds.bham.ac.uk/genetics/glossary.htm , accessed 25 December 2026",
+   "label": "University of Birmingham, \u201cGlossary of Genetic Terms,\u201d (2001) https://mymds.bham.ac.uk/genetics/glossary.htm , accessed 25 December 2026",
    "domain": "mymds.bham.ac.uk",
    "cited_by": 2
   },
   {
    "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9335310/",
-   "label": "*PNAS* (PMC",
+   "label": "*PNAS* (PMC), (2022",
    "domain": "pmc.ncbi.nlm.nih.gov",
    "cited_by": 1
   },
   {
    "href": "https://www.cambridge.org/highereducation/books/21st-century-guidebook-to-fungi/E0C1FCB9FFCF89CFB11EF0CACA1CD436",
-   "label": "Cambridge University Press, \u201cFungal Genetics: From Gene Segregation to Gene Editing,\u201d https://www.cambridge.org/highereducation/books/21st-century-guidebook-to-fungi/E0C1FCB9FFCF89CFB11EF0CACA1CD436 , accessed 25 December 2026",
+   "label": "Cambridge University Press, \u201cFungal Genetics: From Gene Segregation to Gene Editing,\u201d (2020) https://www.cambridge.org/highereducation/books/21st-century-guidebook-to-fungi/E0C1FCB9FFCF89CFB11EF0CACA1CD436 , accessed 25 December 2026",
    "domain": "cambridge.org",
    "cited_by": 1
   },
   {
-   "href": "https://doi.org/10.1038/s41586-019-1711-4",
-   "label": "Anzalone, A. V. et al., \u201cSearch-and-replace genome editing without double-strand breaks or donor DNA,\u201d *Nature* 576, 149\u2013157 (2019), https://doi.org/10.1038/s41586-019-1711-4 , accessed 25 December 2026",
-   "domain": "doi.org",
+   "href": "https://www.nist.gov/genome-editing",
+   "label": "National Institute of Standards and Technology, \u201cGenome Editing,\u201d (2026) https://www.nist.gov/genome-editing , accessed 25 December 2026",
+   "domain": "nist.gov",
+   "cited_by": 1
+  },
+  {
+   "href": "https://www.nist.gov/biotechnology",
+   "label": "National Institute of Standards and Technology, \u201cBiotechnology,\u201d (2026) https://www.nist.gov/biotechnology , accessed 25 December 2026",
+   "domain": "nist.gov",
    "cited_by": 1
   },
   {
@@ -575,31 +587,31 @@
   },
   {
    "href": "https://thinkgenetic.org/glossary-of-genetic-terms/",
-   "label": "ThinkGenetic Foundation, \u201cGlossary of Genetic Terms,\u201d https://thinkgenetic.org/glossary-of-genetic-terms/ , accessed 25 December 2026",
+   "label": "ThinkGenetic Foundation, \u201cGlossary of Genetic Terms,\u201d (2024) https://thinkgenetic.org/glossary-of-genetic-terms/ , accessed 25 December 2026",
    "domain": "thinkgenetic.org",
    "cited_by": 1
   },
   {
    "href": "https://about.labxchange.org/blog/genetics-cluster",
-   "label": "LabXchange, \u201cMendel and More: Exploring Genetics from Chromosome to Phenotype in a New Cluster,\u201d https://about.labxchange.org/blog/genetics-cluster , accessed 25 December 2026",
+   "label": "LabXchange, \u201cMendel and More: Exploring Genetics from Chromosome to Phenotype in a New Cluster,\u201d (2026) https://about.labxchange.org/blog/genetics-cluster , accessed 25 December 2026",
    "domain": "about.labxchange.org",
    "cited_by": 1
   },
   {
    "href": "https://learninghub.nhs.uk/catalogue/pathologyportal?nodeId=1881",
-   "label": "NHS Learning Hub, \u201cGenetics and Genomics \u2014 Learning Hub,\u201d https://learninghub.nhs.uk/catalogue/pathologyportal?nodeId=1881 , accessed 25 December 2026",
+   "label": "NHS Learning Hub, \u201cGenetics and Genomics \u2014 Learning Hub,\u201d (2026) https://learninghub.nhs.uk/catalogue/pathologyportal?nodeId=1881 , accessed 25 December 2026",
    "domain": "learninghub.nhs.uk",
    "cited_by": 1
   },
   {
    "href": "https://www.cambridge.org/core/journals/bjhs-themes/article/punnett-squares-and-hybrid-crosses-how-mendelians-learned-their-trade-by-the-book/18A1CE37A6EE536CC1CE1D4FF6FF3174",
-   "label": "*BJHS Themes*",
+   "label": "*BJHS Themes*, (2020",
    "domain": "cambridge.org",
    "cited_by": 1
   },
   {
    "href": "https://teach.genetics.utah.edu/content/change/practice-with-punnett-squares/",
-   "label": "University of Utah Teach.Genetics, \u201cPractice with Punnett Squares,\u201d https://teach.genetics.utah.edu/content/change/practice-with-punnett-squares/ , accessed 25 December 2026",
+   "label": "University of Utah Teach.Genetics, \u201cPractice with Punnett Squares,\u201d (2026) https://teach.genetics.utah.edu/content/change/practice-with-punnett-squares/ , accessed 25 December 2026",
    "domain": "teach.genetics.utah.edu",
    "cited_by": 1
   }
@@ -618,13 +630,13 @@
      "marker": 3,
      "href": "https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12.1 Mendel\u2019s Experiments and the Laws of Probability,\u201d https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12.1 Mendel\u2019s Experiments and the Laws of Probability,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability , accessed 25 December 2026"
     },
     {
      "marker": 6,
      "href": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works",
      "domain": "genome.gov",
-     "label": "National Human Genome Research Institute, \u201cHow Does Genome Editing Work?,\u201d https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works , accessed 25 December 2026"
+     "label": "National Human Genome Research Institute, \u201cHow Does Genome Editing Work?,\u201d (2019) https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works , accessed 25 December 2026"
     }
    ]
   },
@@ -640,7 +652,7 @@
      "marker": 8,
      "href": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12.3 Laws of Inheritance,\u201d https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12.3 Laws of Inheritance,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance , accessed 25 December 2026"
     }
    ]
   },
@@ -656,7 +668,7 @@
      "marker": 1,
      "href": "https://www.genome.gov/genetics-glossary",
      "domain": "genome.gov",
-     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genetic Terms,\u201d https://www.genome.gov/genetics-glossary , accessed 25 December 2026"
+     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genetic Terms,\u201d (2026) https://www.genome.gov/genetics-glossary , accessed 25 December 2026"
     }
    ]
   },
@@ -672,7 +684,7 @@
      "marker": 4,
      "href": "http://cjgpb.agriculturejournals.cz/artkey/cjg-201402-0002_gregor-j-mendel-genetics-founding-father.php",
      "domain": "cjgpb.agriculturejournals.cz",
-     "label": "Schwarzbach, E. et al., \u201cGregor J. Mendel \u2013 genetics founding father,\u201d *Czech Journal of Genetics and Plant Breeding*, http://cjgpb.agriculturejournals.cz/artkey/cjg-201402-0002_gregor-j-mendel-genetics-founding-father.php , accessed 25 December 2026"
+     "label": "Schwarzbach, E. et al., \u201cGregor J. Mendel \u2013 genetics founding father,\u201d *Czech Journal of Genetics and Plant Breeding*, (2014) http://cjgpb.agriculturejournals.cz/artkey/cjg-201402-0002_gregor-j-mendel-genetics-founding-father.php , accessed 25 December 2026"
     }
    ]
   },
@@ -688,7 +700,7 @@
      "marker": 5,
      "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5161265/",
      "domain": "pmc.ncbi.nlm.nih.gov",
-     "label": "van Dijk, P. J. et al., \u201cThe Full Breadth of Mendel\u2019s Genetics,\u201d *Genetics* (PMC), https://pmc.ncbi.nlm.nih.gov/articles/PMC5161265/ , accessed 25 December 2026"
+     "label": "van Dijk, P. J. et al., \u201cThe Full Breadth of Mendel\u2019s Genetics,\u201d *Genetics* (PMC), (2016) https://pmc.ncbi.nlm.nih.gov/articles/PMC5161265/ , accessed 25 December 2026"
     }
    ]
   },
@@ -704,7 +716,7 @@
      "marker": 3,
      "href": "https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12.1 Mendel\u2019s Experiments and the Laws of Probability,\u201d https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12.1 Mendel\u2019s Experiments and the Laws of Probability,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability , accessed 25 December 2026"
     }
    ]
   },
@@ -720,7 +732,7 @@
      "marker": 11,
      "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9335310/",
      "domain": "pmc.ncbi.nlm.nih.gov",
-     "label": "*PNAS* (PMC"
+     "label": "*PNAS* (PMC), (2022"
     }
    ]
   },
@@ -736,7 +748,7 @@
      "marker": 1,
      "href": "https://www.genome.gov/genetics-glossary",
      "domain": "genome.gov",
-     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genetic Terms,\u201d https://www.genome.gov/genetics-glossary , accessed 25 December 2026"
+     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genetic Terms,\u201d (2026) https://www.genome.gov/genetics-glossary , accessed 25 December 2026"
     }
    ]
   },
@@ -752,7 +764,7 @@
      "marker": 1,
      "href": "https://www.genome.gov/genetics-glossary",
      "domain": "genome.gov",
-     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genetic Terms,\u201d https://www.genome.gov/genetics-glossary , accessed 25 December 2026"
+     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genetic Terms,\u201d (2026) https://www.genome.gov/genetics-glossary , accessed 25 December 2026"
     }
    ]
   },
@@ -768,7 +780,7 @@
      "marker": 1,
      "href": "https://www.genome.gov/genetics-glossary",
      "domain": "genome.gov",
-     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genetic Terms,\u201d https://www.genome.gov/genetics-glossary , accessed 25 December 2026"
+     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genetic Terms,\u201d (2026) https://www.genome.gov/genetics-glossary , accessed 25 December 2026"
     }
    ]
   },
@@ -784,7 +796,7 @@
      "marker": 2,
      "href": "https://openstax.org/books/biology-2e/pages/12-introduction",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
     }
    ]
   },
@@ -800,7 +812,7 @@
      "marker": 2,
      "href": "https://openstax.org/books/biology-2e/pages/12-introduction",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
     }
    ]
   },
@@ -816,7 +828,7 @@
      "marker": 2,
      "href": "https://openstax.org/books/biology-2e/pages/12-introduction",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
     }
    ]
   },
@@ -832,7 +844,7 @@
      "marker": 10,
      "href": "https://www.cambridge.org/highereducation/books/21st-century-guidebook-to-fungi/E0C1FCB9FFCF89CFB11EF0CACA1CD436",
      "domain": "cambridge.org",
-     "label": "Cambridge University Press, \u201cFungal Genetics: From Gene Segregation to Gene Editing,\u201d https://www.cambridge.org/highereducation/books/21st-century-guidebook-to-fungi/E0C1FCB9FFCF89CFB11EF0CACA1CD436 , accessed 25 December 2026"
+     "label": "Cambridge University Press, \u201cFungal Genetics: From Gene Segregation to Gene Editing,\u201d (2020) https://www.cambridge.org/highereducation/books/21st-century-guidebook-to-fungi/E0C1FCB9FFCF89CFB11EF0CACA1CD436 , accessed 25 December 2026"
     }
    ]
   },
@@ -848,7 +860,7 @@
      "marker": 6,
      "href": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works",
      "domain": "genome.gov",
-     "label": "National Human Genome Research Institute, \u201cHow Does Genome Editing Work?,\u201d https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works , accessed 25 December 2026"
+     "label": "National Human Genome Research Institute, \u201cHow Does Genome Editing Work?,\u201d (2019) https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works , accessed 25 December 2026"
     }
    ]
   },
@@ -864,7 +876,7 @@
      "marker": 2,
      "href": "https://openstax.org/books/biology-2e/pages/12-introduction",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
     }
    ]
   },
@@ -880,7 +892,7 @@
      "marker": 9,
      "href": "https://researchportal.murdoch.edu.au/esploro/outputs/journalArticle/From-Mendels-discovery-on-pea-to/991005542096707891",
      "domain": "researchportal.murdoch.edu.au",
-     "label": "Murdoch University Research Portal"
+     "label": "Murdoch University Research Portal, (2026"
     }
    ]
   },
@@ -896,7 +908,7 @@
      "marker": 2,
      "href": "https://openstax.org/books/biology-2e/pages/12-introduction",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
     }
    ]
   },
@@ -912,7 +924,7 @@
      "marker": 2,
      "href": "https://openstax.org/books/biology-2e/pages/12-introduction",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
     }
    ]
   },
@@ -928,7 +940,7 @@
      "marker": 6,
      "href": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works",
      "domain": "genome.gov",
-     "label": "National Human Genome Research Institute, \u201cHow Does Genome Editing Work?,\u201d https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works , accessed 25 December 2026"
+     "label": "National Human Genome Research Institute, \u201cHow Does Genome Editing Work?,\u201d (2019) https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works , accessed 25 December 2026"
     }
    ]
   },
@@ -944,7 +956,7 @@
      "marker": 2,
      "href": "https://openstax.org/books/biology-2e/pages/12-introduction",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
     }
    ]
   },
@@ -960,7 +972,7 @@
      "marker": 7,
      "href": "https://www.who.int/health-topics/human-genome-editing",
      "domain": "who.int",
-     "label": "World Health Organization, \u201cHuman genome editing,\u201d https://www.who.int/health-topics/human-genome-editing , accessed 25 December 2026"
+     "label": "World Health Organization, \u201cHuman genome editing,\u201d (2021) https://www.who.int/health-topics/human-genome-editing , accessed 25 December 2026"
     }
    ]
   },
@@ -976,7 +988,7 @@
      "marker": 7,
      "href": "https://www.who.int/health-topics/human-genome-editing",
      "domain": "who.int",
-     "label": "World Health Organization, \u201cHuman genome editing,\u201d https://www.who.int/health-topics/human-genome-editing , accessed 25 December 2026"
+     "label": "World Health Organization, \u201cHuman genome editing,\u201d (2021) https://www.who.int/health-topics/human-genome-editing , accessed 25 December 2026"
     }
    ]
   },
@@ -1008,7 +1020,23 @@
      "marker": 13,
      "href": "https://www.nobelprize.org/prizes/chemistry/2020/press-release/",
      "domain": "nobelprize.org",
-     "label": "The Nobel Prize, \u201cThe Nobel Prize in Chemistry 2020,\u201d https://www.nobelprize.org/prizes/chemistry/2020/press-release/ , accessed 25 December 2026"
+     "label": "The Nobel Prize, \u201cThe Nobel Prize in Chemistry 2020,\u201d (2020) https://www.nobelprize.org/prizes/chemistry/2020/press-release/ , accessed 25 December 2026"
+    }
+   ]
+  },
+  {
+   "page": "/genetics-and-heredity-from-mendel/",
+   "text": "Measurement standards are part of that reliability problem: the US National Institute of Standards and Technology runs a Genome Editing Consortium that develops reference materials and measurement methods for editing outcomes .",
+   "modality": "statement",
+   "markers": [
+    14
+   ],
+   "refs": [
+    {
+     "marker": 14,
+     "href": "https://www.nist.gov/genome-editing",
+     "domain": "nist.gov",
+     "label": "National Institute of Standards and Technology, \u201cGenome Editing,\u201d (2026) https://www.nist.gov/genome-editing , accessed 25 December 2026"
     }
    ]
   },
@@ -1025,7 +1053,7 @@
      "marker": 7,
      "href": "https://www.who.int/health-topics/human-genome-editing",
      "domain": "who.int",
-     "label": "World Health Organization, \u201cHuman genome editing,\u201d https://www.who.int/health-topics/human-genome-editing , accessed 25 December 2026"
+     "label": "World Health Organization, \u201cHuman genome editing,\u201d (2021) https://www.who.int/health-topics/human-genome-editing , accessed 25 December 2026"
     },
     {
      "marker": 12,
@@ -1048,13 +1076,13 @@
      "marker": 1,
      "href": "https://www.genome.gov/genetics-glossary",
      "domain": "genome.gov",
-     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genetic Terms,\u201d https://www.genome.gov/genetics-glossary , accessed 25 December 2026"
+     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genetic Terms,\u201d (2026) https://www.genome.gov/genetics-glossary , accessed 25 December 2026"
     },
     {
      "marker": 2,
      "href": "https://openstax.org/books/biology-2e/pages/12-introduction",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
     }
    ]
   },
@@ -1070,7 +1098,7 @@
      "marker": 2,
      "href": "https://openstax.org/books/biology-2e/pages/12-introduction",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
     }
    ]
   },
@@ -1086,7 +1114,7 @@
      "marker": 2,
      "href": "https://openstax.org/books/biology-2e/pages/12-introduction",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
     }
    ]
   },
@@ -1102,7 +1130,7 @@
      "marker": 7,
      "href": "https://www.who.int/health-topics/human-genome-editing",
      "domain": "who.int",
-     "label": "World Health Organization, \u201cHuman genome editing,\u201d https://www.who.int/health-topics/human-genome-editing , accessed 25 December 2026"
+     "label": "World Health Organization, \u201cHuman genome editing,\u201d (2021) https://www.who.int/health-topics/human-genome-editing , accessed 25 December 2026"
     }
    ]
   },
@@ -1118,7 +1146,7 @@
      "marker": 5,
      "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5161265/",
      "domain": "pmc.ncbi.nlm.nih.gov",
-     "label": "van Dijk, P. J. et al., \u201cThe Full Breadth of Mendel\u2019s Genetics,\u201d *Genetics* (PMC), https://pmc.ncbi.nlm.nih.gov/articles/PMC5161265/ , accessed 25 December 2026"
+     "label": "van Dijk, P. J. et al., \u201cThe Full Breadth of Mendel\u2019s Genetics,\u201d *Genetics* (PMC), (2016) https://pmc.ncbi.nlm.nih.gov/articles/PMC5161265/ , accessed 25 December 2026"
     }
    ]
   },
@@ -1134,7 +1162,7 @@
      "marker": 4,
      "href": "http://cjgpb.agriculturejournals.cz/artkey/cjg-201402-0002_gregor-j-mendel-genetics-founding-father.php",
      "domain": "cjgpb.agriculturejournals.cz",
-     "label": "Schwarzbach, E. et al., \u201cGregor J. Mendel \u2013 genetics founding father,\u201d *Czech Journal of Genetics and Plant Breeding*, http://cjgpb.agriculturejournals.cz/artkey/cjg-201402-0002_gregor-j-mendel-genetics-founding-father.php , accessed 25 December 2026"
+     "label": "Schwarzbach, E. et al., \u201cGregor J. Mendel \u2013 genetics founding father,\u201d *Czech Journal of Genetics and Plant Breeding*, (2014) http://cjgpb.agriculturejournals.cz/artkey/cjg-201402-0002_gregor-j-mendel-genetics-founding-father.php , accessed 25 December 2026"
     }
    ]
   },
@@ -1153,25 +1181,25 @@
      "marker": 2,
      "href": "https://openstax.org/books/biology-2e/pages/12-introduction",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
     },
     {
      "marker": 3,
      "href": "https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12.1 Mendel\u2019s Experiments and the Laws of Probability,\u201d https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12.1 Mendel\u2019s Experiments and the Laws of Probability,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability , accessed 25 December 2026"
     },
     {
      "marker": 8,
      "href": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12.3 Laws of Inheritance,\u201d https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12.3 Laws of Inheritance,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance , accessed 25 December 2026"
     },
     {
      "marker": 9,
      "href": "https://researchportal.murdoch.edu.au/esploro/outputs/journalArticle/From-Mendels-discovery-on-pea-to/991005542096707891",
      "domain": "researchportal.murdoch.edu.au",
-     "label": "Murdoch University Research Portal"
+     "label": "Murdoch University Research Portal, (2026"
     }
    ]
   },
@@ -1187,7 +1215,7 @@
      "marker": 1,
      "href": "https://www.genome.gov/genetics-glossary",
      "domain": "genome.gov",
-     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genetic Terms,\u201d https://www.genome.gov/genetics-glossary , accessed 25 December 2026"
+     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genetic Terms,\u201d (2026) https://www.genome.gov/genetics-glossary , accessed 25 December 2026"
     }
    ]
   },
@@ -1204,7 +1232,7 @@
      "marker": 7,
      "href": "https://www.who.int/health-topics/human-genome-editing",
      "domain": "who.int",
-     "label": "World Health Organization, \u201cHuman genome editing,\u201d https://www.who.int/health-topics/human-genome-editing , accessed 25 December 2026"
+     "label": "World Health Organization, \u201cHuman genome editing,\u201d (2021) https://www.who.int/health-topics/human-genome-editing , accessed 25 December 2026"
     },
     {
      "marker": 12,
@@ -1226,7 +1254,7 @@
      "marker": 13,
      "href": "https://www.nobelprize.org/prizes/chemistry/2020/press-release/",
      "domain": "nobelprize.org",
-     "label": "The Nobel Prize, \u201cThe Nobel Prize in Chemistry 2020,\u201d https://www.nobelprize.org/prizes/chemistry/2020/press-release/ , accessed 25 December 2026"
+     "label": "The Nobel Prize, \u201cThe Nobel Prize in Chemistry 2020,\u201d (2020) https://www.nobelprize.org/prizes/chemistry/2020/press-release/ , accessed 25 December 2026"
     }
    ]
   },
@@ -1274,7 +1302,7 @@
      "marker": 13,
      "href": "https://www.nobelprize.org/prizes/chemistry/2020/press-release/",
      "domain": "nobelprize.org",
-     "label": "The Nobel Prize, \u201cThe Nobel Prize in Chemistry 2020,\u201d https://www.nobelprize.org/prizes/chemistry/2020/press-release/ , accessed 25 December 2026"
+     "label": "The Nobel Prize, \u201cThe Nobel Prize in Chemistry 2020,\u201d (2020) https://www.nobelprize.org/prizes/chemistry/2020/press-release/ , accessed 25 December 2026"
     }
    ]
   },
@@ -1441,7 +1469,7 @@
      "marker": 10,
      "href": "https://www.hfea.gov.uk/about-us/30th-anniversary-expert-series/embryos-genes-regulation-the-impact-of-scientific-progress-on-future-reproductive-medicine-and-the-hfea/",
      "domain": "hfea.gov.uk",
-     "label": "Human Fertilisation and Embryology Authority, \u201cEmbryos, genes & regulation: the impact of scientific progress on future reproductive medicine and the HFEA,\u201d https://www.hfea.gov.uk/about-us/30th-anniversary-expert-series/embryos-genes-regulation-the-impact-of-scientific-progress-on-future-reproductive-medicine-and-the-hfea/ , accessed 25 December 2026"
+     "label": "Human Fertilisation and Embryology Authority, \u201cEmbryos, genes & regulation: the impact of scientific progress on future reproductive medicine and the HFEA,\u201d (2021) https://www.hfea.gov.uk/about-us/30th-anniversary-expert-series/embryos-genes-regulation-the-impact-of-scientific-progress-on-future-reproductive-medicine-and-the-hfea/ , accessed 25 December 2026"
     }
    ]
   },
@@ -1473,7 +1501,7 @@
      "marker": 8,
      "href": "https://www.genome.gov/about-genomics/policy-issues/what-is-Genome-Editing",
      "domain": "genome.gov",
-     "label": "National Human Genome Research Institute, \u201cWhat is genome editing?,\u201d https://www.genome.gov/about-genomics/policy-issues/what-is-Genome-Editing , accessed 25 December 2026"
+     "label": "National Human Genome Research Institute, \u201cWhat is genome editing?,\u201d (2019) https://www.genome.gov/about-genomics/policy-issues/what-is-Genome-Editing , accessed 25 December 2026"
     }
    ]
   },
@@ -1490,6 +1518,22 @@
      "href": "https://doi.org/10.1126/science.1225829",
      "domain": "doi.org",
      "label": "Jinek, M. et al., \u201cA programmable dual-RNA-guided DNA endonuclease in adaptive bacterial immunity,\u201d *Science* 337, 816\u2013821 (2012), https://doi.org/10.1126/science.1225829 , accessed 25 December 2026"
+    }
+   ]
+  },
+  {
+   "page": "/crispr-gene-editing/",
+   "text": "The US National Institute of Standards and Technology runs a Genome Editing Consortium that works on measurement methods and reference materials for editing outcomes, which is the infrastructure needed to compare off-target results across laboratories .",
+   "modality": "statement",
+   "markers": [
+    15
+   ],
+   "refs": [
+    {
+     "marker": 15,
+     "href": "https://doi.org/10.1038/s41586-019-1711-4",
+     "domain": "doi.org",
+     "label": "Anzalone, A. V. et al., \u201cSearch-and-replace genome editing without double-strand breaks or donor DNA,\u201d *Nature* 576, 149\u2013157 (2019), https://doi.org/10.1038/s41586-019-1711-4 , accessed 25 December 2026"
     }
    ]
   },
@@ -1521,7 +1565,7 @@
      "marker": 9,
      "href": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/document/downloadFoi/16887",
      "domain": "animaldrugsatfda.fda.gov",
-     "label": "US Food and Drug Administration, \u201cFOI Summary for the Original Approval of NADA 141-609: Deletion of Exon 7 of CD163 Gene in Domestic Pigs\u201d (29 April 2025), https://animaldrugsatfda.fda.gov/adafda/app/search/public/document/downloadFoi/16887 , accessed 25 December 2026"
+     "label": "US Food and Drug Administration, \u201cFOI Summary for the Original Approval of NADA 141-609: Deletion of Exon 7 of CD163 Gene in Domestic Pigs\u201d (29 April 2025), (2025) https://animaldrugsatfda.fda.gov/adafda/app/search/public/document/downloadFoi/16887 , accessed 25 December 2026"
     }
    ]
   },
@@ -1537,7 +1581,7 @@
      "marker": 9,
      "href": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/document/downloadFoi/16887",
      "domain": "animaldrugsatfda.fda.gov",
-     "label": "US Food and Drug Administration, \u201cFOI Summary for the Original Approval of NADA 141-609: Deletion of Exon 7 of CD163 Gene in Domestic Pigs\u201d (29 April 2025), https://animaldrugsatfda.fda.gov/adafda/app/search/public/document/downloadFoi/16887 , accessed 25 December 2026"
+     "label": "US Food and Drug Administration, \u201cFOI Summary for the Original Approval of NADA 141-609: Deletion of Exon 7 of CD163 Gene in Domestic Pigs\u201d (29 April 2025), (2025) https://animaldrugsatfda.fda.gov/adafda/app/search/public/document/downloadFoi/16887 , accessed 25 December 2026"
     }
    ]
   },
@@ -1575,13 +1619,13 @@
      "marker": 9,
      "href": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/document/downloadFoi/16887",
      "domain": "animaldrugsatfda.fda.gov",
-     "label": "US Food and Drug Administration, \u201cFOI Summary for the Original Approval of NADA 141-609: Deletion of Exon 7 of CD163 Gene in Domestic Pigs\u201d (29 April 2025), https://animaldrugsatfda.fda.gov/adafda/app/search/public/document/downloadFoi/16887 , accessed 25 December 2026"
+     "label": "US Food and Drug Administration, \u201cFOI Summary for the Original Approval of NADA 141-609: Deletion of Exon 7 of CD163 Gene in Domestic Pigs\u201d (29 April 2025), (2025) https://animaldrugsatfda.fda.gov/adafda/app/search/public/document/downloadFoi/16887 , accessed 25 December 2026"
     },
     {
      "marker": 10,
      "href": "https://www.hfea.gov.uk/about-us/30th-anniversary-expert-series/embryos-genes-regulation-the-impact-of-scientific-progress-on-future-reproductive-medicine-and-the-hfea/",
      "domain": "hfea.gov.uk",
-     "label": "Human Fertilisation and Embryology Authority, \u201cEmbryos, genes & regulation: the impact of scientific progress on future reproductive medicine and the HFEA,\u201d https://www.hfea.gov.uk/about-us/30th-anniversary-expert-series/embryos-genes-regulation-the-impact-of-scientific-progress-on-future-reproductive-medicine-and-the-hfea/ , accessed 25 December 2026"
+     "label": "Human Fertilisation and Embryology Authority, \u201cEmbryos, genes & regulation: the impact of scientific progress on future reproductive medicine and the HFEA,\u201d (2021) https://www.hfea.gov.uk/about-us/30th-anniversary-expert-series/embryos-genes-regulation-the-impact-of-scientific-progress-on-future-reproductive-medicine-and-the-hfea/ , accessed 25 December 2026"
     }
    ]
   },
@@ -1597,7 +1641,7 @@
      "marker": 10,
      "href": "https://www.hfea.gov.uk/about-us/30th-anniversary-expert-series/embryos-genes-regulation-the-impact-of-scientific-progress-on-future-reproductive-medicine-and-the-hfea/",
      "domain": "hfea.gov.uk",
-     "label": "Human Fertilisation and Embryology Authority, \u201cEmbryos, genes & regulation: the impact of scientific progress on future reproductive medicine and the HFEA,\u201d https://www.hfea.gov.uk/about-us/30th-anniversary-expert-series/embryos-genes-regulation-the-impact-of-scientific-progress-on-future-reproductive-medicine-and-the-hfea/ , accessed 25 December 2026"
+     "label": "Human Fertilisation and Embryology Authority, \u201cEmbryos, genes & regulation: the impact of scientific progress on future reproductive medicine and the HFEA,\u201d (2021) https://www.hfea.gov.uk/about-us/30th-anniversary-expert-series/embryos-genes-regulation-the-impact-of-scientific-progress-on-future-reproductive-medicine-and-the-hfea/ , accessed 25 December 2026"
     }
    ]
   },
@@ -1662,13 +1706,13 @@
      "marker": 6,
      "href": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works",
      "domain": "genome.gov",
-     "label": "National Human Genome Research Institute, \u201cHow Does Genome Editing Work?,\u201d https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works , accessed 25 December 2026"
+     "label": "National Human Genome Research Institute, \u201cHow Does Genome Editing Work?,\u201d (2019) https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works , accessed 25 December 2026"
     },
     {
      "marker": 14,
      "href": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/ethical-concerns",
      "domain": "genome.gov",
-     "label": "National Human Genome Research Institute, \u201cWhat are the Ethical Concerns of Genome Editing?,\u201d https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/ethical-concerns , accessed 25 December 2026"
+     "label": "National Human Genome Research Institute, \u201cWhat are the Ethical Concerns of Genome Editing?,\u201d (2019) https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/ethical-concerns , accessed 25 December 2026"
     }
    ]
   },
@@ -1700,7 +1744,7 @@
      "marker": 10,
      "href": "https://www.hfea.gov.uk/about-us/30th-anniversary-expert-series/embryos-genes-regulation-the-impact-of-scientific-progress-on-future-reproductive-medicine-and-the-hfea/",
      "domain": "hfea.gov.uk",
-     "label": "Human Fertilisation and Embryology Authority, \u201cEmbryos, genes & regulation: the impact of scientific progress on future reproductive medicine and the HFEA,\u201d https://www.hfea.gov.uk/about-us/30th-anniversary-expert-series/embryos-genes-regulation-the-impact-of-scientific-progress-on-future-reproductive-medicine-and-the-hfea/ , accessed 25 December 2026"
+     "label": "Human Fertilisation and Embryology Authority, \u201cEmbryos, genes & regulation: the impact of scientific progress on future reproductive medicine and the HFEA,\u201d (2021) https://www.hfea.gov.uk/about-us/30th-anniversary-expert-series/embryos-genes-regulation-the-impact-of-scientific-progress-on-future-reproductive-medicine-and-the-hfea/ , accessed 25 December 2026"
     }
    ]
   },
@@ -1748,7 +1792,7 @@
      "marker": 9,
      "href": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/document/downloadFoi/16887",
      "domain": "animaldrugsatfda.fda.gov",
-     "label": "US Food and Drug Administration, \u201cFOI Summary for the Original Approval of NADA 141-609: Deletion of Exon 7 of CD163 Gene in Domestic Pigs\u201d (29 April 2025), https://animaldrugsatfda.fda.gov/adafda/app/search/public/document/downloadFoi/16887 , accessed 25 December 2026"
+     "label": "US Food and Drug Administration, \u201cFOI Summary for the Original Approval of NADA 141-609: Deletion of Exon 7 of CD163 Gene in Domestic Pigs\u201d (29 April 2025), (2025) https://animaldrugsatfda.fda.gov/adafda/app/search/public/document/downloadFoi/16887 , accessed 25 December 2026"
     }
    ]
   },
@@ -1764,7 +1808,7 @@
      "marker": 9,
      "href": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/document/downloadFoi/16887",
      "domain": "animaldrugsatfda.fda.gov",
-     "label": "US Food and Drug Administration, \u201cFOI Summary for the Original Approval of NADA 141-609: Deletion of Exon 7 of CD163 Gene in Domestic Pigs\u201d (29 April 2025), https://animaldrugsatfda.fda.gov/adafda/app/search/public/document/downloadFoi/16887 , accessed 25 December 2026"
+     "label": "US Food and Drug Administration, \u201cFOI Summary for the Original Approval of NADA 141-609: Deletion of Exon 7 of CD163 Gene in Domestic Pigs\u201d (29 April 2025), (2025) https://animaldrugsatfda.fda.gov/adafda/app/search/public/document/downloadFoi/16887 , accessed 25 December 2026"
     }
    ]
   },
@@ -1787,7 +1831,7 @@
      "marker": 14,
      "href": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/ethical-concerns",
      "domain": "genome.gov",
-     "label": "National Human Genome Research Institute, \u201cWhat are the Ethical Concerns of Genome Editing?,\u201d https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/ethical-concerns , accessed 25 December 2026"
+     "label": "National Human Genome Research Institute, \u201cWhat are the Ethical Concerns of Genome Editing?,\u201d (2019) https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/ethical-concerns , accessed 25 December 2026"
     }
    ]
   },
@@ -1805,13 +1849,13 @@
      "marker": 1,
      "href": "https://www.genome.gov/genetics-glossary",
      "domain": "genome.gov",
-     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genetic Terms,\u201d https://www.genome.gov/genetics-glossary , accessed 25 December 2026"
+     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genetic Terms,\u201d (2026) https://www.genome.gov/genetics-glossary , accessed 25 December 2026"
     },
     {
      "marker": 5,
      "href": "https://www.genome.gov/about-genomics/policy-issues/what-is-Genome-Editing",
      "domain": "genome.gov",
-     "label": "National Human Genome Research Institute, \u201cWhat is genome editing?,\u201d https://www.genome.gov/about-genomics/policy-issues/what-is-Genome-Editing , accessed 25 December 2026"
+     "label": "National Human Genome Research Institute, \u201cWhat is genome editing?,\u201d (2019) https://www.genome.gov/about-genomics/policy-issues/what-is-Genome-Editing , accessed 25 December 2026"
     },
     {
      "marker": 8,
@@ -1835,19 +1879,19 @@
      "marker": 1,
      "href": "https://www.genome.gov/genetics-glossary",
      "domain": "genome.gov",
-     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genetic Terms,\u201d https://www.genome.gov/genetics-glossary , accessed 25 December 2026"
+     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genetic Terms,\u201d (2026) https://www.genome.gov/genetics-glossary , accessed 25 December 2026"
     },
     {
      "marker": 2,
      "href": "https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12.1 Mendel\u2019s Experiments and the Laws of Probability,\u201d https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12.1 Mendel\u2019s Experiments and the Laws of Probability,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability , accessed 25 December 2026"
     },
     {
      "marker": 5,
      "href": "https://www.genome.gov/about-genomics/policy-issues/what-is-Genome-Editing",
      "domain": "genome.gov",
-     "label": "National Human Genome Research Institute, \u201cWhat is genome editing?,\u201d https://www.genome.gov/about-genomics/policy-issues/what-is-Genome-Editing , accessed 25 December 2026"
+     "label": "National Human Genome Research Institute, \u201cWhat is genome editing?,\u201d (2019) https://www.genome.gov/about-genomics/policy-issues/what-is-Genome-Editing , accessed 25 December 2026"
     }
    ]
   },
@@ -1867,31 +1911,31 @@
      "marker": 1,
      "href": "https://www.genome.gov/genetics-glossary",
      "domain": "genome.gov",
-     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genetic Terms,\u201d https://www.genome.gov/genetics-glossary , accessed 25 December 2026"
+     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genetic Terms,\u201d (2026) https://www.genome.gov/genetics-glossary , accessed 25 December 2026"
     },
     {
      "marker": 2,
      "href": "https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12.1 Mendel\u2019s Experiments and the Laws of Probability,\u201d https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12.1 Mendel\u2019s Experiments and the Laws of Probability,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability , accessed 25 December 2026"
     },
     {
      "marker": 3,
      "href": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12.2 Characteristics and Traits,\u201d https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12.2 Characteristics and Traits,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits , accessed 25 December 2026"
     },
     {
      "marker": 4,
      "href": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12.3 Laws of Inheritance,\u201d https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12.3 Laws of Inheritance,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance , accessed 25 December 2026"
     },
     {
      "marker": 10,
      "href": "https://openstax.org/books/biology-2e/pages/12-introduction",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
     }
    ]
   },
@@ -1908,13 +1952,13 @@
      "marker": 5,
      "href": "https://www.genome.gov/about-genomics/policy-issues/what-is-Genome-Editing",
      "domain": "genome.gov",
-     "label": "National Human Genome Research Institute, \u201cWhat is genome editing?,\u201d https://www.genome.gov/about-genomics/policy-issues/what-is-Genome-Editing , accessed 25 December 2026"
+     "label": "National Human Genome Research Institute, \u201cWhat is genome editing?,\u201d (2019) https://www.genome.gov/about-genomics/policy-issues/what-is-Genome-Editing , accessed 25 December 2026"
     },
     {
      "marker": 6,
      "href": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works",
      "domain": "genome.gov",
-     "label": "National Human Genome Research Institute, \u201cHow Does Genome Editing Work?,\u201d https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works , accessed 25 December 2026"
+     "label": "National Human Genome Research Institute, \u201cHow Does Genome Editing Work?,\u201d (2019) https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works , accessed 25 December 2026"
     }
    ]
   },
@@ -1932,7 +1976,7 @@
      "marker": 7,
      "href": "https://www.who.int/health-topics/human-genome-editing",
      "domain": "who.int",
-     "label": "World Health Organization, \u201cHuman genome editing,\u201d https://www.who.int/health-topics/human-genome-editing , accessed 25 December 2026"
+     "label": "World Health Organization, \u201cHuman genome editing,\u201d (2021) https://www.who.int/health-topics/human-genome-editing , accessed 25 December 2026"
     },
     {
      "marker": 8,
@@ -1944,7 +1988,7 @@
      "marker": 9,
      "href": "https://www.nobelprize.org/prizes/chemistry/2020/press-release/",
      "domain": "nobelprize.org",
-     "label": "The Nobel Prize, \u201cThe Nobel Prize in Chemistry 2020,\u201d https://www.nobelprize.org/prizes/chemistry/2020/press-release/ , accessed 25 December 2026"
+     "label": "The Nobel Prize, \u201cThe Nobel Prize in Chemistry 2020,\u201d (2020) https://www.nobelprize.org/prizes/chemistry/2020/press-release/ , accessed 25 December 2026"
     }
    ]
   },
@@ -2015,7 +2059,23 @@
      "marker": 5,
      "href": "https://www.nobelprize.org/prizes/chemistry/2020/press-release/",
      "domain": "nobelprize.org",
-     "label": "The Nobel Prize, \u201cThe Nobel Prize in Chemistry 2020,\u201d https://www.nobelprize.org/prizes/chemistry/2020/press-release/ , accessed 25 December 2026"
+     "label": "The Nobel Prize, \u201cThe Nobel Prize in Chemistry 2020,\u201d (2020) https://www.nobelprize.org/prizes/chemistry/2020/press-release/ , accessed 25 December 2026"
+    }
+   ]
+  },
+  {
+   "page": "/further-reading-mendel-dna-and-gene/",
+   "text": "For the measurement and standards side of editing, NIST's biotechnology programme publishes reference materials and measurement work aimed at making editing results comparable across laboratories .",
+   "modality": "statement",
+   "markers": [
+    15
+   ],
+   "refs": [
+    {
+     "marker": 15,
+     "href": "https://www.nist.gov/biotechnology",
+     "domain": "nist.gov",
+     "label": "National Institute of Standards and Technology, \u201cBiotechnology,\u201d (2026) https://www.nist.gov/biotechnology , accessed 25 December 2026"
     }
    ]
   },
@@ -2080,13 +2140,13 @@
      "marker": 9,
      "href": "https://www.genome.gov/genetics-glossary",
      "domain": "genome.gov",
-     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genetic Terms,\u201d https://www.genome.gov/genetics-glossary , accessed 25 December 2026"
+     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genetic Terms,\u201d (2026) https://www.genome.gov/genetics-glossary , accessed 25 December 2026"
     },
     {
      "marker": 10,
      "href": "https://openstax.org/books/biology-2e/pages/12-introduction",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
     }
    ]
   },
@@ -2135,13 +2195,13 @@
      "marker": 13,
      "href": "https://www.hfea.gov.uk/about-us/30th-anniversary-expert-series/embryos-genes-regulation-the-impact-of-scientific-progress-on-future-reproductive-medicine-and-the-hfea/",
      "domain": "hfea.gov.uk",
-     "label": "Human Fertilisation and Embryology Authority, \u201cEmbryos, genes & regulation: the impact of scientific progress on future reproductive medicine and the HFEA,\u201d https://www.hfea.gov.uk/about-us/30th-anniversary-expert-series/embryos-genes-regulation-the-impact-of-scientific-progress-on-future-reproductive-medicine-and-the-hfea/ , accessed 25 December 2026"
+     "label": "Human Fertilisation and Embryology Authority, \u201cEmbryos, genes & regulation: the impact of scientific progress on future reproductive medicine and the HFEA,\u201d (2021) https://www.hfea.gov.uk/about-us/30th-anniversary-expert-series/embryos-genes-regulation-the-impact-of-scientific-progress-on-future-reproductive-medicine-and-the-hfea/ , accessed 25 December 2026"
     },
     {
      "marker": 14,
      "href": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/ethical-concerns",
      "domain": "genome.gov",
-     "label": "National Human Genome Research Institute, \u201cWhat are the Ethical Concerns of Genome Editing?,\u201d https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/ethical-concerns , accessed 25 December 2026"
+     "label": "National Human Genome Research Institute, \u201cWhat are the Ethical Concerns of Genome Editing?,\u201d (2019) https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/ethical-concerns , accessed 25 December 2026"
     }
    ]
   },
@@ -2158,13 +2218,13 @@
      "marker": 1,
      "href": "https://www.genome.gov/genetics-glossary",
      "domain": "genome.gov",
-     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genetic Terms,\u201d https://www.genome.gov/genetics-glossary , accessed 25 December 2026"
+     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genetic Terms,\u201d (2026) https://www.genome.gov/genetics-glossary , accessed 25 December 2026"
     },
     {
      "marker": 2,
      "href": "https://openstax.org/books/biology-2e/pages/12-introduction",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
     }
    ]
   },
@@ -2182,19 +2242,19 @@
      "marker": 1,
      "href": "https://www.genome.gov/genetics-glossary",
      "domain": "genome.gov",
-     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genetic Terms,\u201d https://www.genome.gov/genetics-glossary , accessed 25 December 2026"
+     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genetic Terms,\u201d (2026) https://www.genome.gov/genetics-glossary , accessed 25 December 2026"
     },
     {
      "marker": 3,
      "href": "https://www.genome.gov/sites/default/files/media/files/2022-05/NHGRI-Talking-Glossary.pdf",
      "domain": "genome.gov",
-     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genomic and Genetic Terms\u201d (PDF), https://www.genome.gov/sites/default/files/media/files/2022-05/NHGRI-Talking-Glossary.pdf , accessed 25 December 2026"
+     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genomic and Genetic Terms\u201d (PDF), (2022) https://www.genome.gov/sites/default/files/media/files/2022-05/NHGRI-Talking-Glossary.pdf , accessed 25 December 2026"
     },
     {
      "marker": 9,
      "href": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works",
      "domain": "genome.gov",
-     "label": "National Human Genome Research Institute, \u201cHow Does Genome Editing Work?,\u201d https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works , accessed 25 December 2026"
+     "label": "National Human Genome Research Institute, \u201cHow Does Genome Editing Work?,\u201d (2019) https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works , accessed 25 December 2026"
     }
    ]
   },
@@ -2211,13 +2271,13 @@
      "marker": 1,
      "href": "https://www.genome.gov/genetics-glossary",
      "domain": "genome.gov",
-     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genetic Terms,\u201d https://www.genome.gov/genetics-glossary , accessed 25 December 2026"
+     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genetic Terms,\u201d (2026) https://www.genome.gov/genetics-glossary , accessed 25 December 2026"
     },
     {
      "marker": 4,
      "href": "https://mymds.bham.ac.uk/genetics/glossary.htm",
      "domain": "mymds.bham.ac.uk",
-     "label": "University of Birmingham, \u201cGlossary of Genetic Terms,\u201d https://mymds.bham.ac.uk/genetics/glossary.htm , accessed 25 December 2026"
+     "label": "University of Birmingham, \u201cGlossary of Genetic Terms,\u201d (2001) https://mymds.bham.ac.uk/genetics/glossary.htm , accessed 25 December 2026"
     }
    ]
   },
@@ -2235,19 +2295,19 @@
      "marker": 6,
      "href": "https://thinkgenetic.org/glossary-of-genetic-terms/",
      "domain": "thinkgenetic.org",
-     "label": "ThinkGenetic Foundation, \u201cGlossary of Genetic Terms,\u201d https://thinkgenetic.org/glossary-of-genetic-terms/ , accessed 25 December 2026"
+     "label": "ThinkGenetic Foundation, \u201cGlossary of Genetic Terms,\u201d (2024) https://thinkgenetic.org/glossary-of-genetic-terms/ , accessed 25 December 2026"
     },
     {
      "marker": 8,
      "href": "https://www.genome.gov/about-genomics/policy-issues/what-is-Genome-Editing",
      "domain": "genome.gov",
-     "label": "National Human Genome Research Institute, \u201cWhat is genome editing?,\u201d https://www.genome.gov/about-genomics/policy-issues/what-is-Genome-Editing , accessed 25 December 2026"
+     "label": "National Human Genome Research Institute, \u201cWhat is genome editing?,\u201d (2019) https://www.genome.gov/about-genomics/policy-issues/what-is-Genome-Editing , accessed 25 December 2026"
     },
     {
      "marker": 11,
      "href": "https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12.1 Mendel\u2019s Experiments and the Laws of Probability,\u201d https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12.1 Mendel\u2019s Experiments and the Laws of Probability,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability , accessed 25 December 2026"
     }
    ]
   },
@@ -2263,7 +2323,7 @@
      "marker": 12,
      "href": "https://www.nobelprize.org/prizes/chemistry/2020/press-release/",
      "domain": "nobelprize.org",
-     "label": "The Nobel Prize, \u201cThe Nobel Prize in Chemistry 2020,\u201d https://www.nobelprize.org/prizes/chemistry/2020/press-release/ , accessed 25 December 2026"
+     "label": "The Nobel Prize, \u201cThe Nobel Prize in Chemistry 2020,\u201d (2020) https://www.nobelprize.org/prizes/chemistry/2020/press-release/ , accessed 25 December 2026"
     }
    ]
   },
@@ -2280,13 +2340,13 @@
      "marker": 1,
      "href": "https://www.genome.gov/genetics-glossary",
      "domain": "genome.gov",
-     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genetic Terms,\u201d https://www.genome.gov/genetics-glossary , accessed 25 December 2026"
+     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genetic Terms,\u201d (2026) https://www.genome.gov/genetics-glossary , accessed 25 December 2026"
     },
     {
      "marker": 5,
      "href": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12.2 Characteristics and Traits,\u201d https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12.2 Characteristics and Traits,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits , accessed 25 December 2026"
     }
    ]
   },
@@ -2302,7 +2362,7 @@
      "marker": 7,
      "href": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12.3 Laws of Inheritance,\u201d https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12.3 Laws of Inheritance,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance , accessed 25 December 2026"
     }
    ]
   },
@@ -2323,37 +2383,37 @@
      "marker": 1,
      "href": "https://www.genome.gov/genetics-glossary",
      "domain": "genome.gov",
-     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genetic Terms,\u201d https://www.genome.gov/genetics-glossary , accessed 25 December 2026"
+     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genetic Terms,\u201d (2026) https://www.genome.gov/genetics-glossary , accessed 25 December 2026"
     },
     {
      "marker": 3,
      "href": "https://www.genome.gov/sites/default/files/media/files/2022-05/NHGRI-Talking-Glossary.pdf",
      "domain": "genome.gov",
-     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genomic and Genetic Terms\u201d (PDF), https://www.genome.gov/sites/default/files/media/files/2022-05/NHGRI-Talking-Glossary.pdf , accessed 25 December 2026"
+     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genomic and Genetic Terms\u201d (PDF), (2022) https://www.genome.gov/sites/default/files/media/files/2022-05/NHGRI-Talking-Glossary.pdf , accessed 25 December 2026"
     },
     {
      "marker": 4,
      "href": "https://mymds.bham.ac.uk/genetics/glossary.htm",
      "domain": "mymds.bham.ac.uk",
-     "label": "University of Birmingham, \u201cGlossary of Genetic Terms,\u201d https://mymds.bham.ac.uk/genetics/glossary.htm , accessed 25 December 2026"
+     "label": "University of Birmingham, \u201cGlossary of Genetic Terms,\u201d (2001) https://mymds.bham.ac.uk/genetics/glossary.htm , accessed 25 December 2026"
     },
     {
      "marker": 5,
      "href": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12.2 Characteristics and Traits,\u201d https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12.2 Characteristics and Traits,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits , accessed 25 December 2026"
     },
     {
      "marker": 7,
      "href": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12.3 Laws of Inheritance,\u201d https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12.3 Laws of Inheritance,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance , accessed 25 December 2026"
     },
     {
      "marker": 9,
      "href": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works",
      "domain": "genome.gov",
-     "label": "National Human Genome Research Institute, \u201cHow Does Genome Editing Work?,\u201d https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works , accessed 25 December 2026"
+     "label": "National Human Genome Research Institute, \u201cHow Does Genome Editing Work?,\u201d (2019) https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works , accessed 25 December 2026"
     }
    ]
   },
@@ -2370,13 +2430,13 @@
      "marker": 5,
      "href": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12.2 Characteristics and Traits,\u201d https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12.2 Characteristics and Traits,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits , accessed 25 December 2026"
     },
     {
      "marker": 9,
      "href": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works",
      "domain": "genome.gov",
-     "label": "National Human Genome Research Institute, \u201cHow Does Genome Editing Work?,\u201d https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works , accessed 25 December 2026"
+     "label": "National Human Genome Research Institute, \u201cHow Does Genome Editing Work?,\u201d (2019) https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works , accessed 25 December 2026"
     }
    ]
   },
@@ -2392,7 +2452,7 @@
      "marker": 9,
      "href": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works",
      "domain": "genome.gov",
-     "label": "National Human Genome Research Institute, \u201cHow Does Genome Editing Work?,\u201d https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works , accessed 25 December 2026"
+     "label": "National Human Genome Research Institute, \u201cHow Does Genome Editing Work?,\u201d (2019) https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works , accessed 25 December 2026"
     }
    ]
   },
@@ -2412,31 +2472,31 @@
      "marker": 1,
      "href": "https://www.genome.gov/genetics-glossary",
      "domain": "genome.gov",
-     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genetic Terms,\u201d https://www.genome.gov/genetics-glossary , accessed 25 December 2026"
+     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genetic Terms,\u201d (2026) https://www.genome.gov/genetics-glossary , accessed 25 December 2026"
     },
     {
      "marker": 5,
      "href": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12.2 Characteristics and Traits,\u201d https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12.2 Characteristics and Traits,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits , accessed 25 December 2026"
     },
     {
      "marker": 7,
      "href": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12.3 Laws of Inheritance,\u201d https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12.3 Laws of Inheritance,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance , accessed 25 December 2026"
     },
     {
      "marker": 9,
      "href": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works",
      "domain": "genome.gov",
-     "label": "National Human Genome Research Institute, \u201cHow Does Genome Editing Work?,\u201d https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works , accessed 25 December 2026"
+     "label": "National Human Genome Research Institute, \u201cHow Does Genome Editing Work?,\u201d (2019) https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works , accessed 25 December 2026"
     },
     {
      "marker": 10,
      "href": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/ethical-concerns",
      "domain": "genome.gov",
-     "label": "National Human Genome Research Institute, \u201cWhat are the Ethical Concerns of Genome Editing?,\u201d https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/ethical-concerns , accessed 25 December 2026"
+     "label": "National Human Genome Research Institute, \u201cWhat are the Ethical Concerns of Genome Editing?,\u201d (2019) https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/ethical-concerns , accessed 25 December 2026"
     }
    ]
   },
@@ -2452,7 +2512,7 @@
      "marker": 1,
      "href": "https://www.genome.gov/genetics-glossary",
      "domain": "genome.gov",
-     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genetic Terms,\u201d https://www.genome.gov/genetics-glossary , accessed 25 December 2026"
+     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genetic Terms,\u201d (2026) https://www.genome.gov/genetics-glossary , accessed 25 December 2026"
     }
    ]
   },
@@ -2468,7 +2528,7 @@
      "marker": 1,
      "href": "https://www.genome.gov/genetics-glossary",
      "domain": "genome.gov",
-     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genetic Terms,\u201d https://www.genome.gov/genetics-glossary , accessed 25 December 2026"
+     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genetic Terms,\u201d (2026) https://www.genome.gov/genetics-glossary , accessed 25 December 2026"
     }
    ]
   },
@@ -2484,7 +2544,7 @@
      "marker": 2,
      "href": "https://openstax.org/books/biology-2e/pages/12-introduction",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
     }
    ]
   },
@@ -2501,13 +2561,13 @@
      "marker": 1,
      "href": "https://www.genome.gov/genetics-glossary",
      "domain": "genome.gov",
-     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genetic Terms,\u201d https://www.genome.gov/genetics-glossary , accessed 25 December 2026"
+     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genetic Terms,\u201d (2026) https://www.genome.gov/genetics-glossary , accessed 25 December 2026"
     },
     {
      "marker": 2,
      "href": "https://openstax.org/books/biology-2e/pages/12-introduction",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
     }
    ]
   },
@@ -2524,13 +2584,13 @@
      "marker": 1,
      "href": "https://www.genome.gov/genetics-glossary",
      "domain": "genome.gov",
-     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genetic Terms,\u201d https://www.genome.gov/genetics-glossary , accessed 25 December 2026"
+     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genetic Terms,\u201d (2026) https://www.genome.gov/genetics-glossary , accessed 25 December 2026"
     },
     {
      "marker": 5,
      "href": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12.2 Characteristics and Traits,\u201d https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12.2 Characteristics and Traits,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits , accessed 25 December 2026"
     }
    ]
   },
@@ -2546,7 +2606,7 @@
      "marker": 7,
      "href": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12.3 Laws of Inheritance,\u201d https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12.3 Laws of Inheritance,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance , accessed 25 December 2026"
     }
    ]
   },
@@ -2563,13 +2623,13 @@
      "marker": 1,
      "href": "https://www.genome.gov/genetics-glossary",
      "domain": "genome.gov",
-     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genetic Terms,\u201d https://www.genome.gov/genetics-glossary , accessed 25 December 2026"
+     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genetic Terms,\u201d (2026) https://www.genome.gov/genetics-glossary , accessed 25 December 2026"
     },
     {
      "marker": 9,
      "href": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works",
      "domain": "genome.gov",
-     "label": "National Human Genome Research Institute, \u201cHow Does Genome Editing Work?,\u201d https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works , accessed 25 December 2026"
+     "label": "National Human Genome Research Institute, \u201cHow Does Genome Editing Work?,\u201d (2019) https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works , accessed 25 December 2026"
     }
    ]
   },
@@ -2585,7 +2645,7 @@
      "marker": 9,
      "href": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works",
      "domain": "genome.gov",
-     "label": "National Human Genome Research Institute, \u201cHow Does Genome Editing Work?,\u201d https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works , accessed 25 December 2026"
+     "label": "National Human Genome Research Institute, \u201cHow Does Genome Editing Work?,\u201d (2019) https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works , accessed 25 December 2026"
     }
    ]
   },
@@ -2602,13 +2662,13 @@
      "marker": 1,
      "href": "https://www.genome.gov/genetics-glossary",
      "domain": "genome.gov",
-     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genetic Terms,\u201d https://www.genome.gov/genetics-glossary , accessed 25 December 2026"
+     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genetic Terms,\u201d (2026) https://www.genome.gov/genetics-glossary , accessed 25 December 2026"
     },
     {
      "marker": 7,
      "href": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12.3 Laws of Inheritance,\u201d https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12.3 Laws of Inheritance,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance , accessed 25 December 2026"
     }
    ]
   },
@@ -2624,7 +2684,7 @@
      "marker": 1,
      "href": "https://www.genome.gov/genetics-glossary",
      "domain": "genome.gov",
-     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genetic Terms,\u201d https://www.genome.gov/genetics-glossary , accessed 25 December 2026"
+     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genetic Terms,\u201d (2026) https://www.genome.gov/genetics-glossary , accessed 25 December 2026"
     }
    ]
   },
@@ -2641,7 +2701,7 @@
      "marker": 2,
      "href": "https://openstax.org/books/biology-2e/pages/12-introduction",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
     },
     {
      "marker": 4,
@@ -2663,7 +2723,7 @@
      "marker": 6,
      "href": "https://www.rcpath.org/static/aa607900-52ef-45ee-8b548d1512958275/Genetics-HSST-Curriculum-for-Clinical-Scientists-incorporating-FRCPath.pdf",
      "domain": "rcpath.org",
-     "label": "Royal College of Pathologists, \u201cGenetics HSST Curriculum for Clinical Scientists,\u201d https://www.rcpath.org/static/aa607900-52ef-45ee-8b548d1512958275/Genetics-HSST-Curriculum-for-Clinical-Scientists-incorporating-FRCPath.pdf , accessed 25 December 2026"
+     "label": "Royal College of Pathologists, \u201cGenetics HSST Curriculum for Clinical Scientists,\u201d (2023) https://www.rcpath.org/static/aa607900-52ef-45ee-8b548d1512958275/Genetics-HSST-Curriculum-for-Clinical-Scientists-incorporating-FRCPath.pdf , accessed 25 December 2026"
     }
    ]
   },
@@ -2679,13 +2739,13 @@
      "marker": 6,
      "href": "https://www.rcpath.org/static/aa607900-52ef-45ee-8b548d1512958275/Genetics-HSST-Curriculum-for-Clinical-Scientists-incorporating-FRCPath.pdf",
      "domain": "rcpath.org",
-     "label": "Royal College of Pathologists, \u201cGenetics HSST Curriculum for Clinical Scientists,\u201d https://www.rcpath.org/static/aa607900-52ef-45ee-8b548d1512958275/Genetics-HSST-Curriculum-for-Clinical-Scientists-incorporating-FRCPath.pdf , accessed 25 December 2026"
+     "label": "Royal College of Pathologists, \u201cGenetics HSST Curriculum for Clinical Scientists,\u201d (2023) https://www.rcpath.org/static/aa607900-52ef-45ee-8b548d1512958275/Genetics-HSST-Curriculum-for-Clinical-Scientists-incorporating-FRCPath.pdf , accessed 25 December 2026"
     }
    ]
   },
   {
    "page": "/genetics-learning-path-from-mendels-peas/",
-   "text": "Learners treat a 3:1 ratio as a guarantee for each family rather than a probability per offspring; they forget that \"dominant\" describes expression in a heterozygote and says nothing about how common an allele is in a population; and they blur genotype (allele combination) with phenotype (observable trait) .",
+   "text": "They forget that \"dominant\" describes expression in a heterozygote and says nothing about how common an allele is in a population, and they blur genotype (allele combination) with phenotype (observable trait) .",
    "modality": "inference",
    "markers": [
     6
@@ -2695,7 +2755,7 @@
      "marker": 6,
      "href": "https://www.rcpath.org/static/aa607900-52ef-45ee-8b548d1512958275/Genetics-HSST-Curriculum-for-Clinical-Scientists-incorporating-FRCPath.pdf",
      "domain": "rcpath.org",
-     "label": "Royal College of Pathologists, \u201cGenetics HSST Curriculum for Clinical Scientists,\u201d https://www.rcpath.org/static/aa607900-52ef-45ee-8b548d1512958275/Genetics-HSST-Curriculum-for-Clinical-Scientists-incorporating-FRCPath.pdf , accessed 25 December 2026"
+     "label": "Royal College of Pathologists, \u201cGenetics HSST Curriculum for Clinical Scientists,\u201d (2023) https://www.rcpath.org/static/aa607900-52ef-45ee-8b548d1512958275/Genetics-HSST-Curriculum-for-Clinical-Scientists-incorporating-FRCPath.pdf , accessed 25 December 2026"
     }
    ]
   },
@@ -2711,7 +2771,7 @@
      "marker": 5,
      "href": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12.3 Laws of Inheritance,\u201d https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12.3 Laws of Inheritance,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance , accessed 25 December 2026"
     }
    ]
   },
@@ -2727,7 +2787,7 @@
      "marker": 8,
      "href": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works",
      "domain": "genome.gov",
-     "label": "National Human Genome Research Institute, \u201cHow Does Genome Editing Work?,\u201d https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works , accessed 25 December 2026"
+     "label": "National Human Genome Research Institute, \u201cHow Does Genome Editing Work?,\u201d (2019) https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works , accessed 25 December 2026"
     }
    ]
   },
@@ -2743,7 +2803,7 @@
      "marker": 2,
      "href": "https://openstax.org/books/biology-2e/pages/12-introduction",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
     }
    ]
   },
@@ -2759,7 +2819,7 @@
      "marker": 2,
      "href": "https://openstax.org/books/biology-2e/pages/12-introduction",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
     }
    ]
   },
@@ -2775,7 +2835,7 @@
      "marker": 2,
      "href": "https://openstax.org/books/biology-2e/pages/12-introduction",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
     }
    ]
   },
@@ -2791,7 +2851,7 @@
      "marker": 8,
      "href": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works",
      "domain": "genome.gov",
-     "label": "National Human Genome Research Institute, \u201cHow Does Genome Editing Work?,\u201d https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works , accessed 25 December 2026"
+     "label": "National Human Genome Research Institute, \u201cHow Does Genome Editing Work?,\u201d (2019) https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works , accessed 25 December 2026"
     }
    ]
   },
@@ -2823,7 +2883,7 @@
      "marker": 1,
      "href": "https://www.genome.gov/genetics-glossary",
      "domain": "genome.gov",
-     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genetic Terms,\u201d https://www.genome.gov/genetics-glossary , accessed 25 December 2026"
+     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genetic Terms,\u201d (2026) https://www.genome.gov/genetics-glossary , accessed 25 December 2026"
     }
    ]
   },
@@ -2839,7 +2899,7 @@
      "marker": 7,
      "href": "https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12.1 Mendel\u2019s Experiments and the Laws of Probability,\u201d https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12.1 Mendel\u2019s Experiments and the Laws of Probability,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability , accessed 25 December 2026"
     }
    ]
   },
@@ -2856,7 +2916,7 @@
      "marker": 3,
      "href": "https://about.labxchange.org/blog/genetics-cluster",
      "domain": "about.labxchange.org",
-     "label": "LabXchange, \u201cMendel and More: Exploring Genetics from Chromosome to Phenotype in a New Cluster,\u201d https://about.labxchange.org/blog/genetics-cluster , accessed 25 December 2026"
+     "label": "LabXchange, \u201cMendel and More: Exploring Genetics from Chromosome to Phenotype in a New Cluster,\u201d (2026) https://about.labxchange.org/blog/genetics-cluster , accessed 25 December 2026"
     },
     {
      "marker": 4,
@@ -2879,13 +2939,13 @@
      "marker": 6,
      "href": "https://www.rcpath.org/static/aa607900-52ef-45ee-8b548d1512958275/Genetics-HSST-Curriculum-for-Clinical-Scientists-incorporating-FRCPath.pdf",
      "domain": "rcpath.org",
-     "label": "Royal College of Pathologists, \u201cGenetics HSST Curriculum for Clinical Scientists,\u201d https://www.rcpath.org/static/aa607900-52ef-45ee-8b548d1512958275/Genetics-HSST-Curriculum-for-Clinical-Scientists-incorporating-FRCPath.pdf , accessed 25 December 2026"
+     "label": "Royal College of Pathologists, \u201cGenetics HSST Curriculum for Clinical Scientists,\u201d (2023) https://www.rcpath.org/static/aa607900-52ef-45ee-8b548d1512958275/Genetics-HSST-Curriculum-for-Clinical-Scientists-incorporating-FRCPath.pdf , accessed 25 December 2026"
     },
     {
      "marker": 11,
      "href": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12.2 Characteristics and Traits,\u201d https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12.2 Characteristics and Traits,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits , accessed 25 December 2026"
     }
    ]
   },
@@ -2901,7 +2961,7 @@
      "marker": 8,
      "href": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works",
      "domain": "genome.gov",
-     "label": "National Human Genome Research Institute, \u201cHow Does Genome Editing Work?,\u201d https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works , accessed 25 December 2026"
+     "label": "National Human Genome Research Institute, \u201cHow Does Genome Editing Work?,\u201d (2019) https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works , accessed 25 December 2026"
     }
    ]
   },
@@ -2917,7 +2977,7 @@
      "marker": 2,
      "href": "https://openstax.org/books/biology-2e/pages/12-introduction",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
     }
    ]
   },
@@ -2934,13 +2994,13 @@
      "marker": 9,
      "href": "https://learninghub.nhs.uk/catalogue/pathologyportal?nodeId=1881",
      "domain": "learninghub.nhs.uk",
-     "label": "NHS Learning Hub, \u201cGenetics and Genomics \u2014 Learning Hub,\u201d https://learninghub.nhs.uk/catalogue/pathologyportal?nodeId=1881 , accessed 25 December 2026"
+     "label": "NHS Learning Hub, \u201cGenetics and Genomics \u2014 Learning Hub,\u201d (2026) https://learninghub.nhs.uk/catalogue/pathologyportal?nodeId=1881 , accessed 25 December 2026"
     },
     {
      "marker": 10,
      "href": "https://www.nobelprize.org/prizes/chemistry/2020/press-release/",
      "domain": "nobelprize.org",
-     "label": "The Nobel Prize, \u201cThe Nobel Prize in Chemistry 2020,\u201d https://www.nobelprize.org/prizes/chemistry/2020/press-release/ , accessed 25 December 2026"
+     "label": "The Nobel Prize, \u201cThe Nobel Prize in Chemistry 2020,\u201d (2020) https://www.nobelprize.org/prizes/chemistry/2020/press-release/ , accessed 25 December 2026"
     }
    ]
   },
@@ -2964,13 +3024,13 @@
      "marker": 7,
      "href": "https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12.1 Mendel\u2019s Experiments and the Laws of Probability,\u201d https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12.1 Mendel\u2019s Experiments and the Laws of Probability,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability , accessed 25 December 2026"
     },
     {
      "marker": 8,
      "href": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works",
      "domain": "genome.gov",
-     "label": "National Human Genome Research Institute, \u201cHow Does Genome Editing Work?,\u201d https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works , accessed 25 December 2026"
+     "label": "National Human Genome Research Institute, \u201cHow Does Genome Editing Work?,\u201d (2019) https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works , accessed 25 December 2026"
     }
    ]
   },
@@ -2986,7 +3046,7 @@
      "marker": 5,
      "href": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12.3 Laws of Inheritance,\u201d https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12.3 Laws of Inheritance,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance , accessed 25 December 2026"
     }
    ]
   },
@@ -3003,13 +3063,13 @@
      "marker": 1,
      "href": "https://www.genome.gov/genetics-glossary",
      "domain": "genome.gov",
-     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genetic Terms,\u201d https://www.genome.gov/genetics-glossary , accessed 25 December 2026"
+     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genetic Terms,\u201d (2026) https://www.genome.gov/genetics-glossary , accessed 25 December 2026"
     },
     {
      "marker": 12,
      "href": "https://www.who.int/health-topics/human-genome-editing",
      "domain": "who.int",
-     "label": "World Health Organization, \u201cHuman genome editing,\u201d https://www.who.int/health-topics/human-genome-editing , accessed 25 December 2026"
+     "label": "World Health Organization, \u201cHuman genome editing,\u201d (2021) https://www.who.int/health-topics/human-genome-editing , accessed 25 December 2026"
     }
    ]
   },
@@ -3027,19 +3087,19 @@
      "marker": 1,
      "href": "https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12.1 Mendel\u2019s Experiments and the Laws of Probability,\u201d https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12.1 Mendel\u2019s Experiments and the Laws of Probability,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability , accessed 25 December 2026"
     },
     {
      "marker": 4,
      "href": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12.3 Laws of Inheritance,\u201d https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12.3 Laws of Inheritance,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance , accessed 25 December 2026"
     },
     {
      "marker": 10,
      "href": "https://openstax.org/books/biology-2e/pages/12-introduction",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
     }
    ]
   },
@@ -3055,7 +3115,7 @@
      "marker": 10,
      "href": "https://openstax.org/books/biology-2e/pages/12-introduction",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
     }
    ]
   },
@@ -3072,13 +3132,13 @@
      "marker": 1,
      "href": "https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12.1 Mendel\u2019s Experiments and the Laws of Probability,\u201d https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12.1 Mendel\u2019s Experiments and the Laws of Probability,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability , accessed 25 December 2026"
     },
     {
      "marker": 4,
      "href": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12.3 Laws of Inheritance,\u201d https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12.3 Laws of Inheritance,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance , accessed 25 December 2026"
     }
    ]
   },
@@ -3094,7 +3154,7 @@
      "marker": 2,
      "href": "https://www.nature.com/scitable/topicpage/gregor-mendel-and-the-principles-of-inheritance-593/",
      "domain": "nature.com",
-     "label": "*Nature Education Scitable*"
+     "label": "*Nature Education Scitable*, (2014"
     }
    ]
   },
@@ -3110,7 +3170,7 @@
      "marker": 2,
      "href": "https://www.nature.com/scitable/topicpage/gregor-mendel-and-the-principles-of-inheritance-593/",
      "domain": "nature.com",
-     "label": "*Nature Education Scitable*"
+     "label": "*Nature Education Scitable*, (2014"
     }
    ]
   },
@@ -3126,7 +3186,7 @@
      "marker": 2,
      "href": "https://www.nature.com/scitable/topicpage/gregor-mendel-and-the-principles-of-inheritance-593/",
      "domain": "nature.com",
-     "label": "*Nature Education Scitable*"
+     "label": "*Nature Education Scitable*, (2014"
     }
    ]
   },
@@ -3142,7 +3202,7 @@
      "marker": 1,
      "href": "https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12.1 Mendel\u2019s Experiments and the Laws of Probability,\u201d https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12.1 Mendel\u2019s Experiments and the Laws of Probability,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability , accessed 25 December 2026"
     }
    ]
   },
@@ -3159,7 +3219,7 @@
      "marker": 6,
      "href": "https://www.cambridge.org/core/journals/bjhs-themes/article/punnett-squares-and-hybrid-crosses-how-mendelians-learned-their-trade-by-the-book/18A1CE37A6EE536CC1CE1D4FF6FF3174",
      "domain": "cambridge.org",
-     "label": "*BJHS Themes*"
+     "label": "*BJHS Themes*, (2020"
     },
     {
      "marker": 8,
@@ -3181,7 +3241,7 @@
      "marker": 2,
      "href": "https://www.nature.com/scitable/topicpage/gregor-mendel-and-the-principles-of-inheritance-593/",
      "domain": "nature.com",
-     "label": "*Nature Education Scitable*"
+     "label": "*Nature Education Scitable*, (2014"
     }
    ]
   },
@@ -3198,13 +3258,13 @@
      "marker": 3,
      "href": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12.2 Characteristics and Traits,\u201d https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12.2 Characteristics and Traits,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits , accessed 25 December 2026"
     },
     {
      "marker": 10,
      "href": "https://openstax.org/books/biology-2e/pages/12-introduction",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
     }
    ]
   },
@@ -3226,43 +3286,43 @@
      "marker": 1,
      "href": "https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12.1 Mendel\u2019s Experiments and the Laws of Probability,\u201d https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12.1 Mendel\u2019s Experiments and the Laws of Probability,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability , accessed 25 December 2026"
     },
     {
      "marker": 2,
      "href": "https://www.nature.com/scitable/topicpage/gregor-mendel-and-the-principles-of-inheritance-593/",
      "domain": "nature.com",
-     "label": "*Nature Education Scitable*"
+     "label": "*Nature Education Scitable*, (2014"
     },
     {
      "marker": 3,
      "href": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12.2 Characteristics and Traits,\u201d https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12.2 Characteristics and Traits,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits , accessed 25 December 2026"
     },
     {
      "marker": 4,
      "href": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12.3 Laws of Inheritance,\u201d https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12.3 Laws of Inheritance,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance , accessed 25 December 2026"
     },
     {
      "marker": 5,
      "href": "https://www.genome.gov/genetics-glossary",
      "domain": "genome.gov",
-     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genetic Terms,\u201d https://www.genome.gov/genetics-glossary , accessed 25 December 2026"
+     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genetic Terms,\u201d (2026) https://www.genome.gov/genetics-glossary , accessed 25 December 2026"
     },
     {
      "marker": 9,
      "href": "https://www.nature.com/scitable/topicpage/gregor-mendel-a-private-scientist-6618227/",
      "domain": "nature.com",
-     "label": "*Nature Education Scitable*"
+     "label": "*Nature Education Scitable*, (2014"
     },
     {
      "marker": 10,
      "href": "https://openstax.org/books/biology-2e/pages/12-introduction",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
     }
    ]
   },
@@ -3279,13 +3339,13 @@
      "marker": 1,
      "href": "https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12.1 Mendel\u2019s Experiments and the Laws of Probability,\u201d https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12.1 Mendel\u2019s Experiments and the Laws of Probability,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability , accessed 25 December 2026"
     },
     {
      "marker": 4,
      "href": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12.3 Laws of Inheritance,\u201d https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12.3 Laws of Inheritance,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance , accessed 25 December 2026"
     }
    ]
   },
@@ -3301,7 +3361,7 @@
      "marker": 10,
      "href": "https://openstax.org/books/biology-2e/pages/12-introduction",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
     }
    ]
   },
@@ -3317,7 +3377,7 @@
      "marker": 4,
      "href": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12.3 Laws of Inheritance,\u201d https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12.3 Laws of Inheritance,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance , accessed 25 December 2026"
     }
    ]
   },
@@ -3334,13 +3394,13 @@
      "marker": 5,
      "href": "https://www.genome.gov/genetics-glossary",
      "domain": "genome.gov",
-     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genetic Terms,\u201d https://www.genome.gov/genetics-glossary , accessed 25 December 2026"
+     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genetic Terms,\u201d (2026) https://www.genome.gov/genetics-glossary , accessed 25 December 2026"
     },
     {
      "marker": 9,
      "href": "https://www.nature.com/scitable/topicpage/gregor-mendel-a-private-scientist-6618227/",
      "domain": "nature.com",
-     "label": "*Nature Education Scitable*"
+     "label": "*Nature Education Scitable*, (2014"
     }
    ]
   },
@@ -3357,13 +3417,13 @@
      "marker": 4,
      "href": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12.3 Laws of Inheritance,\u201d https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12.3 Laws of Inheritance,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance , accessed 25 December 2026"
     },
     {
      "marker": 5,
      "href": "https://www.genome.gov/genetics-glossary",
      "domain": "genome.gov",
-     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genetic Terms,\u201d https://www.genome.gov/genetics-glossary , accessed 25 December 2026"
+     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genetic Terms,\u201d (2026) https://www.genome.gov/genetics-glossary , accessed 25 December 2026"
     }
    ]
   },
@@ -3379,7 +3439,7 @@
      "marker": 10,
      "href": "https://openstax.org/books/biology-2e/pages/12-introduction",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
     }
    ]
   },
@@ -3396,13 +3456,13 @@
      "marker": 5,
      "href": "https://www.genome.gov/genetics-glossary",
      "domain": "genome.gov",
-     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genetic Terms,\u201d https://www.genome.gov/genetics-glossary , accessed 25 December 2026"
+     "label": "National Human Genome Research Institute, \u201cTalking Glossary of Genetic Terms,\u201d (2026) https://www.genome.gov/genetics-glossary , accessed 25 December 2026"
     },
     {
      "marker": 11,
      "href": "https://teach.genetics.utah.edu/content/change/practice-with-punnett-squares/",
      "domain": "teach.genetics.utah.edu",
-     "label": "University of Utah Teach.Genetics, \u201cPractice with Punnett Squares,\u201d https://teach.genetics.utah.edu/content/change/practice-with-punnett-squares/ , accessed 25 December 2026"
+     "label": "University of Utah Teach.Genetics, \u201cPractice with Punnett Squares,\u201d (2026) https://teach.genetics.utah.edu/content/change/practice-with-punnett-squares/ , accessed 25 December 2026"
     }
    ]
   },
@@ -3418,7 +3478,7 @@
      "marker": 7,
      "href": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works",
      "domain": "genome.gov",
-     "label": "National Human Genome Research Institute, \u201cHow Does Genome Editing Work?,\u201d https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works , accessed 25 December 2026"
+     "label": "National Human Genome Research Institute, \u201cHow Does Genome Editing Work?,\u201d (2019) https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works , accessed 25 December 2026"
     }
    ]
   },
@@ -3434,7 +3494,7 @@
      "marker": 10,
      "href": "https://openstax.org/books/biology-2e/pages/12-introduction",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
     }
    ]
   },
@@ -3450,7 +3510,7 @@
      "marker": 10,
      "href": "https://openstax.org/books/biology-2e/pages/12-introduction",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
     }
    ]
   },
@@ -3467,13 +3527,13 @@
      "marker": 1,
      "href": "https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12.1 Mendel\u2019s Experiments and the Laws of Probability,\u201d https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12.1 Mendel\u2019s Experiments and the Laws of Probability,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability , accessed 25 December 2026"
     },
     {
      "marker": 4,
      "href": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12.3 Laws of Inheritance,\u201d https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12.3 Laws of Inheritance,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance , accessed 25 December 2026"
     }
    ]
   },
@@ -3490,13 +3550,13 @@
      "marker": 2,
      "href": "https://www.nature.com/scitable/topicpage/gregor-mendel-and-the-principles-of-inheritance-593/",
      "domain": "nature.com",
-     "label": "*Nature Education Scitable*"
+     "label": "*Nature Education Scitable*, (2014"
     },
     {
      "marker": 10,
      "href": "https://openstax.org/books/biology-2e/pages/12-introduction",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
     }
    ]
   },
@@ -3512,7 +3572,7 @@
      "marker": 10,
      "href": "https://openstax.org/books/biology-2e/pages/12-introduction",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
     }
    ]
   },
@@ -3528,7 +3588,7 @@
      "marker": 10,
      "href": "https://openstax.org/books/biology-2e/pages/12-introduction",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
     }
    ]
   },
@@ -3544,7 +3604,7 @@
      "marker": 10,
      "href": "https://openstax.org/books/biology-2e/pages/12-introduction",
      "domain": "openstax.org",
-     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
+     "label": "OpenStax, *Biology 2e*, \u201c12 Introduction,\u201d (2018) https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026"
     }
    ]
   }

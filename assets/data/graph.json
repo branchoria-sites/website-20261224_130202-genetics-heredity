@@ -4,13 +4,13 @@
    "id": "/genetics-and-heredity-from-mendel/",
    "label": "How heredity works from Mendel's peas to CRISPR",
    "kind": "page",
-   "words": 2677
+   "words": 2709
   },
   {
    "id": "/crispr-gene-editing/",
    "label": "CRISPR gene editing: what it can and cannot settle",
    "kind": "page",
-   "words": 2043
+   "words": 2079
   },
   {
    "id": "/self-test/",
@@ -22,7 +22,7 @@
    "id": "/further-reading-mendel-dna-and-gene/",
    "label": "Further reading: Mendel, DNA and gene editing explained",
    "kind": "page",
-   "words": 546
+   "words": 572
   },
   {
    "id": "/genetics-glossary-alleles-genotypes/",
@@ -34,7 +34,7 @@
    "id": "/genetics-learning-path-from-mendels-peas/",
    "label": "Genetics learning path: from Mendel's peas to CRISPR",
    "kind": "page",
-   "words": 1703
+   "words": 1704
   },
   {
    "id": "/mendels-pea-crosses-what-punnett-squares/",
@@ -201,6 +201,11 @@
   },
   {
    "source": "/genetics-and-heredity-from-mendel/",
+   "target": "https://www.nist.gov/genome-editing",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-and-heredity-from-mendel/",
    "target": "https://www.who.int/health-topics/human-genome-editing",
    "kind": "cites"
   },
@@ -287,6 +292,11 @@
   {
    "source": "/crispr-gene-editing/",
    "target": "/further-reading-mendel-dna-and-gene/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/crispr-gene-editing/",
+   "target": "/genetics-and-heredity-from-mendel/",
    "kind": "links_to"
   },
   {
@@ -392,6 +402,11 @@
   {
    "source": "/crispr-gene-editing/",
    "target": "https://doi.org/10.1126/science.1225829",
+   "kind": "cites"
+  },
+  {
+   "source": "/crispr-gene-editing/",
+   "target": "https://doi.org/10.1038/s41586-019-1711-4",
    "kind": "cites"
   },
   {
@@ -672,6 +687,11 @@
   {
    "source": "/further-reading-mendel-dna-and-gene/",
    "target": "https://www.nobelprize.org/prizes/chemistry/2020/press-release/",
+   "kind": "cites"
+  },
+  {
+   "source": "/further-reading-mendel-dna-and-gene/",
+   "target": "https://www.nist.gov/biotechnology",
    "kind": "cites"
   },
   {
@@ -1101,11 +1121,6 @@
   },
   {
    "source": "/genetics-learning-path-from-mendels-peas/",
-   "target": "/genetics-and-heredity-from-mendel/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/genetics-learning-path-from-mendels-peas/",
    "target": "/genetics-glossary-alleles-genotypes/",
    "kind": "links_to"
   },
@@ -1287,11 +1302,6 @@
   {
    "source": "/mendels-pea-crosses-what-punnett-squares/",
    "target": "/genetics-learning-path-from-mendels-peas/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/mendels-pea-crosses-what-punnett-squares/",
-   "target": "/self-test/",
    "kind": "links_to"
   },
   {
