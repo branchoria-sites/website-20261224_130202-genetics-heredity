@@ -517,8 +517,8 @@ prev_link:
   permalink: /mendels-pea-crosses-what-punnett-squares/
   short_title: Mendel Lesson
   heading_title: 'Mendel''s pea crosses: what Punnett squares can predict'
-date: '2026-12-25 02:06:07'
-last_modified_at: '2026-12-25 02:06:07'
+date: '2026-12-25 06:00:56'
+last_modified_at: '2026-12-25 06:00:56'
 header:
   og_image: /assets/images/Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653-overview-social-1f07664be8.jpg
   preview_image: /assets/images/Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653-overview.webp
@@ -599,7 +599,7 @@ A wrong answer is most useful when you can name the type of error. If you lost m
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/_o-n5UfAJ6k" title="GATE &amp; SET | GENETICS | Lecture 1 - Introduction to Genetics" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=_o-n5UfAJ6k" target="_blank" rel="noopener noreferrer">GATE &amp; SET | GENETICS | Lecture 1 - Introduction to Genetics</a></p><p class="youtube-embed-meta">Channel: GATE &amp; SET IFAS: Biotechnology, Life Science &amp; EY</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=_o-n5UfAJ6k" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=_o-n5UfAJ6k">Open on YouTube</a></p></div></div></div>
+<div class="youtube-embed-container youtube-embed-fallback youtube-embed-link-only"><div class="youtube-embed-card"><div class="youtube-embed-link-panel"><span class="youtube-embed-link-kicker">YouTube</span><a href="https://www.youtube.com/watch?v=_o-n5UfAJ6k" target="_blank" rel="noopener noreferrer">GATE &amp; SET | GENETICS | Lecture 1 - Introduction to Genetics</a></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=_o-n5UfAJ6k" target="_blank" rel="noopener noreferrer">GATE &amp; SET | GENETICS | Lecture 1 - Introduction to Genetics</a></p><p class="youtube-embed-meta">Channel: GATE &amp; SET IFAS: Biotechnology, Life Science &amp; EY</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=_o-n5UfAJ6k" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=_o-n5UfAJ6k">Open on YouTube</a></p></div></div></div>
 
 
 

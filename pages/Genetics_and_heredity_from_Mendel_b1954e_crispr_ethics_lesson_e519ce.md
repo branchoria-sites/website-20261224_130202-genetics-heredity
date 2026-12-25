@@ -487,8 +487,8 @@ next_link:
   permalink: /further-reading-mendel-dna-and-gene/
   short_title: Further Reading
   heading_title: 'Further reading: Mendel, DNA and gene editing explained'
-date: '2026-12-25 02:05:46'
-last_modified_at: '2026-12-25 02:05:46'
+date: '2026-12-25 06:00:38'
+last_modified_at: '2026-12-25 06:00:38'
 header:
   og_image: /assets/images/Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce-overview-social-4a8fc516c2.jpg
   preview_image: /assets/images/Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce-overview.webp
@@ -523,7 +523,7 @@ role_data:
   - What does that mean, and what does it not mean?
   - Why can the ethics of CRISPR not be settled by doing more experiments?
   - In the DOCK8 worked example, why is "check the result" a separate step from "deliver the editing complex"?
-  heading: Genetics and heredity from Mendel crispr ethics lesson
+  heading: 'CRISPR gene editing: what it can and cannot settle'
 source_count: 15
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>
@@ -590,7 +590,7 @@ A short caution belongs here. Sources that praise CRISPR's precision usually des
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/_o-n5UfAJ6k" title="GATE &amp; SET | GENETICS | Lecture 1 - Introduction to Genetics" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=_o-n5UfAJ6k" target="_blank" rel="noopener noreferrer">GATE &amp; SET | GENETICS | Lecture 1 - Introduction to Genetics</a></p><p class="youtube-embed-meta">Channel: GATE &amp; SET IFAS: Biotechnology, Life Science &amp; EY</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=_o-n5UfAJ6k" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=_o-n5UfAJ6k">Open on YouTube</a></p></div></div></div>
+<div class="youtube-embed-container youtube-embed-fallback youtube-embed-link-only"><div class="youtube-embed-card"><div class="youtube-embed-link-panel"><span class="youtube-embed-link-kicker">YouTube</span><a href="https://www.youtube.com/watch?v=_o-n5UfAJ6k" target="_blank" rel="noopener noreferrer">GATE &amp; SET | GENETICS | Lecture 1 - Introduction to Genetics</a></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=_o-n5UfAJ6k" target="_blank" rel="noopener noreferrer">GATE &amp; SET | GENETICS | Lecture 1 - Introduction to Genetics</a></p><p class="youtube-embed-meta">Channel: GATE &amp; SET IFAS: Biotechnology, Life Science &amp; EY</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=_o-n5UfAJ6k" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=_o-n5UfAJ6k">Open on YouTube</a></p></div></div></div>
 
 ## Worked example: correcting one base in DOCK8 deficiency {#worked-example-correcting-one-base-in-dock8-deficiency}
 

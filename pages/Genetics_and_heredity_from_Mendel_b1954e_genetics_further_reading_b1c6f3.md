@@ -568,8 +568,8 @@ next_link:
   permalink: /genetics-glossary-alleles-genotypes/
   short_title: Glossary
   heading_title: 'Genetics glossary: alleles, genotypes and CRISPR explained'
-date: '2026-12-25 02:05:58'
-last_modified_at: '2026-12-25 02:05:58'
+date: '2026-12-25 06:00:47'
+last_modified_at: '2026-12-25 06:00:47'
 header:
   og_image: /assets/images/Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3-overview-social-0c2cf3eb42.jpg
   preview_image: /assets/images/Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3-overview.webp
@@ -626,7 +626,6 @@ The list is grouped by purpose. Start with the primary sources and discovery pap
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/6-imA51Qk0M" title="Gene Editing &amp; The Future of Genetics | FULL DEBATE | Doha Debates" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=6-imA51Qk0M" target="_blank" rel="noopener noreferrer">Gene Editing &amp; The Future of Genetics | FULL DEBATE | Doha Debates</a></p><p class="youtube-embed-meta">Channel: Doha Debates</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=6-imA51Qk0M" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=6-imA51Qk0M">Open on YouTube</a></p></div></div></div>
 
 ## Primary sources and the discovery papers {#primary-sources-and-the-discovery-papers}
 
@@ -658,7 +657,7 @@ First, identify the kind of source. A primary paper reports what the authors did
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/_o-n5UfAJ6k" title="GATE &amp; SET | GENETICS | Lecture 1 - Introduction to Genetics" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=_o-n5UfAJ6k" target="_blank" rel="noopener noreferrer">GATE &amp; SET | GENETICS | Lecture 1 - Introduction to Genetics</a></p><p class="youtube-embed-meta">Channel: GATE &amp; SET IFAS: Biotechnology, Life Science &amp; EY</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=_o-n5UfAJ6k" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=_o-n5UfAJ6k">Open on YouTube</a></p></div></div></div>
+<div class="youtube-embed-container youtube-embed-fallback youtube-embed-link-only"><div class="youtube-embed-card"><div class="youtube-embed-link-panel"><span class="youtube-embed-link-kicker">YouTube</span><a href="https://www.youtube.com/watch?v=_o-n5UfAJ6k" target="_blank" rel="noopener noreferrer">GATE &amp; SET | GENETICS | Lecture 1 - Introduction to Genetics</a></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=_o-n5UfAJ6k" target="_blank" rel="noopener noreferrer">GATE &amp; SET | GENETICS | Lecture 1 - Introduction to Genetics</a></p><p class="youtube-embed-meta">Channel: GATE &amp; SET IFAS: Biotechnology, Life Science &amp; EY</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=_o-n5UfAJ6k" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=_o-n5UfAJ6k">Open on YouTube</a></p></div></div></div>
 
 
 <section class="further-reading-section" data-page-toc-exclude data-ebay-localized-links data-ebay-visual-market="EBAY_GB" aria-labelledby="merchant-block-title" data-commerce-family="ebay">

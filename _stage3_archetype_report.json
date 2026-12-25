@@ -44,8 +44,8 @@
     },
     {
       "archetype": "educational",
-      "item_count": 6,
-      "page_role": "lesson",
+      "item_count": 12,
+      "page_role": "glossary",
       "source": "front_matter",
       "title": "Mendel's pea crosses: what Punnett squares can predict"
     }
@@ -53,9 +53,9 @@
   "role_counts": {
     "check_understanding": 1,
     "further_reading": 1,
-    "glossary": 1,
+    "glossary": 2,
     "learning_path": 1,
-    "lesson": 2,
+    "lesson": 1,
     "overview": 1
   },
   "schema_version": 1,

@@ -502,8 +502,8 @@ next_link:
   permalink: /self-test/
   short_title: Self Test
   heading_title: 'Check your understanding: genetics questions and explained answers'
-date: '2026-12-25 02:06:16'
-last_modified_at: '2026-12-25 02:06:16'
+date: '2026-12-25 06:00:56'
+last_modified_at: '2026-12-25 06:00:56'
 header:
   og_image: /assets/images/Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133-overview-social-2346b1935a.jpg
   preview_image: /assets/images/Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133-overview.webp
@@ -515,34 +515,47 @@ share_hook: Objectives and Mendel's experimental design
 social_card_layout: image
 social_image_alt: 'Preview card for "Mendel''s pea crosses: what Punnett squares can predict", with the selected article image beside the title.'
 archetype: educational
-page_role: lesson
+page_role: glossary
 role_data:
-  objectives:
-  - explain how Mendel’s pea crosses challenged the idea that inherited traits simply blend;
-  - define gene, allele, dominant, recessive, genotype, phenotype, homozygous and heterozygous;
-  - construct and interpret a monohybrid Punnett square;
-  - calculate genotype ratios, phenotype ratios and probabilities;
-  - use a test cross to reason about an unknown genotype;
-  - identify the assumptions and common mistakes that make Punnett-square answers go wrong.
-  key_ideas:
-  - Choose letters.
-  - Write the parental genotypes.
-  - List the gametes.
-  - Fill the grid and count.
-  - Putting genotypes in the gamete headers.
-  - Giving a gamete two alleles.
-  - Mixing up genotype and phenotype ratios.
-  - Treating “dominant” as “more common” or “stronger.”
-  worked_example: 'Take pea plant height. T is the dominant tall allele and t is the recessive short allele. Cross Tt × Tt. Each parent can make T or t gametes. The four possible combinations are one TT, two Tt and one tt. The genotype ratio is therefore 1 TT: 2 Tt: 1 tt. TT and Tt plants are tall, while tt plants are short, so the phenotype ratio is 3 tall: 1 short.'
-  practice:
-  - What are the offspring genotypes and phenotypes?
-  - What fraction of offspring are expected to be short?
-  - In Tt × Tt, what is the probability of a homozygous dominant offspring?
-  - What is the probability of a white-flowered offspring?
-  - Is the tall parent TT or Tt?
-  - What is the probability that the fourth is short?
-  level: advanced
-  heading: Genetics and heredity from Mendel mendel punnett square lesson
+  terms:
+  - term: Gene
+    definition: A unit of inheritance; Mendel’s “factor”
+    category: Key terms before you fill a square
+  - term: Allele
+    definition: One alternative version of a gene, such as T or t
+    category: Key terms before you fill a square
+  - term: Genotype
+    definition: The allele combination, for example TT, Tt or tt
+    category: Key terms before you fill a square
+  - term: Phenotype
+    definition: The observable trait, such as tall or short
+    category: Key terms before you fill a square
+  - term: Homozygous
+    definition: Having two identical alleles, such as TT or tt
+    category: Key terms before you fill a square
+  - term: Heterozygous
+    definition: Having two different alleles, such as Tt
+    category: Key terms before you fill a square
+  - term: Dominant
+    definition: An allele that is expressed in a heterozygote
+    category: Key terms before you fill a square
+  - term: Recessive
+    definition: An allele whose effect is hidden in a heterozygote but appears when two copies are present
+    category: Key terms before you fill a square
+  - term: Gamete
+    definition: A sex cell that carries one allele of each gene pair
+    category: Key terms before you fill a square
+  - term: Monohybrid cross
+    definition: A cross following one gene with two alleles
+    category: Key terms before you fill a square
+  - term: Punnett square
+    definition: A grid used to predict possible offspring genotypes and their probabilities
+    category: Key terms before you fill a square
+  - term: Test cross
+    definition: A cross used to infer an unknown genotype, usually by crossing with a homozygous recessive plant
+    category: Key terms before you fill a square
+  count: 12
+  heading: 'Mendel''s pea crosses: what Punnett squares can predict'
 source_count: 11
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>
@@ -636,7 +649,6 @@ A gene is a unit of inheritance; an allele is one version of that gene, such as 
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/6-imA51Qk0M" title="Gene Editing &amp; The Future of Genetics | FULL DEBATE | Doha Debates" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=6-imA51Qk0M" target="_blank" rel="noopener noreferrer">Gene Editing &amp; The Future of Genetics | FULL DEBATE | Doha Debates</a></p><p class="youtube-embed-meta">Channel: Doha Debates</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=6-imA51Qk0M" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=6-imA51Qk0M">Open on YouTube</a></p></div></div></div>
 
 ## Worked examples {#worked-examples}
 
@@ -705,7 +717,6 @@ For more practice, the University of Utah worksheet covers the basics of Mendeli
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/MdPh7dWcasc" title="Gregor Mendel Explained: How Pea Plants Revealed the Laws of Heredity" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=MdPh7dWcasc" target="_blank" rel="noopener noreferrer">Gregor Mendel Explained: How Pea Plants Revealed the Laws of Heredity</a></p><p class="youtube-embed-meta">Channel: Genetics Explained Simply</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=MdPh7dWcasc" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=MdPh7dWcasc">Open on YouTube</a></p></div></div></div>
 
 ## Common mistakes and troubleshooting {#common-mistakes-and-troubleshooting}
 
@@ -720,7 +731,6 @@ For more practice, the University of Utah worksheet covers the basics of Mendeli
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/_o-n5UfAJ6k" title="GATE &amp; SET | GENETICS | Lecture 1 - Introduction to Genetics" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=_o-n5UfAJ6k" target="_blank" rel="noopener noreferrer">GATE &amp; SET | GENETICS | Lecture 1 - Introduction to Genetics</a></p><p class="youtube-embed-meta">Channel: GATE &amp; SET IFAS: Biotechnology, Life Science &amp; EY</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=_o-n5UfAJ6k" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=_o-n5UfAJ6k">Open on YouTube</a></p></div></div></div>
 
 
 <section class="further-reading-section" data-page-toc-exclude data-ebay-localized-links data-ebay-visual-market="EBAY_GB" aria-labelledby="merchant-block-title" data-commerce-family="ebay">

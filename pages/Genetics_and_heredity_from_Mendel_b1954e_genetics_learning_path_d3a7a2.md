@@ -560,8 +560,8 @@ next_link:
   permalink: /mendels-pea-crosses-what-punnett-squares/
   short_title: Mendel Lesson
   heading_title: 'Mendel''s pea crosses: what Punnett squares can predict'
-date: '2026-12-25 02:05:57'
-last_modified_at: '2026-12-25 02:05:57'
+date: '2026-12-25 06:00:41'
+last_modified_at: '2026-12-25 06:00:41'
 header:
   og_image: /assets/images/Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2-overview-social-6d5d05feea.jpg
   preview_image: /assets/images/Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2-overview.webp
@@ -638,7 +638,6 @@ The common failures in Stage 1 are worth naming. Learners treat a 3:1 ratio as a
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/6-imA51Qk0M" title="Gene Editing &amp; The Future of Genetics | FULL DEBATE | Doha Debates" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=6-imA51Qk0M" target="_blank" rel="noopener noreferrer">Gene Editing &amp; The Future of Genetics | FULL DEBATE | Doha Debates</a></p><p class="youtube-embed-meta">Channel: Doha Debates</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=6-imA51Qk0M" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=6-imA51Qk0M">Open on YouTube</a></p></div></div></div>
 
 ## Stages 2–4 — DNA, expression, pedigrees and variation {#stages-24--dna-expression-pedigrees-and-variation}
 
@@ -662,7 +661,6 @@ Mutation is the source of new alleles; the question is what happens to them afte
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/MdPh7dWcasc" title="Gregor Mendel Explained: How Pea Plants Revealed the Laws of Heredity" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=MdPh7dWcasc" target="_blank" rel="noopener noreferrer">Gregor Mendel Explained: How Pea Plants Revealed the Laws of Heredity</a></p><p class="youtube-embed-meta">Channel: Genetics Explained Simply</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=MdPh7dWcasc" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=MdPh7dWcasc">Open on YouTube</a></p></div></div></div>
 
 ## Stage 5 — CRISPR, limits and ethics {#stage-5--crispr-limits-and-ethics}
 
@@ -686,7 +684,6 @@ Two honest caveats belong on this page. First, no controlled trial shows that th
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/_o-n5UfAJ6k" title="GATE &amp; SET | GENETICS | Lecture 1 - Introduction to Genetics" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=_o-n5UfAJ6k" target="_blank" rel="noopener noreferrer">GATE &amp; SET | GENETICS | Lecture 1 - Introduction to Genetics</a></p><p class="youtube-embed-meta">Channel: GATE &amp; SET IFAS: Biotechnology, Life Science &amp; EY</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=_o-n5UfAJ6k" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=_o-n5UfAJ6k">Open on YouTube</a></p></div></div></div>
 
 
 <section class="further-reading-section" data-page-toc-exclude data-ebay-localized-links data-ebay-visual-market="EBAY_GB" aria-labelledby="merchant-block-title" data-commerce-family="ebay">

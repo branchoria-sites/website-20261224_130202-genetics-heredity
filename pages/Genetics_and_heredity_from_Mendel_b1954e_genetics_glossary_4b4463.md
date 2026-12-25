@@ -490,8 +490,8 @@ next_link:
   permalink: /genetics-learning-path-from-mendels-peas/
   short_title: Learning Path
   heading_title: 'Genetics learning path: from Mendel''s peas to CRISPR'
-date: '2026-12-25 02:05:39'
-last_modified_at: '2026-12-25 02:05:39'
+date: '2026-12-25 06:00:31'
+last_modified_at: '2026-12-25 06:00:31'
 header:
   og_image: /assets/images/Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463-overview-social-c74ecaeed3.jpg
   preview_image: /assets/images/Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463-overview.webp
@@ -606,7 +606,7 @@ role_data:
     definition: The study of ethical questions raised by biology, medicine and biotechnology, including genetic engineering.
     category: ''
   count: 33
-  heading: Genetics and heredity from Mendel genetics glossary
+  heading: 'Genetics glossary: alleles, genotypes and CRISPR explained'
 source_count: 12
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>
@@ -625,7 +625,6 @@ This glossary explains the core vocabulary of [genetics and heredity]({{ 'geneti
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/_o-n5UfAJ6k" title="GATE &amp; SET | GENETICS | Lecture 1 - Introduction to Genetics" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=_o-n5UfAJ6k" target="_blank" rel="noopener noreferrer">GATE &amp; SET | GENETICS | Lecture 1 - Introduction to Genetics</a></p><p class="youtube-embed-meta">Channel: GATE &amp; SET IFAS: Biotechnology, Life Science &amp; EY</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=_o-n5UfAJ6k" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=_o-n5UfAJ6k">Open on YouTube</a></p></div></div></div>
 
 
 
@@ -681,7 +680,6 @@ Inheritance vocabulary is where most confusion starts. The distinction between a
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/6-imA51Qk0M" title="Gene Editing &amp; The Future of Genetics | FULL DEBATE | Doha Debates" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=6-imA51Qk0M" target="_blank" rel="noopener noreferrer">Gene Editing &amp; The Future of Genetics | FULL DEBATE | Doha Debates</a></p><p class="youtube-embed-meta">Channel: Doha Debates</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=6-imA51Qk0M" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=6-imA51Qk0M">Open on YouTube</a></p></div></div></div>
 
 ## Molecular terms: DNA, chromosomes, gene expression and mutation {#molecular-terms-dna-chromosomes-gene-expression-and-mutation}
 
@@ -728,7 +726,6 @@ Analytical terms are tools for reasoning about inheritance, while editing terms 
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/MdPh7dWcasc" title="Gregor Mendel Explained: How Pea Plants Revealed the Laws of Heredity" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=MdPh7dWcasc" target="_blank" rel="noopener noreferrer">Gregor Mendel Explained: How Pea Plants Revealed the Laws of Heredity</a></p><p class="youtube-embed-meta">Channel: Genetics Explained Simply</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=MdPh7dWcasc" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=MdPh7dWcasc">Open on YouTube</a></p></div></div></div>
 
 ## Five confusions worth fixing {#five-confusions-worth-fixing}
 

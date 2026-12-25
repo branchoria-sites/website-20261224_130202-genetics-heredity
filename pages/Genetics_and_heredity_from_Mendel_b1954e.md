@@ -459,8 +459,8 @@ toc_items:
   id: endnotes
 has_inline_related_reports_panel: true
 branch_nav_suppressed: false
-date: '2026-12-25 02:05:31'
-last_modified_at: '2026-12-25 02:05:31'
+date: '2026-12-25 06:00:23'
+last_modified_at: '2026-12-25 06:00:23'
 header:
   og_image: /assets/images/Genetics_and_heredity_from_Mendel_b1954e-overview-social-3be5dd28e4.jpg
   preview_image: /assets/images/Genetics_and_heredity_from_Mendel_b1954e-overview.webp
@@ -475,7 +475,7 @@ archetype: educational
 page_role: overview
 role_data:
   summary: 'Genetics is the study of genes, genetic variation and heredity: how biological information is passed from one generation to the next and how it helps shape an organism’s traits. The field’s central insight is that inheritance comes in discrete units, written in a chemical code that nearly all living things read in the same way. That idea runs from Gregor Mendel’s pea experiments in the nineteenth century to today’s…'
-  heading: Genetics and heredity from Mendel
+  heading: How heredity works from Mendel's peas to CRISPR
 source_count: 13
 ---
 <p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>

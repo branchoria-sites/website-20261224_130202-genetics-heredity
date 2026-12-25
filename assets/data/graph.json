@@ -4,43 +4,43 @@
    "id": "/genetics-and-heredity-from-mendel/",
    "label": "How heredity works from Mendel's peas to CRISPR",
    "kind": "page",
-   "words": 2822
+   "words": 2729
   },
   {
    "id": "/crispr-gene-editing/",
    "label": "CRISPR gene editing: what it can and cannot settle",
    "kind": "page",
-   "words": 2159
+   "words": 2053
   },
   {
    "id": "/self-test/",
    "label": "Check your understanding: genetics questions and explained answers",
    "kind": "page",
-   "words": 618
+   "words": 511
   },
   {
    "id": "/further-reading-mendel-dna-and-gene/",
    "label": "Further reading: Mendel, DNA and gene editing explained",
    "kind": "page",
-   "words": 653
+   "words": 546
   },
   {
    "id": "/genetics-glossary-alleles-genotypes/",
    "label": "Genetics glossary: alleles, genotypes and CRISPR explained",
    "kind": "page",
-   "words": 1346
+   "words": 1237
   },
   {
    "id": "/genetics-learning-path-from-mendels-peas/",
    "label": "Genetics learning path: from Mendel's peas to CRISPR",
    "kind": "page",
-   "words": 1840
+   "words": 1725
   },
   {
    "id": "/mendels-pea-crosses-what-punnett-squares/",
    "label": "Mendel's pea crosses: what Punnett squares can predict",
    "kind": "page",
-   "words": 1765
+   "words": 1650
   }
  ],
  "edges": [
@@ -70,6 +70,221 @@
    "kind": "links_to"
   },
   {
+   "source": "/genetics-and-heredity-from-mendel/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-and-heredity-from-mendel/",
+   "target": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-and-heredity-from-mendel/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-and-heredity-from-mendel/",
+   "target": "https://www.genome.gov/genetics-glossary",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-and-heredity-from-mendel/",
+   "target": "http://cjgpb.agriculturejournals.cz/artkey/cjg-201402-0002_gregor-j-mendel-genetics-founding-father.php",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-and-heredity-from-mendel/",
+   "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5161265/",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-and-heredity-from-mendel/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-and-heredity-from-mendel/",
+   "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9335310/",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-and-heredity-from-mendel/",
+   "target": "https://www.genome.gov/genetics-glossary",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-and-heredity-from-mendel/",
+   "target": "https://www.genome.gov/genetics-glossary",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-and-heredity-from-mendel/",
+   "target": "https://www.genome.gov/genetics-glossary",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-and-heredity-from-mendel/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-introduction",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-and-heredity-from-mendel/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-introduction",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-and-heredity-from-mendel/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-introduction",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-and-heredity-from-mendel/",
+   "target": "https://www.cambridge.org/highereducation/books/21st-century-guidebook-to-fungi/E0C1FCB9FFCF89CFB11EF0CACA1CD436",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-and-heredity-from-mendel/",
+   "target": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-and-heredity-from-mendel/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-introduction",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-and-heredity-from-mendel/",
+   "target": "https://researchportal.murdoch.edu.au/esploro/outputs/journalArticle/From-Mendels-discovery-on-pea-to/991005542096707891",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-and-heredity-from-mendel/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-introduction",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-and-heredity-from-mendel/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-introduction",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-and-heredity-from-mendel/",
+   "target": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-and-heredity-from-mendel/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-introduction",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-and-heredity-from-mendel/",
+   "target": "https://www.who.int/health-topics/human-genome-editing",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-and-heredity-from-mendel/",
+   "target": "https://www.who.int/health-topics/human-genome-editing",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-and-heredity-from-mendel/",
+   "target": "https://www.nationalacademies.org/read/25665",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-and-heredity-from-mendel/",
+   "target": "https://www.nobelprize.org/prizes/chemistry/2020/press-release/",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-and-heredity-from-mendel/",
+   "target": "https://www.who.int/health-topics/human-genome-editing",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-and-heredity-from-mendel/",
+   "target": "https://www.nationalacademies.org/read/25665",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-and-heredity-from-mendel/",
+   "target": "https://www.genome.gov/genetics-glossary",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-and-heredity-from-mendel/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-introduction",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-and-heredity-from-mendel/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-introduction",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-and-heredity-from-mendel/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-introduction",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-and-heredity-from-mendel/",
+   "target": "https://www.who.int/health-topics/human-genome-editing",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-and-heredity-from-mendel/",
+   "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5161265/",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-and-heredity-from-mendel/",
+   "target": "http://cjgpb.agriculturejournals.cz/artkey/cjg-201402-0002_gregor-j-mendel-genetics-founding-father.php",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-and-heredity-from-mendel/",
+   "target": "https://researchportal.murdoch.edu.au/esploro/outputs/journalArticle/From-Mendels-discovery-on-pea-to/991005542096707891",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-and-heredity-from-mendel/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-introduction",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-and-heredity-from-mendel/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-and-heredity-from-mendel/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-and-heredity-from-mendel/",
+   "target": "https://www.genome.gov/genetics-glossary",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-and-heredity-from-mendel/",
+   "target": "https://www.who.int/health-topics/human-genome-editing",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-and-heredity-from-mendel/",
+   "target": "https://www.nationalacademies.org/read/25665",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-and-heredity-from-mendel/",
+   "target": "https://www.nobelprize.org/prizes/chemistry/2020/press-release/",
+   "kind": "cites"
+  },
+  {
    "source": "/crispr-gene-editing/",
    "target": "/further-reading-mendel-dna-and-gene/",
    "kind": "links_to"
@@ -93,6 +308,211 @@
    "source": "/crispr-gene-editing/",
    "target": "/self-test/",
    "kind": "links_to"
+  },
+  {
+   "source": "/crispr-gene-editing/",
+   "target": "https://doi.org/10.1126/science.1225829",
+   "kind": "cites"
+  },
+  {
+   "source": "/crispr-gene-editing/",
+   "target": "https://doi.org/10.1126/science.1258096",
+   "kind": "cites"
+  },
+  {
+   "source": "/crispr-gene-editing/",
+   "target": "https://www.nobelprize.org/prizes/chemistry/2020/press-release/",
+   "kind": "cites"
+  },
+  {
+   "source": "/crispr-gene-editing/",
+   "target": "https://doi.org/10.1126/science.1225829",
+   "kind": "cites"
+  },
+  {
+   "source": "/crispr-gene-editing/",
+   "target": "https://doi.org/10.1126/science.1225829",
+   "kind": "cites"
+  },
+  {
+   "source": "/crispr-gene-editing/",
+   "target": "https://doi.org/10.1126/science.1231143",
+   "kind": "cites"
+  },
+  {
+   "source": "/crispr-gene-editing/",
+   "target": "https://doi.org/10.1038/s41580-019-0131-5",
+   "kind": "cites"
+  },
+  {
+   "source": "/crispr-gene-editing/",
+   "target": "https://doi.org/10.1038/s41586-019-1711-4",
+   "kind": "cites"
+  },
+  {
+   "source": "/crispr-gene-editing/",
+   "target": "https://doi.org/10.1126/science.1225829",
+   "kind": "cites"
+  },
+  {
+   "source": "/crispr-gene-editing/",
+   "target": "https://doi.org/10.1038/nbt.3659",
+   "kind": "cites"
+  },
+  {
+   "source": "/crispr-gene-editing/",
+   "target": "https://www.frontiersin.org/journals/genome-editing/articles/10.3389/fgeed.2022.793010/full",
+   "kind": "cites"
+  },
+  {
+   "source": "/crispr-gene-editing/",
+   "target": "https://doi.org/10.1126/science.1225829",
+   "kind": "cites"
+  },
+  {
+   "source": "/crispr-gene-editing/",
+   "target": "https://www.frontiersin.org/journals/genome-editing/articles/10.3389/fgeed.2022.793010/full",
+   "kind": "cites"
+  },
+  {
+   "source": "/crispr-gene-editing/",
+   "target": "https://www.hfea.gov.uk/about-us/30th-anniversary-expert-series/embryos-genes-regulation-the-impact-of-scientific-progress-on-future-reproductive-medicine-and-the-hfea/",
+   "kind": "cites"
+  },
+  {
+   "source": "/crispr-gene-editing/",
+   "target": "https://www.frontiersin.org/journals/genome-editing/articles/10.3389/fgeed.2022.793010/full",
+   "kind": "cites"
+  },
+  {
+   "source": "/crispr-gene-editing/",
+   "target": "https://www.genome.gov/about-genomics/policy-issues/what-is-Genome-Editing",
+   "kind": "cites"
+  },
+  {
+   "source": "/crispr-gene-editing/",
+   "target": "https://doi.org/10.1126/science.1225829",
+   "kind": "cites"
+  },
+  {
+   "source": "/crispr-gene-editing/",
+   "target": "https://doi.org/10.1038/nbt.3659",
+   "kind": "cites"
+  },
+  {
+   "source": "/crispr-gene-editing/",
+   "target": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/document/downloadFoi/16887",
+   "kind": "cites"
+  },
+  {
+   "source": "/crispr-gene-editing/",
+   "target": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/document/downloadFoi/16887",
+   "kind": "cites"
+  },
+  {
+   "source": "/crispr-gene-editing/",
+   "target": "https://doi.org/10.1126/science.1225829",
+   "kind": "cites"
+  },
+  {
+   "source": "/crispr-gene-editing/",
+   "target": "https://doi.org/10.1038/s41580-019-0131-5",
+   "kind": "cites"
+  },
+  {
+   "source": "/crispr-gene-editing/",
+   "target": "https://www.hfea.gov.uk/about-us/30th-anniversary-expert-series/embryos-genes-regulation-the-impact-of-scientific-progress-on-future-reproductive-medicine-and-the-hfea/",
+   "kind": "cites"
+  },
+  {
+   "source": "/crispr-gene-editing/",
+   "target": "https://doi.org/10.1126/science.1258096",
+   "kind": "cites"
+  },
+  {
+   "source": "/crispr-gene-editing/",
+   "target": "https://www.hfea.gov.uk/about-us/30th-anniversary-expert-series/embryos-genes-regulation-the-impact-of-scientific-progress-on-future-reproductive-medicine-and-the-hfea/",
+   "kind": "cites"
+  },
+  {
+   "source": "/crispr-gene-editing/",
+   "target": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/document/downloadFoi/16887",
+   "kind": "cites"
+  },
+  {
+   "source": "/crispr-gene-editing/",
+   "target": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/document/downloadFoi/16887",
+   "kind": "cites"
+  },
+  {
+   "source": "/crispr-gene-editing/",
+   "target": "https://www.hfea.gov.uk/about-us/30th-anniversary-expert-series/embryos-genes-regulation-the-impact-of-scientific-progress-on-future-reproductive-medicine-and-the-hfea/",
+   "kind": "cites"
+  },
+  {
+   "source": "/crispr-gene-editing/",
+   "target": "https://doi.org/10.1126/science.1258096",
+   "kind": "cites"
+  },
+  {
+   "source": "/crispr-gene-editing/",
+   "target": "https://www.who.int/publications/i/item/9789240030381",
+   "kind": "cites"
+  },
+  {
+   "source": "/crispr-gene-editing/",
+   "target": "https://www.nationalacademies.org/read/25665",
+   "kind": "cites"
+  },
+  {
+   "source": "/crispr-gene-editing/",
+   "target": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/ethical-concerns",
+   "kind": "cites"
+  },
+  {
+   "source": "/crispr-gene-editing/",
+   "target": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works",
+   "kind": "cites"
+  },
+  {
+   "source": "/crispr-gene-editing/",
+   "target": "https://doi.org/10.1126/science.1225829",
+   "kind": "cites"
+  },
+  {
+   "source": "/crispr-gene-editing/",
+   "target": "https://www.hfea.gov.uk/about-us/30th-anniversary-expert-series/embryos-genes-regulation-the-impact-of-scientific-progress-on-future-reproductive-medicine-and-the-hfea/",
+   "kind": "cites"
+  },
+  {
+   "source": "/crispr-gene-editing/",
+   "target": "https://www.frontiersin.org/journals/genome-editing/articles/10.3389/fgeed.2022.793010/full",
+   "kind": "cites"
+  },
+  {
+   "source": "/crispr-gene-editing/",
+   "target": "https://doi.org/10.1038/nbt.3659",
+   "kind": "cites"
+  },
+  {
+   "source": "/crispr-gene-editing/",
+   "target": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/document/downloadFoi/16887",
+   "kind": "cites"
+  },
+  {
+   "source": "/crispr-gene-editing/",
+   "target": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/document/downloadFoi/16887",
+   "kind": "cites"
+  },
+  {
+   "source": "/crispr-gene-editing/",
+   "target": "https://www.who.int/publications/i/item/9789240030381",
+   "kind": "cites"
+  },
+  {
+   "source": "/crispr-gene-editing/",
+   "target": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/ethical-concerns",
+   "kind": "cites"
   },
   {
    "source": "/self-test/",
@@ -125,6 +545,86 @@
    "kind": "links_to"
   },
   {
+   "source": "/self-test/",
+   "target": "https://www.genome.gov/genetics-glossary",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-test/",
+   "target": "https://www.genome.gov/about-genomics/policy-issues/what-is-Genome-Editing",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-test/",
+   "target": "https://www.nationalacademies.org/read/25665",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-test/",
+   "target": "https://www.genome.gov/genetics-glossary",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-test/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-test/",
+   "target": "https://www.genome.gov/about-genomics/policy-issues/what-is-Genome-Editing",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-test/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-test/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-test/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-test/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-introduction",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-test/",
+   "target": "https://www.genome.gov/genetics-glossary",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-test/",
+   "target": "https://www.genome.gov/about-genomics/policy-issues/what-is-Genome-Editing",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-test/",
+   "target": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-test/",
+   "target": "https://www.who.int/health-topics/human-genome-editing",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-test/",
+   "target": "https://www.nationalacademies.org/read/25665",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-test/",
+   "target": "https://www.nobelprize.org/prizes/chemistry/2020/press-release/",
+   "kind": "cites"
+  },
+  {
    "source": "/further-reading-mendel-dna-and-gene/",
    "target": "/crispr-gene-editing/",
    "kind": "links_to"
@@ -148,6 +648,76 @@
    "source": "/further-reading-mendel-dna-and-gene/",
    "target": "/self-test/",
    "kind": "links_to"
+  },
+  {
+   "source": "/further-reading-mendel-dna-and-gene/",
+   "target": "http://www.mendelweb.org/MWpaptoc.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/further-reading-mendel-dna-and-gene/",
+   "target": "https://doi.org/10.1126/science.1225829",
+   "kind": "cites"
+  },
+  {
+   "source": "/further-reading-mendel-dna-and-gene/",
+   "target": "https://doi.org/10.1126/science.1231143",
+   "kind": "cites"
+  },
+  {
+   "source": "/further-reading-mendel-dna-and-gene/",
+   "target": "https://doi.org/10.1126/science.1258096",
+   "kind": "cites"
+  },
+  {
+   "source": "/further-reading-mendel-dna-and-gene/",
+   "target": "https://www.nobelprize.org/prizes/chemistry/2020/press-release/",
+   "kind": "cites"
+  },
+  {
+   "source": "/further-reading-mendel-dna-and-gene/",
+   "target": "https://doi.org/10.1038/s41580-019-0131-5",
+   "kind": "cites"
+  },
+  {
+   "source": "/further-reading-mendel-dna-and-gene/",
+   "target": "https://www.simonandschuster.com/books/The-Gene/Siddhartha-Mukherjee/9781476733524",
+   "kind": "cites"
+  },
+  {
+   "source": "/further-reading-mendel-dna-and-gene/",
+   "target": "https://www.routledge.com/How-we-Get-Mendel-Wrong-and-Why-it-Matters-Challenging-the-narrative-of-Mendelian-genetics/Kampourakis/p/book/9781032456904",
+   "kind": "cites"
+  },
+  {
+   "source": "/further-reading-mendel-dna-and-gene/",
+   "target": "https://www.genome.gov/genetics-glossary",
+   "kind": "cites"
+  },
+  {
+   "source": "/further-reading-mendel-dna-and-gene/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-introduction",
+   "kind": "cites"
+  },
+  {
+   "source": "/further-reading-mendel-dna-and-gene/",
+   "target": "https://www.who.int/publications/i/item/9789240030381",
+   "kind": "cites"
+  },
+  {
+   "source": "/further-reading-mendel-dna-and-gene/",
+   "target": "https://www.nationalacademies.org/read/25665",
+   "kind": "cites"
+  },
+  {
+   "source": "/further-reading-mendel-dna-and-gene/",
+   "target": "https://www.hfea.gov.uk/about-us/30th-anniversary-expert-series/embryos-genes-regulation-the-impact-of-scientific-progress-on-future-reproductive-medicine-and-the-hfea/",
+   "kind": "cites"
+  },
+  {
+   "source": "/further-reading-mendel-dna-and-gene/",
+   "target": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/ethical-concerns",
+   "kind": "cites"
   },
   {
    "source": "/genetics-glossary-alleles-genotypes/",
@@ -180,6 +750,346 @@
    "kind": "links_to"
   },
   {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://www.genome.gov/genetics-glossary",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-introduction",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://www.genome.gov/sites/default/files/media/files/2022-05/NHGRI-Talking-Glossary.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://www.genome.gov/genetics-glossary",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://www.genome.gov/genetics-glossary",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://mymds.bham.ac.uk/genetics/glossary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://www.genome.gov/about-genomics/policy-issues/what-is-Genome-Editing",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://thinkgenetic.org/glossary-of-genetic-terms/",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://www.nobelprize.org/prizes/chemistry/2020/press-release/",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://www.genome.gov/genetics-glossary",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://www.genome.gov/genetics-glossary",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://mymds.bham.ac.uk/genetics/glossary.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://www.genome.gov/genetics-glossary",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://www.genome.gov/genetics-glossary",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://www.genome.gov/genetics-glossary",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://www.genome.gov/sites/default/files/media/files/2022-05/NHGRI-Talking-Glossary.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://www.genome.gov/sites/default/files/media/files/2022-05/NHGRI-Talking-Glossary.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://www.genome.gov/genetics-glossary",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://www.genome.gov/genetics-glossary",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/ethical-concerns",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/ethical-concerns",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/ethical-concerns",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://www.genome.gov/genetics-glossary",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://www.genome.gov/genetics-glossary",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://www.genome.gov/genetics-glossary",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-introduction",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://www.genome.gov/genetics-glossary",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://www.genome.gov/genetics-glossary",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://www.genome.gov/genetics-glossary",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://www.genome.gov/genetics-glossary",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://www.genome.gov/genetics-glossary",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-introduction",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-introduction",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-introduction",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-introduction",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://www.genome.gov/genetics-glossary",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://www.genome.gov/genetics-glossary",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-glossary-alleles-genotypes/",
+   "target": "https://www.genome.gov/genetics-glossary",
+   "kind": "cites"
+  },
+  {
    "source": "/genetics-learning-path-from-mendels-peas/",
    "target": "/crispr-gene-editing/",
    "kind": "links_to"
@@ -210,6 +1120,151 @@
    "kind": "links_to"
   },
   {
+   "source": "/genetics-learning-path-from-mendels-peas/",
+   "target": "https://www.genome.gov/genetics-glossary",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-learning-path-from-mendels-peas/",
+   "target": "https://www.taylorfrancis.com/chapters/mono/10.1201/9781032449067-5/path-genetics-kostas-kampourakis",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-learning-path-from-mendels-peas/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-introduction",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-learning-path-from-mendels-peas/",
+   "target": "https://www.rcpath.org/static/aa607900-52ef-45ee-8b548d1512958275/Genetics-HSST-Curriculum-for-Clinical-Scientists-incorporating-FRCPath.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-learning-path-from-mendels-peas/",
+   "target": "https://www.rcpath.org/static/aa607900-52ef-45ee-8b548d1512958275/Genetics-HSST-Curriculum-for-Clinical-Scientists-incorporating-FRCPath.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-learning-path-from-mendels-peas/",
+   "target": "https://www.rcpath.org/static/aa607900-52ef-45ee-8b548d1512958275/Genetics-HSST-Curriculum-for-Clinical-Scientists-incorporating-FRCPath.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-learning-path-from-mendels-peas/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-learning-path-from-mendels-peas/",
+   "target": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-learning-path-from-mendels-peas/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-introduction",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-learning-path-from-mendels-peas/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-introduction",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-learning-path-from-mendels-peas/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-introduction",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-learning-path-from-mendels-peas/",
+   "target": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-learning-path-from-mendels-peas/",
+   "target": "https://www.taylorfrancis.com/chapters/mono/10.1201/9781032449067-5/path-genetics-kostas-kampourakis",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-learning-path-from-mendels-peas/",
+   "target": "https://www.genome.gov/genetics-glossary",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-learning-path-from-mendels-peas/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-learning-path-from-mendels-peas/",
+   "target": "https://about.labxchange.org/blog/genetics-cluster",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-learning-path-from-mendels-peas/",
+   "target": "https://www.taylorfrancis.com/chapters/mono/10.1201/9781032449067-5/path-genetics-kostas-kampourakis",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-learning-path-from-mendels-peas/",
+   "target": "https://www.rcpath.org/static/aa607900-52ef-45ee-8b548d1512958275/Genetics-HSST-Curriculum-for-Clinical-Scientists-incorporating-FRCPath.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-learning-path-from-mendels-peas/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-learning-path-from-mendels-peas/",
+   "target": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-learning-path-from-mendels-peas/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-introduction",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-learning-path-from-mendels-peas/",
+   "target": "https://www.nobelprize.org/prizes/chemistry/2020/press-release/",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-learning-path-from-mendels-peas/",
+   "target": "https://learninghub.nhs.uk/catalogue/pathologyportal?nodeId=1881",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-learning-path-from-mendels-peas/",
+   "target": "https://www.taylorfrancis.com/chapters/mono/10.1201/9781032449067-5/path-genetics-kostas-kampourakis",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-learning-path-from-mendels-peas/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-learning-path-from-mendels-peas/",
+   "target": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-learning-path-from-mendels-peas/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-learning-path-from-mendels-peas/",
+   "target": "https://www.genome.gov/genetics-glossary",
+   "kind": "cites"
+  },
+  {
+   "source": "/genetics-learning-path-from-mendels-peas/",
+   "target": "https://www.who.int/health-topics/human-genome-editing",
+   "kind": "cites"
+  },
+  {
    "source": "/mendels-pea-crosses-what-punnett-squares/",
    "target": "/crispr-gene-editing/",
    "kind": "links_to"
@@ -238,6 +1293,261 @@
    "source": "/mendels-pea-crosses-what-punnett-squares/",
    "target": "/self-test/",
    "kind": "links_to"
+  },
+  {
+   "source": "/mendels-pea-crosses-what-punnett-squares/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability",
+   "kind": "cites"
+  },
+  {
+   "source": "/mendels-pea-crosses-what-punnett-squares/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
+   "kind": "cites"
+  },
+  {
+   "source": "/mendels-pea-crosses-what-punnett-squares/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-introduction",
+   "kind": "cites"
+  },
+  {
+   "source": "/mendels-pea-crosses-what-punnett-squares/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-introduction",
+   "kind": "cites"
+  },
+  {
+   "source": "/mendels-pea-crosses-what-punnett-squares/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability",
+   "kind": "cites"
+  },
+  {
+   "source": "/mendels-pea-crosses-what-punnett-squares/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
+   "kind": "cites"
+  },
+  {
+   "source": "/mendels-pea-crosses-what-punnett-squares/",
+   "target": "https://www.nature.com/scitable/topicpage/gregor-mendel-and-the-principles-of-inheritance-593/",
+   "kind": "cites"
+  },
+  {
+   "source": "/mendels-pea-crosses-what-punnett-squares/",
+   "target": "https://www.nature.com/scitable/topicpage/gregor-mendel-and-the-principles-of-inheritance-593/",
+   "kind": "cites"
+  },
+  {
+   "source": "/mendels-pea-crosses-what-punnett-squares/",
+   "target": "https://www.nature.com/scitable/topicpage/gregor-mendel-and-the-principles-of-inheritance-593/",
+   "kind": "cites"
+  },
+  {
+   "source": "/mendels-pea-crosses-what-punnett-squares/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability",
+   "kind": "cites"
+  },
+  {
+   "source": "/mendels-pea-crosses-what-punnett-squares/",
+   "target": "https://www.cambridge.org/core/journals/bjhs-themes/article/punnett-squares-and-hybrid-crosses-how-mendelians-learned-their-trade-by-the-book/18A1CE37A6EE536CC1CE1D4FF6FF3174",
+   "kind": "cites"
+  },
+  {
+   "source": "/mendels-pea-crosses-what-punnett-squares/",
+   "target": "http://www.mendelweb.org/MWpaptoc.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/mendels-pea-crosses-what-punnett-squares/",
+   "target": "https://www.nature.com/scitable/topicpage/gregor-mendel-a-private-scientist-6618227/",
+   "kind": "cites"
+  },
+  {
+   "source": "/mendels-pea-crosses-what-punnett-squares/",
+   "target": "https://www.nature.com/scitable/topicpage/gregor-mendel-and-the-principles-of-inheritance-593/",
+   "kind": "cites"
+  },
+  {
+   "source": "/mendels-pea-crosses-what-punnett-squares/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits",
+   "kind": "cites"
+  },
+  {
+   "source": "/mendels-pea-crosses-what-punnett-squares/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-introduction",
+   "kind": "cites"
+  },
+  {
+   "source": "/mendels-pea-crosses-what-punnett-squares/",
+   "target": "https://www.nature.com/scitable/topicpage/gregor-mendel-and-the-principles-of-inheritance-593/",
+   "kind": "cites"
+  },
+  {
+   "source": "/mendels-pea-crosses-what-punnett-squares/",
+   "target": "https://www.nature.com/scitable/topicpage/gregor-mendel-and-the-principles-of-inheritance-593/",
+   "kind": "cites"
+  },
+  {
+   "source": "/mendels-pea-crosses-what-punnett-squares/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-introduction",
+   "kind": "cites"
+  },
+  {
+   "source": "/mendels-pea-crosses-what-punnett-squares/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits",
+   "kind": "cites"
+  },
+  {
+   "source": "/mendels-pea-crosses-what-punnett-squares/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-introduction",
+   "kind": "cites"
+  },
+  {
+   "source": "/mendels-pea-crosses-what-punnett-squares/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-introduction",
+   "kind": "cites"
+  },
+  {
+   "source": "/mendels-pea-crosses-what-punnett-squares/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-introduction",
+   "kind": "cites"
+  },
+  {
+   "source": "/mendels-pea-crosses-what-punnett-squares/",
+   "target": "https://www.nature.com/scitable/topicpage/gregor-mendel-and-the-principles-of-inheritance-593/",
+   "kind": "cites"
+  },
+  {
+   "source": "/mendels-pea-crosses-what-punnett-squares/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-introduction",
+   "kind": "cites"
+  },
+  {
+   "source": "/mendels-pea-crosses-what-punnett-squares/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
+   "kind": "cites"
+  },
+  {
+   "source": "/mendels-pea-crosses-what-punnett-squares/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability",
+   "kind": "cites"
+  },
+  {
+   "source": "/mendels-pea-crosses-what-punnett-squares/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-introduction",
+   "kind": "cites"
+  },
+  {
+   "source": "/mendels-pea-crosses-what-punnett-squares/",
+   "target": "https://www.genome.gov/genetics-glossary",
+   "kind": "cites"
+  },
+  {
+   "source": "/mendels-pea-crosses-what-punnett-squares/",
+   "target": "https://www.nature.com/scitable/topicpage/gregor-mendel-a-private-scientist-6618227/",
+   "kind": "cites"
+  },
+  {
+   "source": "/mendels-pea-crosses-what-punnett-squares/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability",
+   "kind": "cites"
+  },
+  {
+   "source": "/mendels-pea-crosses-what-punnett-squares/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
+   "kind": "cites"
+  },
+  {
+   "source": "/mendels-pea-crosses-what-punnett-squares/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-introduction",
+   "kind": "cites"
+  },
+  {
+   "source": "/mendels-pea-crosses-what-punnett-squares/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
+   "kind": "cites"
+  },
+  {
+   "source": "/mendels-pea-crosses-what-punnett-squares/",
+   "target": "https://www.genome.gov/genetics-glossary",
+   "kind": "cites"
+  },
+  {
+   "source": "/mendels-pea-crosses-what-punnett-squares/",
+   "target": "https://www.nature.com/scitable/topicpage/gregor-mendel-a-private-scientist-6618227/",
+   "kind": "cites"
+  },
+  {
+   "source": "/mendels-pea-crosses-what-punnett-squares/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
+   "kind": "cites"
+  },
+  {
+   "source": "/mendels-pea-crosses-what-punnett-squares/",
+   "target": "https://www.genome.gov/genetics-glossary",
+   "kind": "cites"
+  },
+  {
+   "source": "/mendels-pea-crosses-what-punnett-squares/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-introduction",
+   "kind": "cites"
+  },
+  {
+   "source": "/mendels-pea-crosses-what-punnett-squares/",
+   "target": "https://teach.genetics.utah.edu/content/change/practice-with-punnett-squares/",
+   "kind": "cites"
+  },
+  {
+   "source": "/mendels-pea-crosses-what-punnett-squares/",
+   "target": "https://www.genome.gov/genetics-glossary",
+   "kind": "cites"
+  },
+  {
+   "source": "/mendels-pea-crosses-what-punnett-squares/",
+   "target": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works",
+   "kind": "cites"
+  },
+  {
+   "source": "/mendels-pea-crosses-what-punnett-squares/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-introduction",
+   "kind": "cites"
+  },
+  {
+   "source": "/mendels-pea-crosses-what-punnett-squares/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-introduction",
+   "kind": "cites"
+  },
+  {
+   "source": "/mendels-pea-crosses-what-punnett-squares/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability",
+   "kind": "cites"
+  },
+  {
+   "source": "/mendels-pea-crosses-what-punnett-squares/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
+   "kind": "cites"
+  },
+  {
+   "source": "/mendels-pea-crosses-what-punnett-squares/",
+   "target": "https://www.nature.com/scitable/topicpage/gregor-mendel-and-the-principles-of-inheritance-593/",
+   "kind": "cites"
+  },
+  {
+   "source": "/mendels-pea-crosses-what-punnett-squares/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-introduction",
+   "kind": "cites"
+  },
+  {
+   "source": "/mendels-pea-crosses-what-punnett-squares/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-introduction",
+   "kind": "cites"
+  },
+  {
+   "source": "/mendels-pea-crosses-what-punnett-squares/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-introduction",
+   "kind": "cites"
+  },
+  {
+   "source": "/mendels-pea-crosses-what-punnett-squares/",
+   "target": "https://openstax.org/books/biology-2e/pages/12-introduction",
+   "kind": "cites"
   }
  ]
 }
