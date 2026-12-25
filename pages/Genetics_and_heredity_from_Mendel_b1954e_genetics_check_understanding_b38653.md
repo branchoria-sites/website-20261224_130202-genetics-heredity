@@ -489,9 +489,9 @@ sibling_links:
 branch_preview_limit: 99
 up_link:
   basename: Genetics_and_heredity_from_Mendel_b1954e
-  title: Genetics and heredity from Mendel to gene editing
+  title: How heredity works from Mendel's peas to CRISPR
   permalink: /genetics-and-heredity-from-mendel/
-  short_title: Genetics and heredity from Mendel to gene editing
+  short_title: How heredity works from Mendel's peas to CRISPR
   heading_title: How heredity works from Mendel's peas to CRISPR
 toc_items:
 - level: 2
@@ -517,8 +517,8 @@ prev_link:
   permalink: /mendels-pea-crosses-what-punnett-squares/
   short_title: Mendel Lesson
   heading_title: 'Mendel''s pea crosses: what Punnett squares can predict'
-date: '2026-12-25 06:00:56'
-last_modified_at: '2026-12-25 06:00:56'
+date: '2026-12-25 12:00:19'
+last_modified_at: '2026-12-25 12:00:19'
 header:
   og_image: /assets/images/Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653-overview-social-1f07664be8.jpg
   preview_image: /assets/images/Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653-overview.webp
@@ -529,16 +529,23 @@ image: /assets/images/Genetics_and_heredity_from_Mendel_b1954e_genetics_check_un
 share_hook: Test whether you can apply Mendelian ratios, read pedigrees, explain gene expression and weigh gene-editing claims.
 social_card_layout: image
 social_image_alt: 'Preview card for "Check your understanding: genetics questions and explained answers", with the selected article image beside the title.'
+overview_data:
+  key_facts:
+  - National Human Genome Research Institute, “Talking Glossary of Genetic Terms,” https://www.genome.gov/genetics-glossary, accessed 25 December 2026.
+  - OpenStax, Biology 2e, “12.1 Mendel’s Experiments and the Laws of Probability,” https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability, accessed 25 December 2026.
+  - OpenStax, Biology 2e, “12.2 Characteristics and Traits,” https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits, accessed 25 December 2026.
+  - OpenStax, Biology 2e, “12.3 Laws of Inheritance,” https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance, accessed 25 December 2026.
+  - National Human Genome Research Institute, “What is genome editing?,” https://www.genome.gov/about-genomics/policy-issues/what-is-Genome-Editing, accessed 25 December 2026.
+  - National Human Genome Research Institute, “How Does Genome Editing Work?,” https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works, accessed 25 December 2026.
+  summary: 'This page is a self-test for genetics and heredity, from Mendel’s pea crosses to modern gene editing. It contains twelve questions arranged in three sets: inheritance and Punnett squares; molecular genetics and pedigrees; and genetic engineering and ethics. Each question is followed by a clear answer and a short explanation, so you can mark your own work and see why an answer is right or wrong. It matters because…'
+  intro: 'This page is a self-test for genetics and heredity, from Mendel’s pea crosses to modern gene editing. It contains twelve questions arranged in three sets: inheritance and Punnett squares; molecular genetics and pedigrees; and genetic engineering and ethics. Each question is followed by a clear answer and a short explanation, so you can mark your own work and see why an answer is right or wrong. It matters because…'
+  heading: 'Check your understanding: genetics questions and explained answers'
 source_count: 10
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 2026-12-25</span></p>
 
 
 <!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search retrieval=enabled sources=12 grounding=retrieved citations=from-retrieved-sources -->
-
-
-
-<figure class="article-media-figure article-media-figure-overview"><img src="{{ "/assets/images/Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653-overview.webp" | relative_url }}" alt="Overview image for Self Test" width="1344" height="768" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustrative overview</span></figcaption></figure>
 
 
 
@@ -550,16 +557,20 @@ source_count: 10
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this section</h3>
 <ul>
-<li><a href="{{ '/crispr-gene-editing/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">CRISPR Lesson</span><span class="article-branch-link-heading">CRISPR gene editing: what it can and cannot settle</span></a></li>
-<li><a href="{{ '/further-reading-mendel-dna-and-gene/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Further Reading</span><span class="article-branch-link-heading">Further reading: Mendel, DNA and gene editing explained</span></a></li>
 <li><a href="{{ '/genetics-learning-path-from-mendels-peas/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Learning Path</span><span class="article-branch-link-heading">Genetics learning path: from Mendel&#x27;s peas to CRISPR</span></a></li>
+<li><a href="{{ '/genetics-and-heredity-from-mendel/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Genetics and heredity from Mendel to gene editing</span><span class="article-branch-link-heading">How heredity works from Mendel&#x27;s peas to CRISPR</span></a></li>
+<li><a href="{{ '/further-reading-mendel-dna-and-gene/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Further Reading</span><span class="article-branch-link-heading">Further reading: Mendel, DNA and gene editing explained</span></a></li>
+<li><a href="{{ '/crispr-gene-editing/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">CRISPR Lesson</span><span class="article-branch-link-heading">CRISPR gene editing: what it can and cannot settle</span></a></li>
 <li><a href="{{ '/mendels-pea-crosses-what-punnett-squares/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Mendel Lesson</span><span class="article-branch-link-heading">Mendel&#x27;s pea crosses: what Punnett squares can predict</span></a></li>
-<li><a href="{{ '/genetics-glossary-alleles-genotypes/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Glossary</span><span class="article-branch-link-heading">Genetics glossary: alleles, genotypes and CRISPR explained</span></a></li>
 </ul>
 </section>
 </div>
 </aside>
 <!-- HIERARCHY_NAV_END -->
+
+
+
+<figure class="article-media-figure article-media-figure-overview"><img src="{{ "/assets/images/Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653-overview.webp" | relative_url }}" alt="Overview image for Self Test" width="1344" height="768" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustrative overview</span></figcaption></figure>
 
 ## Introduction {#introduction}
 
@@ -580,16 +591,15 @@ Use the table below to turn your score into a next step.
 | If you missed questions mainly in… | Revisit… |
 |---|---|
 | Q1–Q4 | Dominant and recessive alleles, heterozygous crosses, Punnett squares and probability |
-| --- | --- |
 | Q5–Q9 | DNA bases, mutation, chromosomes, genotype versus phenotype and pedigree reasoning |
-| --- | --- |
 | Q10–Q12 | The definition of genetic engineering, the limits of gene editing and the difference between technical and ethical questions |
 
-|<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653-Illustration-3-dark.svg" | relative_url }}" alt="CRISPR Technology Ethical Evaluation" data-theme-src-dark="{{ "/assets/images/Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653-Illustration-3-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653-Illustration-3-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 3</span><span class="article-media-caption-text">CRISPR Technology Ethical Evaluation</span></figcaption></figure> |  |
-| --- | --- | --- | --- | --- |
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/6-imA51Qk0M" title="Gene Editing &amp; The Future of Genetics | FULL DEBATE | Doha Debates" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=6-imA51Qk0M" target="_blank" rel="noopener noreferrer">Gene Editing &amp; The Future of Genetics | FULL DEBATE | Doha Debates</a></p><p class="youtube-embed-meta">Channel: Doha Debates</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=6-imA51Qk0M" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=6-imA51Qk0M">Open on YouTube</a></p></div></div></div>
+<figure class="article-media-figure article-media-figure-illustration"><img src="{{ "/assets/images/Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653-Illustration-3-dark.svg" | relative_url }}" alt="CRISPR Technology Ethical Evaluation" data-theme-src-dark="{{ "/assets/images/Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653-Illustration-3-dark.svg" | relative_url }}" data-theme-src-light="{{ "/assets/images/Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653-Illustration-3-light.svg" | relative_url }}" width="1920" height="1080" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustration 3</span><span class="article-media-caption-text">CRISPR Technology Ethical Evaluation</span></figcaption></figure>
+
+
+
 
 ## What your mistakes are telling you {#what-your-mistakes-are-telling-you}
 
@@ -599,7 +609,6 @@ A wrong answer is most useful when you can name the type of error. If you lost m
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback youtube-embed-link-only"><div class="youtube-embed-card"><div class="youtube-embed-link-panel"><span class="youtube-embed-link-kicker">YouTube</span><a href="https://www.youtube.com/watch?v=_o-n5UfAJ6k" target="_blank" rel="noopener noreferrer">GATE &amp; SET | GENETICS | Lecture 1 - Introduction to Genetics</a></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=_o-n5UfAJ6k" target="_blank" rel="noopener noreferrer">GATE &amp; SET | GENETICS | Lecture 1 - Introduction to Genetics</a></p><p class="youtube-embed-meta">Channel: GATE &amp; SET IFAS: Biotechnology, Life Science &amp; EY</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=_o-n5UfAJ6k" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=_o-n5UfAJ6k">Open on YouTube</a></p></div></div></div>
 
 
 
@@ -611,7 +620,6 @@ The questions and model answers draw on OpenStax *Biology 2e* chapters 12.1–12
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/MdPh7dWcasc" title="Gregor Mendel Explained: How Pea Plants Revealed the Laws of Heredity" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=MdPh7dWcasc" target="_blank" rel="noopener noreferrer">Gregor Mendel Explained: How Pea Plants Revealed the Laws of Heredity</a></p><p class="youtube-embed-meta">Channel: Genetics Explained Simply</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=MdPh7dWcasc" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=MdPh7dWcasc">Open on YouTube</a></p></div></div></div>
 
 
 <section class="further-reading-section" data-page-toc-exclude data-ebay-localized-links data-ebay-visual-market="EBAY_GB" aria-labelledby="merchant-block-title" data-commerce-family="ebay">
@@ -926,13 +934,13 @@ The questions and model answers draw on OpenStax *Biology 2e* chapters 12.1–12
 
 ## Endnotes {#endnotes}
 
-1.<a id="endnote-1"></a> National Human Genome Research Institute, “Talking Glossary of Genetic Terms,” [https://www.genome.gov/genetics-glossary](https://www.genome.gov/genetics-glossary), accessed 25 December 2026.
-2.<a id="endnote-2"></a> OpenStax, *Biology 2e*, “12.1 Mendel’s Experiments and the Laws of Probability,” [https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability](https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability), accessed 25 December 2026.
-3.<a id="endnote-3"></a> OpenStax, *Biology 2e*, “12.2 Characteristics and Traits,” [https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits](https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits), accessed 25 December 2026.
-4.<a id="endnote-4"></a> OpenStax, *Biology 2e*, “12.3 Laws of Inheritance,” [https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance](https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance), accessed 25 December 2026.
-5.<a id="endnote-5"></a> National Human Genome Research Institute, “What is genome editing?,” [https://www.genome.gov/about-genomics/policy-issues/what-is-Genome-Editing](https://www.genome.gov/about-genomics/policy-issues/what-is-Genome-Editing), accessed 25 December 2026.
-6.<a id="endnote-6"></a> National Human Genome Research Institute, “How Does Genome Editing Work?,” [https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works](https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works), accessed 25 December 2026.
-7.<a id="endnote-7"></a> World Health Organization, “Human genome editing,” [https://www.who.int/health-topics/human-genome-editing](https://www.who.int/health-topics/human-genome-editing), accessed 25 December 2026.
-8.<a id="endnote-8"></a> National Academy of Medicine, National Academy of Sciences, and the Royal Society, *Heritable Human Genome Editing* (2020), [https://www.nationalacademies.org/read/25665](https://www.nationalacademies.org/read/25665), accessed 25 December 2026.
-9.<a id="endnote-9"></a> The Nobel Prize, “The Nobel Prize in Chemistry 2020,” [https://www.nobelprize.org/prizes/chemistry/2020/press-release/](https://www.nobelprize.org/prizes/chemistry/2020/press-release/), accessed 25 December 2026.
-10.<a id="endnote-10"></a> OpenStax, *Biology 2e*, “12 Introduction,” [https://openstax.org/books/biology-2e/pages/12-introduction](https://openstax.org/books/biology-2e/pages/12-introduction), accessed 25 December 2026.
+1. <a id="endnote-1"></a> National Human Genome Research Institute, “Talking Glossary of Genetic Terms,” [https://www.genome.gov/genetics-glossary](https://www.genome.gov/genetics-glossary), accessed 25 December 2026.
+2. <a id="endnote-2"></a> OpenStax, *Biology 2e*, “12.1 Mendel’s Experiments and the Laws of Probability,” [https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability](https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability), accessed 25 December 2026.
+3. <a id="endnote-3"></a> OpenStax, *Biology 2e*, “12.2 Characteristics and Traits,” [https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits](https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits), accessed 25 December 2026.
+4. <a id="endnote-4"></a> OpenStax, *Biology 2e*, “12.3 Laws of Inheritance,” [https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance](https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance), accessed 25 December 2026.
+5. <a id="endnote-5"></a> National Human Genome Research Institute, “What is genome editing?,” [https://www.genome.gov/about-genomics/policy-issues/what-is-Genome-Editing](https://www.genome.gov/about-genomics/policy-issues/what-is-Genome-Editing), accessed 25 December 2026.
+6. <a id="endnote-6"></a> National Human Genome Research Institute, “How Does Genome Editing Work?,” [https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works](https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works), accessed 25 December 2026.
+7. <a id="endnote-7"></a> World Health Organization, “Human genome editing,” [https://www.who.int/health-topics/human-genome-editing](https://www.who.int/health-topics/human-genome-editing), accessed 25 December 2026.
+8. <a id="endnote-8"></a> National Academy of Medicine, National Academy of Sciences, and the Royal Society, *Heritable Human Genome Editing* (2020), [https://www.nationalacademies.org/read/25665](https://www.nationalacademies.org/read/25665), accessed 25 December 2026.
+9. <a id="endnote-9"></a> The Nobel Prize, “The Nobel Prize in Chemistry 2020,” [https://www.nobelprize.org/prizes/chemistry/2020/press-release/](https://www.nobelprize.org/prizes/chemistry/2020/press-release/), accessed 25 December 2026.
+10. <a id="endnote-10"></a> OpenStax, *Biology 2e*, “12 Introduction,” [https://openstax.org/books/biology-2e/pages/12-introduction](https://openstax.org/books/biology-2e/pages/12-introduction), accessed 25 December 2026.

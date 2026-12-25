@@ -459,8 +459,8 @@ toc_items:
   id: endnotes
 has_inline_related_reports_panel: true
 branch_nav_suppressed: false
-date: '2026-12-25 06:00:23'
-last_modified_at: '2026-12-25 06:00:23'
+date: '2026-12-25 11:59:44'
+last_modified_at: '2026-12-25 11:59:44'
 header:
   og_image: /assets/images/Genetics_and_heredity_from_Mendel_b1954e-overview-social-3be5dd28e4.jpg
   preview_image: /assets/images/Genetics_and_heredity_from_Mendel_b1954e-overview.webp
@@ -475,10 +475,11 @@ archetype: educational
 page_role: overview
 role_data:
   summary: 'Genetics is the study of genes, genetic variation and heredity: how biological information is passed from one generation to the next and how it helps shape an organism’s traits. The field’s central insight is that inheritance comes in discrete units, written in a chemical code that nearly all living things read in the same way. That idea runs from Gregor Mendel’s pea experiments in the nineteenth century to today’s…'
+  intro: 'Genetics is the study of genes, genetic variation and heredity: how biological information is passed from one generation to the next and how it helps shape an organism’s traits. The field’s central insight is that inheritance comes in discrete units, written in a chemical code that nearly all living things read in the same way. That idea runs from Gregor Mendel’s pea experiments in the nineteenth century to today’s…'
   heading: How heredity works from Mendel's peas to CRISPR
 source_count: 13
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 2026-12-25</span></p>
 
 <!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search retrieval=enabled sources=16 grounding=retrieved citations=from-retrieved-sources -->
 
@@ -486,7 +487,6 @@ source_count: 13
 
 <figure class="article-media-figure article-media-figure-overview"><img src="{{ "/assets/images/Genetics_and_heredity_from_Mendel_b1954e-overview.webp" | relative_url }}" alt="Overview image for Genetics and heredity from Mendel to gene editing" width="1344" height="768" loading="lazy" decoding="async" fetchpriority="low"><figcaption class="article-media-caption"><span class="article-media-caption-label">Illustrative overview</span></figcaption></figure>
 
-| --- | --- |
 ## [Learning path]({{ 'genetics-learning-path-from-mendels-peas/' | relative_url }}): five stages from peas to CRISPR
 
 The sequence below is designed for self-paced study. It assumes only basic school biology and confidence with simple fractions and percentages. Each stage ends with a concrete outcome, so a learner can check progress before moving on.
@@ -494,9 +494,7 @@ The sequence below is designed for self-paced study. It assumes only basic schoo
 | Stage | Main focus | Prerequisites | Estimated study time | Outcome |
 |---|---|---|---|---|
 | 1 | Mendel’s pea crosses, alleles and Punnett squares | Basic cell biology; fractions | 2–3 hours | Predict genotype and phenotype ratios in simple crosses |
-| --- | --- | --- | --- | --- |
 | 2 | DNA, chromosomes, genes and gene expression | Stage 1 | 3 hours | Explain how a gene becomes a trait, and why the same gene can have different effects |
-| --- | --- | --- | --- | --- |
 | 3 | Inheritance patterns and pedigree reading | Stages 1–2 | 3–4 hours | Recognise non-simple inheritance and interpret simple pedigrees |
 | 4 | Mutation, variation and population thinking | Stages 1–3 | 2–3 hours | Explain why variation persists and how allele frequencies can change |
 | 5 | Gene editing with CRISPR and its limits | Stages 1–4 | 2–3 hours | Evaluate claims about gene editing and distinguish technical from ethical questions |
@@ -541,7 +539,6 @@ The central idea is that traits are controlled by discrete “factors” that we
 | | T | t |
 |---|---|---|
 | T | TT | Tt |
-| --- | --- | --- |
 | t | Tt | tt |
 
 The genotype ratio is 1 TT: 2 Tt: 1 tt. The phenotype ratio is 3 tall: 1 short. So the probability that an offspring is short is 1/4, or 25%; the probability that it is tall is 3/4, or 75%. These are probabilities for each offspring, not guarantees for a small family.
@@ -605,9 +602,7 @@ Definitions below follow standard usage in the sources cited above<span class="c
 | Term | Plain-language definition |
 |---|---|
 | Gene | A segment of DNA that carries information used to make a functional product, usually a protein or RNA. |
-| --- | --- |
 | Allele | One of the alternative versions of a gene. |
-| --- | --- |
 | Genotype | The combination of alleles an organism carries for a gene or set of genes. |
 | Phenotype | The observable or measurable trait of an organism. |
 | Dominant | An allele that masks the effect of a recessive allele in a heterozygote. |
@@ -625,7 +620,7 @@ Definitions below follow standard usage in the sources cited above<span class="c
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/tMNxSgETeAY" title="#genetics #inheritance #english" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=tMNxSgETeAY" target="_blank" rel="noopener noreferrer">#genetics #inheritance #english</a></p><p class="youtube-embed-meta">Channel: Online edu.Center</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=tMNxSgETeAY" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=tMNxSgETeAY">Open on YouTube</a></p></div></div></div>
+<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/lyoeohPoNH4" title="Foundations of Genetics: From Mendel&#x27;s Laws to CRISPR &amp; DNA Profiling" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=lyoeohPoNH4" target="_blank" rel="noopener noreferrer">Foundations of Genetics: From Mendel&#x27;s Laws to CRISPR &amp; DNA Profiling</a></p><p class="youtube-embed-meta">Channel: Complex_podcast</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=lyoeohPoNH4" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=lyoeohPoNH4">Open on YouTube</a></p></div></div></div>
 
 ## Check your understanding {#check-your-understanding}
 
@@ -664,7 +659,7 @@ Answer: yes. Explanation: some non-coding regions do not change a protein sequen
 
 
 
-<div class="youtube-embed-container youtube-embed-fallback"><div class="youtube-embed-card"><div class="youtube-embed-frame"><iframe src="https://www.youtube-nocookie.com/embed/lyoeohPoNH4" title="Foundations of Genetics: From Mendel&#x27;s Laws to CRISPR &amp; DNA Profiling" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=lyoeohPoNH4" target="_blank" rel="noopener noreferrer">Foundations of Genetics: From Mendel&#x27;s Laws to CRISPR &amp; DNA Profiling</a></p><p class="youtube-embed-meta">Channel: Complex_podcast</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=lyoeohPoNH4" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=lyoeohPoNH4">Open on YouTube</a></p></div></div></div>
+<div class="youtube-embed-container youtube-embed-fallback youtube-embed-link-only"><div class="youtube-embed-card"><div class="youtube-embed-link-panel"><span class="youtube-embed-link-kicker">YouTube</span><a href="https://www.youtube.com/watch?v=a5-HKCKDVn8" target="_blank" rel="noopener noreferrer">🧬 The Gene: From Mendel to CRISPR</a></div><div class="youtube-embed-footer"><p class="youtube-embed-title"><a href="https://www.youtube.com/watch?v=a5-HKCKDVn8" target="_blank" rel="noopener noreferrer">🧬 The Gene: From Mendel to CRISPR</a></p><p class="youtube-embed-meta">Channel: BioLogic Classroom</p><p class="youtube-embed-actions"><a class="youtube-embed-watch-link" href="https://www.youtube.com/watch?v=a5-HKCKDVn8" target="_blank" rel="noopener noreferrer" title="https://www.youtube.com/watch?v=a5-HKCKDVn8">Open on YouTube</a></p></div></div></div>
 
 
 <section class="further-reading-section" data-page-toc-exclude data-ebay-localized-links data-ebay-visual-market="EBAY_GB" aria-labelledby="merchant-block-title" data-commerce-family="ebay">
@@ -979,16 +974,16 @@ Answer: yes. Explanation: some non-coding regions do not change a protein sequen
 
 ## Endnotes {#endnotes}
 
-1.<a id="endnote-1"></a> National Human Genome Research Institute, “Talking Glossary of Genetic Terms,” [https://www.genome.gov/genetics-glossary](https://www.genome.gov/genetics-glossary), accessed 25 December 2026.
-2.<a id="endnote-2"></a> OpenStax, *Biology 2e*, “12 Introduction,” [https://openstax.org/books/biology-2e/pages/12-introduction](https://openstax.org/books/biology-2e/pages/12-introduction), accessed 25 December 2026.
-3.<a id="endnote-3"></a> OpenStax, *Biology 2e*, “12.1 Mendel’s Experiments and the Laws of Probability,” [https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability](https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability), accessed 25 December 2026.
-4.<a id="endnote-4"></a> Schwarzbach, E. et al., “Gregor J. Mendel – genetics founding father,” *Czech Journal of Genetics and Plant Breeding*, [http://cjgpb.agriculturejournals.cz/artkey/cjg-201402-0002\_gregor-j-mendel-genetics-founding-father.php](http://cjgpb.agriculturejournals.cz/artkey/cjg-201402-0002_gregor-j-mendel-genetics-founding-father.php), accessed 25 December 2026.
-5.<a id="endnote-5"></a> van Dijk, P. J. et al., “The Full Breadth of Mendel’s Genetics,” *Genetics* (PMC), [https://pmc.ncbi.nlm.nih.gov/articles/PMC5161265/](https://pmc.ncbi.nlm.nih.gov/articles/PMC5161265/), accessed 25 December 2026.
-6.<a id="endnote-6"></a> National Human Genome Research Institute, “How Does Genome Editing Work?,” [https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works](https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works), accessed 25 December 2026.
-7.<a id="endnote-7"></a> World Health Organization, “Human genome editing,” [https://www.who.int/health-topics/human-genome-editing](https://www.who.int/health-topics/human-genome-editing), accessed 25 December 2026.
-8.<a id="endnote-8"></a> OpenStax, *Biology 2e*, “12.3 Laws of Inheritance,” [https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance](https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance), accessed 25 December 2026.
-9.<a id="endnote-9"></a> “From Mendel’s discovery on pea to today’s plant genetics and breeding: Commemorating the 150th anniversary of the reading of Mendel’s discovery,” Murdoch University Research Portal, [https://researchportal.murdoch.edu.au/esploro/outputs/journalArticle/From-Mendels-discovery-on-pea-to/991005542096707891](https://researchportal.murdoch.edu.au/esploro/outputs/journalArticle/From-Mendels-discovery-on-pea-to/991005542096707891), accessed 25 December 2026.
-10.<a id="endnote-10"></a> Cambridge University Press, “Fungal Genetics: From Gene Segregation to Gene Editing,” [https://www.cambridge.org/highereducation/books/21st-century-guidebook-to-fungi/E0C1FCB9FFCF89CFB11EF0CACA1CD436](https://www.cambridge.org/highereducation/books/21st-century-guidebook-to-fungi/E0C1FCB9FFCF89CFB11EF0CACA1CD436), accessed 25 December 2026.
-11.<a id="endnote-11"></a> “Gregor Johann Mendel and the development of modern evolutionary biology,” *PNAS* (PMC), [https://pmc.ncbi.nlm.nih.gov/articles/PMC9335310/](https://pmc.ncbi.nlm.nih.gov/articles/PMC9335310/), accessed 25 December 2026.
-12.<a id="endnote-12"></a> National Academy of Medicine, National Academy of Sciences, and the Royal Society, *Heritable Human Genome Editing* (2020), [https://www.nationalacademies.org/read/25665](https://www.nationalacademies.org/read/25665), accessed 25 December 2026.
-13.<a id="endnote-13"></a> The Nobel Prize, “The Nobel Prize in Chemistry 2020,” [https://www.nobelprize.org/prizes/chemistry/2020/press-release/](https://www.nobelprize.org/prizes/chemistry/2020/press-release/), accessed 25 December 2026.
+1. <a id="endnote-1"></a> National Human Genome Research Institute, “Talking Glossary of Genetic Terms,” [https://www.genome.gov/genetics-glossary](https://www.genome.gov/genetics-glossary), accessed 25 December 2026.
+2. <a id="endnote-2"></a> OpenStax, *Biology 2e*, “12 Introduction,” [https://openstax.org/books/biology-2e/pages/12-introduction](https://openstax.org/books/biology-2e/pages/12-introduction), accessed 25 December 2026.
+3. <a id="endnote-3"></a> OpenStax, *Biology 2e*, “12.1 Mendel’s Experiments and the Laws of Probability,” [https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability](https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability), accessed 25 December 2026.
+4. <a id="endnote-4"></a> Schwarzbach, E. et al., “Gregor J. Mendel – genetics founding father,” *Czech Journal of Genetics and Plant Breeding*, [http://cjgpb.agriculturejournals.cz/artkey/cjg-201402-0002\_gregor-j-mendel-genetics-founding-father.php](http://cjgpb.agriculturejournals.cz/artkey/cjg-201402-0002_gregor-j-mendel-genetics-founding-father.php), accessed 25 December 2026.
+5. <a id="endnote-5"></a> van Dijk, P. J. et al., “The Full Breadth of Mendel’s Genetics,” *Genetics* (PMC), [https://pmc.ncbi.nlm.nih.gov/articles/PMC5161265/](https://pmc.ncbi.nlm.nih.gov/articles/PMC5161265/), accessed 25 December 2026.
+6. <a id="endnote-6"></a> National Human Genome Research Institute, “How Does Genome Editing Work?,” [https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works](https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works), accessed 25 December 2026.
+7. <a id="endnote-7"></a> World Health Organization, “Human genome editing,” [https://www.who.int/health-topics/human-genome-editing](https://www.who.int/health-topics/human-genome-editing), accessed 25 December 2026.
+8. <a id="endnote-8"></a> OpenStax, *Biology 2e*, “12.3 Laws of Inheritance,” [https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance](https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance), accessed 25 December 2026.
+9. <a id="endnote-9"></a> “From Mendel’s discovery on pea to today’s plant genetics and breeding: Commemorating the 150th anniversary of the reading of Mendel’s discovery,” Murdoch University Research Portal, [https://researchportal.murdoch.edu.au/esploro/outputs/journalArticle/From-Mendels-discovery-on-pea-to/991005542096707891](https://researchportal.murdoch.edu.au/esploro/outputs/journalArticle/From-Mendels-discovery-on-pea-to/991005542096707891), accessed 25 December 2026.
+10. <a id="endnote-10"></a> Cambridge University Press, “Fungal Genetics: From Gene Segregation to Gene Editing,” [https://www.cambridge.org/highereducation/books/21st-century-guidebook-to-fungi/E0C1FCB9FFCF89CFB11EF0CACA1CD436](https://www.cambridge.org/highereducation/books/21st-century-guidebook-to-fungi/E0C1FCB9FFCF89CFB11EF0CACA1CD436), accessed 25 December 2026.
+11. <a id="endnote-11"></a> “Gregor Johann Mendel and the development of modern evolutionary biology,” *PNAS* (PMC), [https://pmc.ncbi.nlm.nih.gov/articles/PMC9335310/](https://pmc.ncbi.nlm.nih.gov/articles/PMC9335310/), accessed 25 December 2026.
+12. <a id="endnote-12"></a> National Academy of Medicine, National Academy of Sciences, and the Royal Society, *Heritable Human Genome Editing* (2020), [https://www.nationalacademies.org/read/25665](https://www.nationalacademies.org/read/25665), accessed 25 December 2026.
+13. <a id="endnote-13"></a> The Nobel Prize, “The Nobel Prize in Chemistry 2020,” [https://www.nobelprize.org/prizes/chemistry/2020/press-release/](https://www.nobelprize.org/prizes/chemistry/2020/press-release/), accessed 25 December 2026.

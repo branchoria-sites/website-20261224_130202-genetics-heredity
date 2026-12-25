@@ -4,19 +4,19 @@
    "id": "/genetics-and-heredity-from-mendel/",
    "label": "How heredity works from Mendel's peas to CRISPR",
    "kind": "page",
-   "words": 2729
+   "words": 2677
   },
   {
    "id": "/crispr-gene-editing/",
    "label": "CRISPR gene editing: what it can and cannot settle",
    "kind": "page",
-   "words": 2053
+   "words": 2043
   },
   {
    "id": "/self-test/",
    "label": "Check your understanding: genetics questions and explained answers",
    "kind": "page",
-   "words": 511
+   "words": 501
   },
   {
    "id": "/further-reading-mendel-dna-and-gene/",
@@ -28,19 +28,19 @@
    "id": "/genetics-glossary-alleles-genotypes/",
    "label": "Genetics glossary: alleles, genotypes and CRISPR explained",
    "kind": "page",
-   "words": 1237
+   "words": 1207
   },
   {
    "id": "/genetics-learning-path-from-mendels-peas/",
    "label": "Genetics learning path: from Mendel's peas to CRISPR",
    "kind": "page",
-   "words": 1725
+   "words": 1703
   },
   {
    "id": "/mendels-pea-crosses-what-punnett-squares/",
    "label": "Mendel's pea crosses: what Punnett squares can predict",
    "kind": "page",
-   "words": 1650
+   "words": 1626
   }
  ],
  "edges": [
@@ -1287,11 +1287,6 @@
   {
    "source": "/mendels-pea-crosses-what-punnett-squares/",
    "target": "/genetics-learning-path-from-mendels-peas/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/mendels-pea-crosses-what-punnett-squares/",
-   "target": "/self-test/",
    "kind": "links_to"
   },
   {

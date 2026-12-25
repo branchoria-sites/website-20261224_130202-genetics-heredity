@@ -450,9 +450,9 @@ sibling_links:
 branch_preview_limit: 99
 up_link:
   basename: Genetics_and_heredity_from_Mendel_b1954e
-  title: How heredity works from Mendel's peas to CRISPR
+  title: Genetics and heredity from Mendel to gene editing
   permalink: /genetics-and-heredity-from-mendel/
-  short_title: How heredity works from Mendel's peas to CRISPR
+  short_title: Genetics and heredity from Mendel to gene editing
   heading_title: How heredity works from Mendel's peas to CRISPR
 toc_items:
 - level: 2
@@ -502,8 +502,8 @@ next_link:
   permalink: /self-test/
   short_title: Self Test
   heading_title: 'Check your understanding: genetics questions and explained answers'
-date: '2026-12-25 06:00:56'
-last_modified_at: '2026-12-25 06:00:56'
+date: '2026-12-25 12:00:21'
+last_modified_at: '2026-12-25 12:00:21'
 header:
   og_image: /assets/images/Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133-overview-social-2346b1935a.jpg
   preview_image: /assets/images/Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133-overview.webp
@@ -514,6 +514,17 @@ image: /assets/images/Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_sq
 share_hook: Objectives and Mendel's experimental design
 social_card_layout: image
 social_image_alt: 'Preview card for "Mendel''s pea crosses: what Punnett squares can predict", with the selected article image beside the title.'
+overview_data:
+  key_facts:
+  - Choose letters. Use an uppercase letter for the dominant allele and the matching lowercase letter for the recessive allele.
+  - Write the parental genotypes. For example, Tt means one tall allele and one short allele.
+  - List the gametes. Each gamete carries one allele from each parent, not both.
+  - Fill the grid and count. Put one parent’s gametes across the top and the other’s down the side, combine them in each cell, then count genotypes and phenotypes separately.
+  - explain how Mendel’s pea crosses challenged the idea that inherited traits simply blend;
+  - define gene, allele, dominant, recessive, genotype, phenotype, homozygous and heterozygous;
+  summary: 'To predict the offspring of a simple single-gene cross, give each allele a letter, write both parental genotypes, list the one-allele gametes each parent can make, fill a grid with every possible combination, and count the resulting genotypes and phenotypes. For a cross between two heterozygous tall pea plants (Tt × Tt), the expected genotype ratio is 1 TT: 2 Tt: 1 tt and the phenotype ratio is 3 tall: 1 short, so…'
+  intro: 'To predict the offspring of a simple single-gene cross, give each allele a letter, write both parental genotypes, list the one-allele gametes each parent can make, fill a grid with every possible combination, and count the resulting genotypes and phenotypes. For a cross between two heterozygous tall pea plants (Tt × Tt), the expected genotype ratio is 1 TT: 2 Tt: 1 tt and the phenotype ratio is 3 tall: 1 short, so…'
+  heading: 'Mendel''s pea crosses: what Punnett squares can predict'
 archetype: educational
 page_role: glossary
 role_data:
@@ -558,7 +569,7 @@ role_data:
   heading: 'Mendel''s pea crosses: what Punnett squares can predict'
 source_count: 11
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 2026-12-25</span></p>
 
 <!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search retrieval=enabled sources=12 grounding=retrieved citations=from-retrieved-sources -->
 
@@ -575,6 +586,10 @@ To predict the offspring of a simple single-gene cross, give each allele a lette
 ## The four-step method {#the-four-step-method}
 
 1. **Choose letters.** Use an uppercase letter for the dominant allele and the matching lowercase letter for the recessive allele.
+2. **Write the parental genotypes.** For example, Tt means one tall allele and one short allele.
+3. **List the gametes.** Each gamete carries one allele from each parent, not both<span class="citation-chip-wrap"><a class="citation-chip" href="https://openstax.org/books/biology-2e/pages/12-introduction" target="_blank" rel="noopener noreferrer nofollow" aria-label="[10] View source: OpenStax, *Biology 2e*, “12 Introduction,” https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026">[10]</a><span class="citation-popover" role="note"><span class="citation-popover-source">OpenStax, *Biology 2e*, “12 Introduction,” https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>.
+4. **Fill the grid and count.** Put one parent’s gametes across the top and the other’s down the side, combine them in each cell, then count genotypes and phenotypes separately<span class="citation-chip-wrap"><a class="citation-chip" href="https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: OpenStax, *Biology 2e*, “12.1 Mendel’s Experiments and the Laws of Probability,” https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability , accessed 25 December 2026">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">OpenStax, *Biology 2e*, “12.1 Mendel’s Experiments and the Laws of Probability,” https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability , accessed 25 December 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance" target="_blank" rel="noopener noreferrer nofollow" aria-label="[4] View source: OpenStax, *Biology 2e*, “12.3 Laws of Inheritance,” https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance , accessed 25 December 2026">[4]</a><span class="citation-popover" role="note"><span class="citation-popover-source">OpenStax, *Biology 2e*, “12.3 Laws of Inheritance,” https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance , accessed 25 December 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>.
+
 
 
 <!-- HIERARCHY_NAV_START -->
@@ -585,20 +600,16 @@ To predict the offspring of a simple single-gene cross, give each allele a lette
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this section</h3>
 <ul>
-<li><a href="{{ '/genetics-and-heredity-from-mendel/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Genetics and heredity from Mendel to gene editing</span><span class="article-branch-link-heading">How heredity works from Mendel&#x27;s peas to CRISPR</span></a></li>
-<li><a href="{{ '/genetics-learning-path-from-mendels-peas/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Learning Path</span><span class="article-branch-link-heading">Genetics learning path: from Mendel&#x27;s peas to CRISPR</span></a></li>
+<li><a href="{{ '/genetics-glossary-alleles-genotypes/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Glossary</span><span class="article-branch-link-heading">Genetics glossary: alleles, genotypes and CRISPR explained</span></a></li>
 <li><a href="{{ '/crispr-gene-editing/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">CRISPR Lesson</span><span class="article-branch-link-heading">CRISPR gene editing: what it can and cannot settle</span></a></li>
+<li><a href="{{ '/genetics-and-heredity-from-mendel/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Genetics and heredity from Mendel to gene editing</span><span class="article-branch-link-heading">How heredity works from Mendel&#x27;s peas to CRISPR</span></a></li>
 <li><a href="{{ '/further-reading-mendel-dna-and-gene/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Further Reading</span><span class="article-branch-link-heading">Further reading: Mendel, DNA and gene editing explained</span></a></li>
-<li><a href="{{ '/self-test/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Self Test</span><span class="article-branch-link-heading">Check your understanding: genetics questions and explained answers</span></a></li>
+<li><a href="{{ '/genetics-learning-path-from-mendels-peas/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Learning Path</span><span class="article-branch-link-heading">Genetics learning path: from Mendel&#x27;s peas to CRISPR</span></a></li>
 </ul>
 </section>
 </div>
 </aside>
 <!-- HIERARCHY_NAV_END -->
-
-2. **Write the parental genotypes.** For example, Tt means one tall allele and one short allele.
-3. **List the gametes.** Each gamete carries one allele from each parent, not both<span class="citation-chip-wrap"><a class="citation-chip" href="https://openstax.org/books/biology-2e/pages/12-introduction" target="_blank" rel="noopener noreferrer nofollow" aria-label="[10] View source: OpenStax, *Biology 2e*, “12 Introduction,” https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026">[10]</a><span class="citation-popover" role="note"><span class="citation-popover-source">OpenStax, *Biology 2e*, “12 Introduction,” https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>.
-4. **Fill the grid and count.** Put one parent’s gametes across the top and the other’s down the side, combine them in each cell, then count genotypes and phenotypes separately<span class="citation-chip-wrap"><a class="citation-chip" href="https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: OpenStax, *Biology 2e*, “12.1 Mendel’s Experiments and the Laws of Probability,” https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability , accessed 25 December 2026">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">OpenStax, *Biology 2e*, “12.1 Mendel’s Experiments and the Laws of Probability,” https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability , accessed 25 December 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance" target="_blank" rel="noopener noreferrer nofollow" aria-label="[4] View source: OpenStax, *Biology 2e*, “12.3 Laws of Inheritance,” https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance , accessed 25 December 2026">[4]</a><span class="citation-popover" role="note"><span class="citation-popover-source">OpenStax, *Biology 2e*, “12.3 Laws of Inheritance,” https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance , accessed 25 December 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>.
 
 ## What you will be able to do {#what-you-will-be-able-to-do}
 
@@ -633,9 +644,7 @@ A gene is a unit of inheritance; an allele is one version of that gene, such as 
 | Term | Meaning in this lesson |
 |---|---|
 | Gene | A unit of inheritance; Mendel’s “factor”<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nature.com/scitable/topicpage/gregor-mendel-and-the-principles-of-inheritance-593/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: *Nature Education Scitable*">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">*Nature Education Scitable*</span><span class="citation-popover-title">Gregor Mendel and the Principles of Inheritance</span></span></span> |
-| --- | --- |
 | Allele | One alternative version of a gene, such as T or t<span class="citation-chip-wrap"><a class="citation-chip" href="https://www.nature.com/scitable/topicpage/gregor-mendel-and-the-principles-of-inheritance-593/" target="_blank" rel="noopener noreferrer nofollow" aria-label="[2] View source: *Nature Education Scitable*">[2]</a><span class="citation-popover" role="note"><span class="citation-popover-source">*Nature Education Scitable*</span><span class="citation-popover-title">Gregor Mendel and the Principles of Inheritance</span></span></span> |
-| --- | --- |
 | Genotype | The allele combination, for example TT, Tt or tt<span class="citation-chip-wrap"><a class="citation-chip" href="https://openstax.org/books/biology-2e/pages/12-introduction" target="_blank" rel="noopener noreferrer nofollow" aria-label="[10] View source: OpenStax, *Biology 2e*, “12 Introduction,” https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026">[10]</a><span class="citation-popover" role="note"><span class="citation-popover-source">OpenStax, *Biology 2e*, “12 Introduction,” https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span> |
 | Phenotype | The observable trait, such as tall or short<span class="citation-chip-wrap"><a class="citation-chip" href="https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits" target="_blank" rel="noopener noreferrer nofollow" aria-label="[3] View source: OpenStax, *Biology 2e*, “12.2 Characteristics and Traits,” https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits , accessed 25 December 2026">[3]</a><span class="citation-popover" role="note"><span class="citation-popover-source">OpenStax, *Biology 2e*, “12.2 Characteristics and Traits,” https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits , accessed 25 December 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span> |
 | Homozygous | Having two identical alleles, such as TT or tt<span class="citation-chip-wrap"><a class="citation-chip" href="https://openstax.org/books/biology-2e/pages/12-introduction" target="_blank" rel="noopener noreferrer nofollow" aria-label="[10] View source: OpenStax, *Biology 2e*, “12 Introduction,” https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026">[10]</a><span class="citation-popover" role="note"><span class="citation-popover-source">OpenStax, *Biology 2e*, “12 Introduction,” https://openstax.org/books/biology-2e/pages/12-introduction , accessed 25 December 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span> |
@@ -659,7 +668,6 @@ Take pea plant height. T is the dominant tall allele and t is the recessive shor
 | | T | t |
 |---|---|---|
 | **T** | TT | Tt |
-| --- | --- | --- |
 | **t** | Tt | tt |
 
 The four possible combinations are one TT, two Tt and one tt. The genotype ratio is therefore 1 TT: 2 Tt: 1 tt. TT and Tt plants are tall, while tt plants are short, so the phenotype ratio is 3 tall: 1 short<span class="citation-chip-wrap"><a class="citation-chip" href="https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability" target="_blank" rel="noopener noreferrer nofollow" aria-label="[1] View source: OpenStax, *Biology 2e*, “12.1 Mendel’s Experiments and the Laws of Probability,” https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability , accessed 25 December 2026">[1]</a><span class="citation-popover" role="note"><span class="citation-popover-source">OpenStax, *Biology 2e*, “12.1 Mendel’s Experiments and the Laws of Probability,” https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability , accessed 25 December 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span><span class="citation-chip-wrap"><a class="citation-chip" href="https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance" target="_blank" rel="noopener noreferrer nofollow" aria-label="[4] View source: OpenStax, *Biology 2e*, “12.3 Laws of Inheritance,” https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance , accessed 25 December 2026">[4]</a><span class="citation-popover" role="note"><span class="citation-popover-source">OpenStax, *Biology 2e*, “12.3 Laws of Inheritance,” https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance , accessed 25 December 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>.
@@ -679,7 +687,6 @@ Now cross a heterozygous tall plant with a short plant: Tt × tt. The tall paren
 | | t | t |
 |---|---|---|
 | **T** | Tt | Tt |
-| --- | --- | --- |
 | **t** | tt | tt |
 
 The genotype ratio is 1 Tt: 1 tt, and the phenotype ratio is 1 tall: 1 short<span class="citation-chip-wrap"><a class="citation-chip" href="https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance" target="_blank" rel="noopener noreferrer nofollow" aria-label="[4] View source: OpenStax, *Biology 2e*, “12.3 Laws of Inheritance,” https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance , accessed 25 December 2026">[4]</a><span class="citation-popover" role="note"><span class="citation-popover-source">OpenStax, *Biology 2e*, “12.3 Laws of Inheritance,” https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance , accessed 25 December 2026</span><span class="citation-popover-snippet">Source details in endnotes.</span></span></span>. Half the offspring are expected to be tall and half short.
@@ -1045,14 +1052,14 @@ For more practice, the University of Utah worksheet covers the basics of Mendeli
 
 ## Endnotes {#endnotes}
 
-1.<a id="endnote-1"></a> OpenStax, *Biology 2e*, “12.1 Mendel’s Experiments and the Laws of Probability,” [https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability](https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability), accessed 25 December 2026.
-2.<a id="endnote-2"></a> “Gregor Mendel and the Principles of Inheritance,” *Nature Education Scitable*, [https://www.nature.com/scitable/topicpage/gregor-mendel-and-the-principles-of-inheritance-593/](https://www.nature.com/scitable/topicpage/gregor-mendel-and-the-principles-of-inheritance-593/), accessed 25 December 2026.
-3.<a id="endnote-3"></a> OpenStax, *Biology 2e*, “12.2 Characteristics and Traits,” [https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits](https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits), accessed 25 December 2026.
-4.<a id="endnote-4"></a> OpenStax, *Biology 2e*, “12.3 Laws of Inheritance,” [https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance](https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance), accessed 25 December 2026.
-5.<a id="endnote-5"></a> National Human Genome Research Institute, “Talking [Glossary]({{ '/genetics-glossary-alleles-genotypes/' | relative_url }}) of Genetic Terms,” [https://www.genome.gov/genetics-glossary](https://www.genome.gov/genetics-glossary), accessed 25 December 2026.
-6.<a id="endnote-6"></a> “Punnett squares and hybrid crosses: how Mendelians learned their trade by the book,” *BJHS Themes*, [https://www.cambridge.org/core/journals/bjhs-themes/article/punnett-squares-and-hybrid-crosses-how-mendelians-learned-their-trade-by-the-book/18A1CE37A6EE536CC1CE1D4FF6FF3174](https://www.cambridge.org/core/journals/bjhs-themes/article/punnett-squares-and-hybrid-crosses-how-mendelians-learned-their-trade-by-the-book/18A1CE37A6EE536CC1CE1D4FF6FF3174), accessed 25 December 2026.
-7.<a id="endnote-7"></a> National Human Genome Research Institute, “How Does Genome Editing Work?,” [https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works](https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works), accessed 25 December 2026.
-8.<a id="endnote-8"></a> Mendel, G. (1866), “Experiments in Plant Hybridization,” MendelWeb, [http://www.mendelweb.org/MWpaptoc.html](http://www.mendelweb.org/MWpaptoc.html), accessed 25 December 2026.
-9.<a id="endnote-9"></a> “Gregor Mendel: A Private Scientist,” *Nature Education Scitable*, [https://www.nature.com/scitable/topicpage/gregor-mendel-a-private-scientist-6618227/](https://www.nature.com/scitable/topicpage/gregor-mendel-a-private-scientist-6618227/), accessed 25 December 2026.
-10.<a id="endnote-10"></a> OpenStax, *Biology 2e*, “12 Introduction,” [https://openstax.org/books/biology-2e/pages/12-introduction](https://openstax.org/books/biology-2e/pages/12-introduction), accessed 25 December 2026.
-11.<a id="endnote-11"></a> University of Utah Teach.Genetics, “Practice with Punnett Squares,” [https://teach.genetics.utah.edu/content/change/practice-with-punnett-squares/](https://teach.genetics.utah.edu/content/change/practice-with-punnett-squares/), accessed 25 December 2026.
+1. <a id="endnote-1"></a> OpenStax, *Biology 2e*, “12.1 Mendel’s Experiments and the Laws of Probability,” [https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability](https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability), accessed 25 December 2026.
+2. <a id="endnote-2"></a> “Gregor Mendel and the Principles of Inheritance,” *Nature Education Scitable*, [https://www.nature.com/scitable/topicpage/gregor-mendel-and-the-principles-of-inheritance-593/](https://www.nature.com/scitable/topicpage/gregor-mendel-and-the-principles-of-inheritance-593/), accessed 25 December 2026.
+3. <a id="endnote-3"></a> OpenStax, *Biology 2e*, “12.2 Characteristics and Traits,” [https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits](https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits), accessed 25 December 2026.
+4. <a id="endnote-4"></a> OpenStax, *Biology 2e*, “12.3 Laws of Inheritance,” [https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance](https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance), accessed 25 December 2026.
+5. <a id="endnote-5"></a> National Human Genome Research Institute, “Talking [Glossary]({{ '/genetics-glossary-alleles-genotypes/' | relative_url }}) of Genetic Terms,” [https://www.genome.gov/genetics-glossary](https://www.genome.gov/genetics-glossary), accessed 25 December 2026.
+6. <a id="endnote-6"></a> “Punnett squares and hybrid crosses: how Mendelians learned their trade by the book,” *BJHS Themes*, [https://www.cambridge.org/core/journals/bjhs-themes/article/punnett-squares-and-hybrid-crosses-how-mendelians-learned-their-trade-by-the-book/18A1CE37A6EE536CC1CE1D4FF6FF3174](https://www.cambridge.org/core/journals/bjhs-themes/article/punnett-squares-and-hybrid-crosses-how-mendelians-learned-their-trade-by-the-book/18A1CE37A6EE536CC1CE1D4FF6FF3174), accessed 25 December 2026.
+7. <a id="endnote-7"></a> National Human Genome Research Institute, “How Does Genome Editing Work?,” [https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works](https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works), accessed 25 December 2026.
+8. <a id="endnote-8"></a> Mendel, G. (1866), “Experiments in Plant Hybridization,” MendelWeb, [http://www.mendelweb.org/MWpaptoc.html](http://www.mendelweb.org/MWpaptoc.html), accessed 25 December 2026.
+9. <a id="endnote-9"></a> “Gregor Mendel: A Private Scientist,” *Nature Education Scitable*, [https://www.nature.com/scitable/topicpage/gregor-mendel-a-private-scientist-6618227/](https://www.nature.com/scitable/topicpage/gregor-mendel-a-private-scientist-6618227/), accessed 25 December 2026.
+10. <a id="endnote-10"></a> OpenStax, *Biology 2e*, “12 Introduction,” [https://openstax.org/books/biology-2e/pages/12-introduction](https://openstax.org/books/biology-2e/pages/12-introduction), accessed 25 December 2026.
+11. <a id="endnote-11"></a> University of Utah Teach.Genetics, “Practice with Punnett Squares,” [https://teach.genetics.utah.edu/content/change/practice-with-punnett-squares/](https://teach.genetics.utah.edu/content/change/practice-with-punnett-squares/), accessed 25 December 2026.

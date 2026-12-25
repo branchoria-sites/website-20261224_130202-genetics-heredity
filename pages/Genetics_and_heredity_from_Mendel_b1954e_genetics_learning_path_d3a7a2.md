@@ -560,8 +560,8 @@ next_link:
   permalink: /mendels-pea-crosses-what-punnett-squares/
   short_title: Mendel Lesson
   heading_title: 'Mendel''s pea crosses: what Punnett squares can predict'
-date: '2026-12-25 06:00:41'
-last_modified_at: '2026-12-25 06:00:41'
+date: '2026-12-25 12:00:04'
+last_modified_at: '2026-12-25 12:00:04'
 header:
   og_image: /assets/images/Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2-overview-social-6d5d05feea.jpg
   preview_image: /assets/images/Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2-overview.webp
@@ -572,9 +572,13 @@ image: /assets/images/Genetics_and_heredity_from_Mendel_b1954e_genetics_learning
 share_hook: Follow a five-stage study route from pea crosses and Punnett squares to DNA, inheritance patterns, mutation and CRISPR gene editing.
 social_card_layout: image
 social_image_alt: 'Preview card for "Genetics learning path: from Mendel''s peas to CRISPR", with the selected article image beside the title.'
+overview_data:
+  summary: 'Genetics is cumulative: you cannot judge a CRISPR claim without knowing what a gene is, and you cannot explain a gene without knowing how alleles separate at reproduction. This page sets out a five-stage, self-paced route from Mendel''s pea crosses to gene editing, listing the modules in each stage, the prerequisites, estimated study time and the specific task that shows you are ready to move on. The core route runs…'
+  intro: 'Genetics is cumulative: you cannot judge a CRISPR claim without knowing what a gene is, and you cannot explain a gene without knowing how alleles separate at reproduction. This page sets out a five-stage, self-paced route from Mendel''s pea crosses to gene editing, listing the modules in each stage, the prerequisites, estimated study time and the specific task that shows you are ready to move on. The core route runs…'
+  heading: 'Genetics learning path: from Mendel''s peas to CRISPR'
 source_count: 12
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 2026-12-25</span></p>
 
 
 <!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search retrieval=enabled sources=10 grounding=retrieved citations=from-retrieved-sources -->
@@ -615,9 +619,7 @@ The table is the whole path in one view. Each row is a stage you can finish and 
 | Stage | Modules | Prerequisite | Time | Readiness check |
 |---|---|---|---|---|
 | 1: Mendel's crosses and Punnett squares | Mendel's question and blending; monohybrid crosses; test and dihybrid crosses; probability and sampling | Fractions and percentages; sexual reproduction | 3 h | Predict 3:1 and 1:2:1 ratios and explain why small families deviate |
-| --- | --- | --- | --- | --- |
 | 2: DNA, chromosomes and gene expression | DNA structure and base pairing; chromosomes, genes and alleles; transcription and translation; genotype to phenotype | Stage 1 | 4 h | Trace a DNA change to a possible protein and trait effect |
-| --- | --- | --- | --- | --- |
 | 3: Non-Mendelian patterns and pedigrees | Incomplete dominance and codominance; sex-linked inheritance; polygenic traits and environment; pedigree analysis | Stages 1–2 | 4 h | Infer a likely mode of inheritance and state its limits |
 | 4: Mutation, variation and populations | Mutation types and effects; Hardy–Weinberg; selection, drift and migration; heritability | Stages 1–3 | 3 h | Calculate carrier frequency and interpret heritability correctly |
 | 5: CRISPR, limits and ethics | How editing works; somatic versus germline; off-target effects and complex traits; governance and debate | Stages 1–4 | 3 h | Write a balanced two-column assessment of one editing claim |
@@ -998,15 +1000,15 @@ Two honest caveats belong on this page. First, no controlled trial shows that th
 
 ## Endnotes {#endnotes}
 
-1.<a id="endnote-1"></a> National Human Genome Research Institute, “Talking [Glossary]({{ '/genetics-glossary-alleles-genotypes/' | relative_url }}) of Genetic Terms,” [https://www.genome.gov/genetics-glossary](https://www.genome.gov/genetics-glossary), accessed 25 December 2026.
-2.<a id="endnote-2"></a> OpenStax, *Biology 2e*, “12 Introduction,” [https://openstax.org/books/biology-2e/pages/12-introduction](https://openstax.org/books/biology-2e/pages/12-introduction), accessed 25 December 2026.
-3.<a id="endnote-3"></a> LabXchange, “Mendel and More: Exploring Genetics from Chromosome to Phenotype in a New Cluster,” [https://about.labxchange.org/blog/genetics-cluster](https://about.labxchange.org/blog/genetics-cluster), accessed 25 December 2026.
-4.<a id="endnote-4"></a> Kampourakis, K. (2023), “The Path to Genetics,” in *How we Get Mendel Wrong, and Why it Matters*, Taylor & Francis, [https://www.taylorfrancis.com/chapters/mono/10.1201/9781032449067-5/path-genetics-kostas-kampourakis](https://www.taylorfrancis.com/chapters/mono/10.1201/9781032449067-5/path-genetics-kostas-kampourakis), accessed 25 December 2026.
-5.<a id="endnote-5"></a> OpenStax, *Biology 2e*, “12.3 Laws of Inheritance,” [https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance](https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance), accessed 25 December 2026.
-6.<a id="endnote-6"></a> Royal College of Pathologists, “Genetics HSST Curriculum for Clinical Scientists,” [https://www.rcpath.org/static/aa607900-52ef-45ee-8b548d1512958275/Genetics-HSST-Curriculum-for-Clinical-Scientists-incorporating-FRCPath.pdf](https://www.rcpath.org/static/aa607900-52ef-45ee-8b548d1512958275/Genetics-HSST-Curriculum-for-Clinical-Scientists-incorporating-FRCPath.pdf), accessed 25 December 2026.
-7.<a id="endnote-7"></a> OpenStax, *Biology 2e*, “12.1 Mendel’s Experiments and the Laws of Probability,” [https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability](https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability), accessed 25 December 2026.
-8.<a id="endnote-8"></a> National Human Genome Research Institute, “How Does Genome Editing Work?,” [https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works](https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works), accessed 25 December 2026.
-9.<a id="endnote-9"></a> NHS Learning Hub, “Genetics and Genomics — Learning Hub,” [https://learninghub.nhs.uk/catalogue/pathologyportal?nodeId=1881](https://learninghub.nhs.uk/catalogue/pathologyportal?nodeId=1881), accessed 25 December 2026.
-10.<a id="endnote-10"></a> The Nobel Prize, “The Nobel Prize in Chemistry 2020,” [https://www.nobelprize.org/prizes/chemistry/2020/press-release/](https://www.nobelprize.org/prizes/chemistry/2020/press-release/), accessed 25 December 2026.
-11.<a id="endnote-11"></a> OpenStax, *Biology 2e*, “12.2 Characteristics and Traits,” [https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits](https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits), accessed 25 December 2026.
-12.<a id="endnote-12"></a> World Health Organization, “Human genome editing,” [https://www.who.int/health-topics/human-genome-editing](https://www.who.int/health-topics/human-genome-editing), accessed 25 December 2026.
+1. <a id="endnote-1"></a> National Human Genome Research Institute, “Talking [Glossary]({{ '/genetics-glossary-alleles-genotypes/' | relative_url }}) of Genetic Terms,” [https://www.genome.gov/genetics-glossary](https://www.genome.gov/genetics-glossary), accessed 25 December 2026.
+2. <a id="endnote-2"></a> OpenStax, *Biology 2e*, “12 Introduction,” [https://openstax.org/books/biology-2e/pages/12-introduction](https://openstax.org/books/biology-2e/pages/12-introduction), accessed 25 December 2026.
+3. <a id="endnote-3"></a> LabXchange, “Mendel and More: Exploring Genetics from Chromosome to Phenotype in a New Cluster,” [https://about.labxchange.org/blog/genetics-cluster](https://about.labxchange.org/blog/genetics-cluster), accessed 25 December 2026.
+4. <a id="endnote-4"></a> Kampourakis, K. (2023), “The Path to Genetics,” in *How we Get Mendel Wrong, and Why it Matters*, Taylor & Francis, [https://www.taylorfrancis.com/chapters/mono/10.1201/9781032449067-5/path-genetics-kostas-kampourakis](https://www.taylorfrancis.com/chapters/mono/10.1201/9781032449067-5/path-genetics-kostas-kampourakis), accessed 25 December 2026.
+5. <a id="endnote-5"></a> OpenStax, *Biology 2e*, “12.3 Laws of Inheritance,” [https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance](https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance), accessed 25 December 2026.
+6. <a id="endnote-6"></a> Royal College of Pathologists, “Genetics HSST Curriculum for Clinical Scientists,” [https://www.rcpath.org/static/aa607900-52ef-45ee-8b548d1512958275/Genetics-HSST-Curriculum-for-Clinical-Scientists-incorporating-FRCPath.pdf](https://www.rcpath.org/static/aa607900-52ef-45ee-8b548d1512958275/Genetics-HSST-Curriculum-for-Clinical-Scientists-incorporating-FRCPath.pdf), accessed 25 December 2026.
+7. <a id="endnote-7"></a> OpenStax, *Biology 2e*, “12.1 Mendel’s Experiments and the Laws of Probability,” [https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability](https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability), accessed 25 December 2026.
+8. <a id="endnote-8"></a> National Human Genome Research Institute, “How Does Genome Editing Work?,” [https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works](https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works), accessed 25 December 2026.
+9. <a id="endnote-9"></a> NHS Learning Hub, “Genetics and Genomics — Learning Hub,” [https://learninghub.nhs.uk/catalogue/pathologyportal?nodeId=1881](https://learninghub.nhs.uk/catalogue/pathologyportal?nodeId=1881), accessed 25 December 2026.
+10. <a id="endnote-10"></a> The Nobel Prize, “The Nobel Prize in Chemistry 2020,” [https://www.nobelprize.org/prizes/chemistry/2020/press-release/](https://www.nobelprize.org/prizes/chemistry/2020/press-release/), accessed 25 December 2026.
+11. <a id="endnote-11"></a> OpenStax, *Biology 2e*, “12.2 Characteristics and Traits,” [https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits](https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits), accessed 25 December 2026.
+12. <a id="endnote-12"></a> World Health Organization, “Human genome editing,” [https://www.who.int/health-topics/human-genome-editing](https://www.who.int/health-topics/human-genome-editing), accessed 25 December 2026.
