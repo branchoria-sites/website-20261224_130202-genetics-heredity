@@ -5,7 +5,7 @@ page_heading_title: "How heredity works from Mendel's peas to CRISPR"
 heading_title: "How heredity works from Mendel's peas to CRISPR"
 permalink: /
 home: true
-last_modified_at: "2026-12-25 15:10:17"
+last_modified_at: "2026-12-25 22:48:05"
 structured_data_article: false
 homepage_audience_mode: production
 homepage_copy_policy: polished
@@ -26,7 +26,7 @@ ui_strings:
   citation_meta_published: 'Published: {text}'
   citation_meta_accessed: 'Accessed: {text}'
   citation_view_source: 'View source: {text}'
-  citation_snippet_endnote_fallback: Source details in endnotes.
+  citation_snippet_endnote_fallback: See endnote {number}.
   citation_open_source_on: Open source on {text}.
   show_appearance_settings: Show appearance settings
   appearance_menu_moved_here: The appearance menu has moved here.
@@ -379,7 +379,7 @@ social_card_layout: image
 ---
 <section class="home-structure-intro home-structure-intro--public-compact home-structure-intro--branch-explorer" data-home-public-intro>
 <div class="home-structure-intro-copy">
-<p class="home-structure-intro-kicker">Topic guide</p>
+<p class="home-structure-intro-kicker">Course</p>
 <h1 class="home-structure-intro-title">How heredity works from Mendel&#x27;s peas to CRISPR</h1>
 <p class="home-structure-intro-summary">A self-paced genetics course from pea crosses to gene editing.</p>
 <div class="home-structure-actions" aria-label="Homepage starting points">
@@ -396,10 +396,6 @@ social_card_layout: image
 </nav>
 <dl class="home-structure-stats">
 <div class="home-structure-stat">
-<dt>Coverage</dt>
-<dd>1 topic</dd>
-</div>
-<div class="home-structure-stat">
 <dt>Length</dt>
 <dd>7 pages</dd>
 </div>
@@ -414,11 +410,80 @@ social_card_layout: image
 </dl>
 </section>
 
+<section class="ed-home ed-home--educational" data-editorial-home data-editorial-archetype="educational" aria-labelledby="ed-home-title">
+<header class="ed-home-head">
+<h2 class="ed-home-title" id="ed-home-title">A route through the course</h2>
+<p class="ed-home-lede">Follow these steps in order: start with the orientation, work through the lessons, then check your understanding and go further with the reading list.</p>
+</header>
+<ol class="ed-home-route">
+<li class="ed-home-step">
+<article class="ed-home-card">
+<figure class="ed-home-card-media">
+<img src="{{ 'assets/images/Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3-Illustration-1-dark.svg' | relative_url }}" alt="Find annotated books, reviews and primary sources that take you deeper into genetics history, evidence and gene-editing…" loading="lazy" decoding="async">
+</figure>
+<div class="ed-home-card-body">
+<p class="ed-home-step-meta"><span class="ed-home-step-role">Further reading</span></p>
+<h3 class="ed-home-card-title"><a href="{{ '/further-reading-mendel-dna-and-gene/' | relative_url }}">Further reading: Mendel, DNA and gene editing explained</a></h3>
+<p class="ed-home-card-summary">Find annotated books, reviews and primary sources that take you deeper into genetics history, evidence and gene-editing debates.</p>
+</div>
+</article>
+</li>
+<li class="ed-home-step">
+<article class="ed-home-card">
+<figure class="ed-home-card-media">
+<img src="{{ 'assets/images/Genetics_and_heredity_from_Mendel_b1954e-Illustration-1-dark.svg' | relative_url }}" alt="Genetics is the study of genes, genetic variation and heredity: how biological information is passed from one generation to…" loading="lazy" decoding="async">
+</figure>
+<div class="ed-home-card-body">
+<p class="ed-home-step-meta"></p>
+<h3 class="ed-home-card-title"><a href="{{ '/genetics-and-heredity-from-mendel/' | relative_url }}">Genetics and heredity from Mendel to gene editing</a></h3>
+<p class="ed-home-card-summary">Genetics is the study of genes, genetic variation and heredity: how biological information is passed from one generation to the next and how it helps shape an organism’s traits.</p>
+</div>
+</article>
+</li>
+<li class="ed-home-step">
+<article class="ed-home-card">
+<figure class="ed-home-card-media">
+<img src="{{ 'assets/images/Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463-Illustration-1-dark.svg' | relative_url }}" alt="Look up plain-language definitions for alleles, genotypes, chromosomes, gene expression, mutation, pedigrees and CRISPR." loading="lazy" decoding="async">
+</figure>
+<div class="ed-home-card-body">
+<p class="ed-home-step-meta"></p>
+<h3 class="ed-home-card-title"><a href="{{ '/genetics-glossary-alleles-genotypes/' | relative_url }}">Glossary</a></h3>
+<p class="ed-home-card-summary">Look up plain-language definitions for alleles, genotypes, chromosomes, gene expression, mutation, pedigrees and CRISPR.</p>
+</div>
+</article>
+</li>
+<li class="ed-home-step">
+<article class="ed-home-card">
+<figure class="ed-home-card-media">
+<img src="{{ 'assets/images/Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce-Illustration-1-dark.svg' | relative_url }}" alt="See how CRISPR targets DNA, what it can and cannot change, and why heritable human editing remains ethically contested." loading="lazy" decoding="async">
+</figure>
+<div class="ed-home-card-body">
+<p class="ed-home-step-meta"></p>
+<h3 class="ed-home-card-title"><a href="{{ '/crispr-gene-editing/' | relative_url }}">CRISPR Lesson</a></h3>
+<p class="ed-home-card-summary">See how CRISPR targets DNA, what it can and cannot change, and why heritable human editing remains ethically contested.</p>
+</div>
+</article>
+</li>
+<li class="ed-home-step">
+<article class="ed-home-card">
+<figure class="ed-home-card-media">
+<img src="{{ 'assets/images/Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2-Illustration-1-dark.svg' | relative_url }}" alt="Follow a five-stage study route from pea crosses and Punnett squares to DNA, inheritance patterns, mutation and CRISPR gene…" loading="lazy" decoding="async">
+</figure>
+<div class="ed-home-card-body">
+<p class="ed-home-step-meta"></p>
+<h3 class="ed-home-card-title"><a href="{{ '/genetics-learning-path-from-mendels-peas/' | relative_url }}">Learning Path</a></h3>
+<p class="ed-home-card-summary">Follow a five-stage study route from pea crosses and Punnett squares to DNA, inheritance patterns, mutation and CRISPR gene editing.</p>
+</div>
+</article>
+</li>
+</ol>
+</section>
+
 <section class="home-adaptive-home home-adaptive-home--branch-explorer" data-home-archetype="branch-explorer" data-home-level-1-count="1" data-home-level-1-tier="solo" data-home-top-child-tier="balanced" data-home-max-breadth="6" data-home-max-depth="1">
 <section id="home-full-index" class="home-mode-panel is-active home-adaptive-secondary" data-home-mode-panel="vertical" data-home-mode-label="Vertical">
 <section id="home-vertical-view" class="home-hierarchy-band home-vertical-shell" data-home-vertical-map aria-labelledby="home-vertical-heading" data-home-vertical-l1-count="6" data-home-vertical-top-count="1">
 <div class="home-hierarchy-band-head">
-<h2 class="home-band-heading" id="home-vertical-heading">Topic Tree</h2>
+<h2 class="home-band-heading" id="home-vertical-heading">Course contents</h2>
 </div>
 <div class="home-vertical-tree" data-home-vertical-tree>
 <div class="home-vertical-node is-expanded is-locked-open" data-depth="1" data-level="1" data-node-id="node-genetics-and-heredity-from-mendel-b1954e" data-semantic-level="root" data-home-vertical-locked-open="true" id="topic-vertical-genetics-and-heredity-from-mendel-b1954e">
@@ -437,7 +502,7 @@ social_card_layout: image
 </a>
 <span class="ct-node-badge" title="7 pages" aria-label="7 pages">7 pages</span>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'genetics-and-heredity-from-mendel/' | relative_url }}" title="Mendel to CRISPR" aria-label="Browse the topic hub for Mendel to CRISPR">Browse the topic hub for Mendel to CRISPR</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'genetics-and-heredity-from-mendel/' | relative_url }}" title="Mendel to CRISPR" aria-label="See everything in Mendel to CRISPR">See everything in Mendel to CRISPR</a>
 </div>
 </div>
 </div>
@@ -457,7 +522,7 @@ social_card_layout: image
 </span>
 </a>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'crispr-gene-editing/' | relative_url }}" title="CRISPR gene editing: what it can and cannot settle | Mendel to CRISPR" aria-label="Browse the topic hub for CRISPR Lesson">Browse the topic hub for CRISPR Lesson</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'crispr-gene-editing/' | relative_url }}" title="CRISPR gene editing: what it can and cannot settle | Mendel to CRISPR" aria-label="See everything in CRISPR Lesson">See everything in CRISPR Lesson</a>
 </div>
 </div>
 </div>
@@ -477,7 +542,7 @@ social_card_layout: image
 </span>
 </a>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'further-reading-mendel-dna-and-gene/' | relative_url }}" title="Further reading: Mendel, DNA and gene editing explained | Mendel to CRISPR" aria-label="Browse the topic hub for Further Reading">Browse the topic hub for Further Reading</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'further-reading-mendel-dna-and-gene/' | relative_url }}" title="Further reading: Mendel, DNA and gene editing explained | Mendel to CRISPR" aria-label="See everything in Further Reading">See everything in Further Reading</a>
 </div>
 </div>
 </div>
@@ -497,7 +562,7 @@ social_card_layout: image
 </span>
 </a>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'genetics-glossary-alleles-genotypes/' | relative_url }}" title="Genetics glossary: alleles, genotypes and CRISPR explained | Mendel to CRISPR" aria-label="Browse the topic hub for Glossary">Browse the topic hub for Glossary</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'genetics-glossary-alleles-genotypes/' | relative_url }}" title="Genetics glossary: alleles, genotypes and CRISPR explained | Mendel to CRISPR" aria-label="See everything in Glossary">See everything in Glossary</a>
 </div>
 </div>
 </div>
@@ -517,7 +582,7 @@ social_card_layout: image
 </span>
 </a>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'genetics-learning-path-from-mendels-peas/' | relative_url }}" title="Genetics learning path: from Mendel&#x27;s peas to CRISPR | Mendel to CRISPR" aria-label="Browse the topic hub for Learning Path">Browse the topic hub for Learning Path</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'genetics-learning-path-from-mendels-peas/' | relative_url }}" title="Genetics learning path: from Mendel&#x27;s peas to CRISPR | Mendel to CRISPR" aria-label="See everything in Learning Path">See everything in Learning Path</a>
 </div>
 </div>
 </div>
@@ -537,7 +602,7 @@ social_card_layout: image
 </span>
 </a>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'mendels-pea-crosses-what-punnett-squares/' | relative_url }}" title="Mendel&#x27;s pea crosses: what Punnett squares can predict | Mendel to CRISPR" aria-label="Browse the topic hub for Mendel Lesson">Browse the topic hub for Mendel Lesson</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'mendels-pea-crosses-what-punnett-squares/' | relative_url }}" title="Mendel&#x27;s pea crosses: what Punnett squares can predict | Mendel to CRISPR" aria-label="See everything in Mendel Lesson">See everything in Mendel Lesson</a>
 </div>
 </div>
 </div>
@@ -557,7 +622,7 @@ social_card_layout: image
 </span>
 </a>
 <div class="home-vertical-card-actions">
-<a class="topic-card-link home-vertical-read-more" href="{{ 'self-test/' | relative_url }}" title="Check your understanding: genetics questions and explained answers | Mendel to CRISPR" aria-label="Browse the topic hub for Self Test">Browse the topic hub for Self Test</a>
+<a class="topic-card-link home-vertical-read-more" href="{{ 'self-test/' | relative_url }}" title="Check your understanding: genetics questions and explained answers | Mendel to CRISPR" aria-label="See everything in Self Test">See everything in Self Test</a>
 </div>
 </div>
 </div>
@@ -565,7 +630,7 @@ social_card_layout: image
 </div>
 </div>
 </div>
-<script type="application/json" data-home-vertical-data>{"mode": "tree-diagram", "nodes": [{"id": "node-genetics-and-heredity-from-mendel-b1954e", "kind": "root", "depth": 0, "level": 1, "basename": "Genetics_and_heredity_from_Mendel_b1954e", "label": "Mendel to CRISPR", "display_label": "Mendel to CRISPR", "full_label": "Mendel to CRISPR", "catchy_title": "How heredity works from Mendel's peas to CRISPR", "url": "{{ 'genetics-and-heredity-from-mendel/' | relative_url }}", "parent_id": "", "count": 7, "semantic_level": "root", "child_total": 6, "level_label": "Overview", "summary": "Genetics is the study of genes, genetic variation and heredity: how biological information is passed from one generation to the next and how it helps shape an organism’s traits. The field’s central insight is that inheritance comes in", "image": "{{ 'assets/images/Genetics_and_heredity_from_Mendel_b1954e-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Mendel to CRISPR"}, {"id": "node-genetics-and-heredity-from-mendel-b1954e-crispr-ethics-lesson-e519ce", "kind": "branch", "depth": 1, "level": 2, "basename": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce", "label": "CRISPR Lesson", "display_label": "CRISPR Lesson", "full_label": "CRISPR gene editing: what it can and cannot settle | Mendel to CRISPR", "catchy_title": "CRISPR gene editing: what it can and cannot settle", "url": "{{ 'crispr-gene-editing/' | relative_url }}", "parent_id": "node-genetics-and-heredity-from-mendel-b1954e", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 0, "summary": "See how CRISPR targets DNA, what it can and cannot change, and why heritable human editing remains ethically contested.", "image": "{{ 'assets/images/Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for CRISPR Lesson"}, {"id": "node-genetics-and-heredity-from-mendel-b1954e-genetics-further-reading-b1c6f3", "kind": "branch", "depth": 1, "level": 2, "basename": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3", "label": "Further Reading", "display_label": "Further Reading", "full_label": "Further reading: Mendel, DNA and gene editing explained | Mendel to CRISPR", "catchy_title": "Further reading: Mendel, DNA and gene editing explained", "url": "{{ 'further-reading-mendel-dna-and-gene/' | relative_url }}", "parent_id": "node-genetics-and-heredity-from-mendel-b1954e", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 1, "summary": "Find annotated books, reviews and primary sources that take you deeper into genetics history, evidence and gene-editing debates.", "image": "{{ 'assets/images/Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Further Reading"}, {"id": "node-genetics-and-heredity-from-mendel-b1954e-genetics-glossary-4b4463", "kind": "branch", "depth": 1, "level": 2, "basename": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463", "label": "Glossary", "display_label": "Glossary", "full_label": "Genetics glossary: alleles, genotypes and CRISPR explained | Mendel to CRISPR", "catchy_title": "Genetics glossary: alleles, genotypes and CRISPR explained", "url": "{{ 'genetics-glossary-alleles-genotypes/' | relative_url }}", "parent_id": "node-genetics-and-heredity-from-mendel-b1954e", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 2, "summary": "Look up plain-language definitions for alleles, genotypes, chromosomes, gene expression, mutation, pedigrees and CRISPR.", "image": "{{ 'assets/images/Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Glossary"}, {"id": "node-genetics-and-heredity-from-mendel-b1954e-genetics-learning-path-d3a7a2", "kind": "branch", "depth": 1, "level": 2, "basename": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2", "label": "Learning Path", "display_label": "Learning Path", "full_label": "Genetics learning path: from Mendel's peas to CRISPR | Mendel to CRISPR", "catchy_title": "Genetics learning path: from Mendel's peas to CRISPR", "url": "{{ 'genetics-learning-path-from-mendels-peas/' | relative_url }}", "parent_id": "node-genetics-and-heredity-from-mendel-b1954e", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 3, "summary": "Follow a five-stage study route from pea crosses and Punnett squares to DNA, inheritance patterns, mutation and CRISPR gene editing.", "image": "{{ 'assets/images/Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Learning Path"}, {"id": "node-genetics-and-heredity-from-mendel-b1954e-mendel-punnett-square-lesson-ce1133", "kind": "branch", "depth": 1, "level": 2, "basename": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133", "label": "Mendel Lesson", "display_label": "Mendel Lesson", "full_label": "Mendel's pea crosses: what Punnett squares can predict | Mendel to CRISPR", "catchy_title": "Mendel's pea crosses: what Punnett squares can predict", "url": "{{ 'mendels-pea-crosses-what-punnett-squares/' | relative_url }}", "parent_id": "node-genetics-and-heredity-from-mendel-b1954e", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 4, "summary": "Learn how Mendel's pea experiments revealed discrete inheritance, then predict offspring ratios with Punnett squares and practice problems.", "image": "{{ 'assets/images/Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Mendel Lesson"}, {"id": "node-genetics-and-heredity-from-mendel-b1954e-genetics-check-understanding-b38653", "kind": "branch", "depth": 1, "level": 2, "basename": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653", "label": "Self Test", "display_label": "Self Test", "full_label": "Check your understanding: genetics questions and explained answers | Mendel to CRISPR", "catchy_title": "Check your understanding: genetics questions and explained answers", "url": "{{ 'self-test/' | relative_url }}", "parent_id": "node-genetics-and-heredity-from-mendel-b1954e", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 5, "summary": "Test whether you can apply Mendelian ratios, read pedigrees, explain gene expression and weigh gene-editing claims.", "image": "{{ 'assets/images/Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653-Illustration-1-dark.svg' | relative_url }}", "cta_text": "Browse the topic hub for Self Test"}]}</script>
+<script type="application/json" data-home-vertical-data>{"mode": "tree-diagram", "nodes": [{"id": "node-genetics-and-heredity-from-mendel-b1954e", "kind": "root", "depth": 0, "level": 1, "basename": "Genetics_and_heredity_from_Mendel_b1954e", "label": "Mendel to CRISPR", "display_label": "Mendel to CRISPR", "full_label": "Mendel to CRISPR", "catchy_title": "How heredity works from Mendel's peas to CRISPR", "url": "{{ 'genetics-and-heredity-from-mendel/' | relative_url }}", "parent_id": "", "count": 7, "semantic_level": "root", "child_total": 6, "level_label": "Overview", "summary": "Genetics is the study of genes, genetic variation and heredity: how biological information is passed from one generation to the next and how it helps shape an organism’s traits. The field’s central insight is that inheritance comes in", "image": "{{ 'assets/images/Genetics_and_heredity_from_Mendel_b1954e-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in Mendel to CRISPR"}, {"id": "node-genetics-and-heredity-from-mendel-b1954e-crispr-ethics-lesson-e519ce", "kind": "branch", "depth": 1, "level": 2, "basename": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce", "label": "CRISPR Lesson", "display_label": "CRISPR Lesson", "full_label": "CRISPR gene editing: what it can and cannot settle | Mendel to CRISPR", "catchy_title": "CRISPR gene editing: what it can and cannot settle", "url": "{{ 'crispr-gene-editing/' | relative_url }}", "parent_id": "node-genetics-and-heredity-from-mendel-b1954e", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 0, "summary": "See how CRISPR targets DNA, what it can and cannot change, and why heritable human editing remains ethically contested.", "image": "{{ 'assets/images/Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in CRISPR Lesson"}, {"id": "node-genetics-and-heredity-from-mendel-b1954e-genetics-further-reading-b1c6f3", "kind": "branch", "depth": 1, "level": 2, "basename": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3", "label": "Further Reading", "display_label": "Further Reading", "full_label": "Further reading: Mendel, DNA and gene editing explained | Mendel to CRISPR", "catchy_title": "Further reading: Mendel, DNA and gene editing explained", "url": "{{ 'further-reading-mendel-dna-and-gene/' | relative_url }}", "parent_id": "node-genetics-and-heredity-from-mendel-b1954e", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 1, "summary": "Find annotated books, reviews and primary sources that take you deeper into genetics history, evidence and gene-editing debates.", "image": "{{ 'assets/images/Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in Further Reading"}, {"id": "node-genetics-and-heredity-from-mendel-b1954e-genetics-glossary-4b4463", "kind": "branch", "depth": 1, "level": 2, "basename": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463", "label": "Glossary", "display_label": "Glossary", "full_label": "Genetics glossary: alleles, genotypes and CRISPR explained | Mendel to CRISPR", "catchy_title": "Genetics glossary: alleles, genotypes and CRISPR explained", "url": "{{ 'genetics-glossary-alleles-genotypes/' | relative_url }}", "parent_id": "node-genetics-and-heredity-from-mendel-b1954e", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 2, "summary": "Look up plain-language definitions for alleles, genotypes, chromosomes, gene expression, mutation, pedigrees and CRISPR.", "image": "{{ 'assets/images/Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in Glossary"}, {"id": "node-genetics-and-heredity-from-mendel-b1954e-genetics-learning-path-d3a7a2", "kind": "branch", "depth": 1, "level": 2, "basename": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2", "label": "Learning Path", "display_label": "Learning Path", "full_label": "Genetics learning path: from Mendel's peas to CRISPR | Mendel to CRISPR", "catchy_title": "Genetics learning path: from Mendel's peas to CRISPR", "url": "{{ 'genetics-learning-path-from-mendels-peas/' | relative_url }}", "parent_id": "node-genetics-and-heredity-from-mendel-b1954e", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 3, "summary": "Follow a five-stage study route from pea crosses and Punnett squares to DNA, inheritance patterns, mutation and CRISPR gene editing.", "image": "{{ 'assets/images/Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in Learning Path"}, {"id": "node-genetics-and-heredity-from-mendel-b1954e-mendel-punnett-square-lesson-ce1133", "kind": "branch", "depth": 1, "level": 2, "basename": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133", "label": "Mendel Lesson", "display_label": "Mendel Lesson", "full_label": "Mendel's pea crosses: what Punnett squares can predict | Mendel to CRISPR", "catchy_title": "Mendel's pea crosses: what Punnett squares can predict", "url": "{{ 'mendels-pea-crosses-what-punnett-squares/' | relative_url }}", "parent_id": "node-genetics-and-heredity-from-mendel-b1954e", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 4, "summary": "Learn how Mendel's pea experiments revealed discrete inheritance, then predict offspring ratios with Punnett squares and practice problems.", "image": "{{ 'assets/images/Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in Mendel Lesson"}, {"id": "node-genetics-and-heredity-from-mendel-b1954e-genetics-check-understanding-b38653", "kind": "branch", "depth": 1, "level": 2, "basename": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653", "label": "Self Test", "display_label": "Self Test", "full_label": "Check your understanding: genetics questions and explained answers | Mendel to CRISPR", "catchy_title": "Check your understanding: genetics questions and explained answers", "url": "{{ 'self-test/' | relative_url }}", "parent_id": "node-genetics-and-heredity-from-mendel-b1954e", "count": 1, "semantic_level": "l1", "child_total": 0, "level_label": "Topic", "slot_index": 5, "summary": "Test whether you can apply Mendelian ratios, read pedigrees, explain gene expression and weigh gene-editing claims.", "image": "{{ 'assets/images/Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653-Illustration-1-dark.svg' | relative_url }}", "cta_text": "See everything in Self Test"}]}</script>
 </section>
 </section>
 <div class="home-adaptive-utility home-adaptive-utility--full">

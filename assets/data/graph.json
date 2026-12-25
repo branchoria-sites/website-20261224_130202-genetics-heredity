@@ -4,43 +4,43 @@
    "id": "/genetics-and-heredity-from-mendel/",
    "label": "How heredity works from Mendel's peas to CRISPR",
    "kind": "page",
-   "words": 2709
+   "words": 2711
   },
   {
    "id": "/crispr-gene-editing/",
    "label": "CRISPR gene editing: what it can and cannot settle",
    "kind": "page",
-   "words": 2079
+   "words": 2081
   },
   {
    "id": "/self-test/",
    "label": "Check your understanding: genetics questions and explained answers",
    "kind": "page",
-   "words": 501
+   "words": 503
   },
   {
    "id": "/further-reading-mendel-dna-and-gene/",
    "label": "Further reading: Mendel, DNA and gene editing explained",
    "kind": "page",
-   "words": 572
+   "words": 574
   },
   {
    "id": "/genetics-glossary-alleles-genotypes/",
    "label": "Genetics glossary: alleles, genotypes and CRISPR explained",
    "kind": "page",
-   "words": 1207
+   "words": 1209
   },
   {
    "id": "/genetics-learning-path-from-mendels-peas/",
    "label": "Genetics learning path: from Mendel's peas to CRISPR",
    "kind": "page",
-   "words": 1704
+   "words": 1706
   },
   {
    "id": "/mendels-pea-crosses-what-punnett-squares/",
    "label": "Mendel's pea crosses: what Punnett squares can predict",
    "kind": "page",
-   "words": 1626
+   "words": 1628
   }
  ],
  "edges": [
@@ -292,11 +292,6 @@
   {
    "source": "/crispr-gene-editing/",
    "target": "/further-reading-mendel-dna-and-gene/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/crispr-gene-editing/",
-   "target": "/genetics-and-heredity-from-mendel/",
    "kind": "links_to"
   },
   {
@@ -642,6 +637,11 @@
   {
    "source": "/further-reading-mendel-dna-and-gene/",
    "target": "/crispr-gene-editing/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/further-reading-mendel-dna-and-gene/",
+   "target": "/genetics-and-heredity-from-mendel/",
    "kind": "links_to"
   },
   {
@@ -1117,6 +1117,11 @@
   {
    "source": "/genetics-learning-path-from-mendels-peas/",
    "target": "/further-reading-mendel-dna-and-gene/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/genetics-learning-path-from-mendels-peas/",
+   "target": "/genetics-and-heredity-from-mendel/",
    "kind": "links_to"
   },
   {
