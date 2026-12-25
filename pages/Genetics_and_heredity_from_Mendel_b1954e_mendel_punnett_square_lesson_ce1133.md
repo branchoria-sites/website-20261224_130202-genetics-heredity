@@ -450,9 +450,9 @@ sibling_links:
 branch_preview_limit: 99
 up_link:
   basename: Genetics_and_heredity_from_Mendel_b1954e
-  title: Genetics and heredity from Mendel to gene editing
+  title: How heredity works from Mendel's peas to CRISPR
   permalink: /genetics-and-heredity-from-mendel/
-  short_title: Genetics and heredity from Mendel to gene editing
+  short_title: How heredity works from Mendel's peas to CRISPR
   heading_title: How heredity works from Mendel's peas to CRISPR
 toc_items:
 - level: 2
@@ -502,8 +502,8 @@ next_link:
   permalink: /self-test/
   short_title: Self Test
   heading_title: 'Check your understanding: genetics questions and explained answers'
-date: '2026-12-25 12:00:21'
-last_modified_at: '2026-12-25 12:00:21'
+date: '2026-12-25 12:13:25'
+last_modified_at: '2026-12-25 12:13:25'
 header:
   og_image: /assets/images/Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133-overview-social-2346b1935a.jpg
   preview_image: /assets/images/Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133-overview.webp
@@ -600,11 +600,11 @@ To predict the offspring of a simple single-gene cross, give each allele a lette
 <section class="related-reports-section related-reports-section-closest">
 <h3>More in this section</h3>
 <ul>
-<li><a href="{{ '/genetics-glossary-alleles-genotypes/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Glossary</span><span class="article-branch-link-heading">Genetics glossary: alleles, genotypes and CRISPR explained</span></a></li>
-<li><a href="{{ '/crispr-gene-editing/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">CRISPR Lesson</span><span class="article-branch-link-heading">CRISPR gene editing: what it can and cannot settle</span></a></li>
 <li><a href="{{ '/genetics-and-heredity-from-mendel/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Genetics and heredity from Mendel to gene editing</span><span class="article-branch-link-heading">How heredity works from Mendel&#x27;s peas to CRISPR</span></a></li>
-<li><a href="{{ '/further-reading-mendel-dna-and-gene/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Further Reading</span><span class="article-branch-link-heading">Further reading: Mendel, DNA and gene editing explained</span></a></li>
 <li><a href="{{ '/genetics-learning-path-from-mendels-peas/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Learning Path</span><span class="article-branch-link-heading">Genetics learning path: from Mendel&#x27;s peas to CRISPR</span></a></li>
+<li><a href="{{ '/crispr-gene-editing/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">CRISPR Lesson</span><span class="article-branch-link-heading">CRISPR gene editing: what it can and cannot settle</span></a></li>
+<li><a href="{{ '/further-reading-mendel-dna-and-gene/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Further Reading</span><span class="article-branch-link-heading">Further reading: Mendel, DNA and gene editing explained</span></a></li>
+<li><a href="{{ '/self-test/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Self Test</span><span class="article-branch-link-heading">Check your understanding: genetics questions and explained answers</span></a></li>
 </ul>
 </section>
 </div>
@@ -738,317 +738,6 @@ For more practice, the University of Utah worksheet covers the basics of Mendeli
 
 
 
-
-
-<section class="further-reading-section" data-page-toc-exclude data-ebay-localized-links data-ebay-visual-market="EBAY_GB" aria-labelledby="merchant-block-title" data-commerce-family="ebay">
-<div class="fr-section-shell">
-<div class="fr-section-header">
-<div class="fr-section-heading">
-<p class="fr-section-kicker">eBay marketplace picks</p>
-<h2 class="fr-heading" id="merchant-block-title">Marketplace Samples</h2>
-</div>
-
-<p class="fr-intro">Live-tested eBay searches with available results related to this page.</p>
-
-<div class="fr-ebay-market-toolbar">
-<label class="fr-ebay-market-label" for="ebay-market-select-ebay-gb-ebay-us-ebay-ca-ebay-au-ebay-ie">Shop location</label>
-<div class="fr-ebay-market-picker">
-<span class="fr-ebay-market-current">Using<span class="fr-ebay-market-flag fr-ebay-market-flag--ebay-gb" data-ebay-selected-market-flag aria-hidden="true"></span><strong data-ebay-selected-market-label>UK</strong></span>
-<button type="button" class="fr-ebay-market-trigger" data-ebay-market-trigger aria-haspopup="listbox" aria-expanded="false">
-<span class="fr-ebay-market-flag fr-ebay-market-flag--ebay-gb" data-ebay-trigger-market-flag aria-hidden="true"></span>
-<span data-ebay-trigger-market-label>UK</span>
-</button>
-<select class="fr-ebay-market-select" id="ebay-market-select-ebay-gb-ebay-us-ebay-ca-ebay-au-ebay-ie" data-ebay-market-select aria-label="Choose eBay shop location">
-<option value="EBAY_GB" selected>UK</option><option value="EBAY_US">USA</option><option value="EBAY_CA">Canada</option><option value="EBAY_AU">Australia</option><option value="EBAY_IE">Ireland</option>
-</select>
-<div class="fr-ebay-market-menu" data-ebay-market-menu role="listbox" hidden>
-<button type="button" class="fr-ebay-market-option" role="option" data-ebay-market-option="EBAY_GB" aria-selected="true"><span class="fr-ebay-market-flag fr-ebay-market-flag--ebay-gb" aria-hidden="true"></span><span>UK</span></button><button type="button" class="fr-ebay-market-option" role="option" data-ebay-market-option="EBAY_US" aria-selected="false"><span class="fr-ebay-market-flag fr-ebay-market-flag--ebay-us" aria-hidden="true"></span><span>USA</span></button><button type="button" class="fr-ebay-market-option" role="option" data-ebay-market-option="EBAY_CA" aria-selected="false"><span class="fr-ebay-market-flag fr-ebay-market-flag--ebay-ca" aria-hidden="true"></span><span>Canada</span></button><button type="button" class="fr-ebay-market-option" role="option" data-ebay-market-option="EBAY_AU" aria-selected="false"><span class="fr-ebay-market-flag fr-ebay-market-flag--ebay-au" aria-hidden="true"></span><span>Australia</span></button><button type="button" class="fr-ebay-market-option" role="option" data-ebay-market-option="EBAY_IE" aria-selected="false"><span class="fr-ebay-market-flag fr-ebay-market-flag--ebay-ie" aria-hidden="true"></span><span>Ireland</span></button>
-</div>
-</div>
-</div>
-</div>
-
-<div class="fr-ebay-market-panel" data-ebay-market-panel="EBAY_GB" data-ebay-market-default="1">
-<p class="fr-ebay-query-context">Selected from<a href="https://www.ebay.co.uk/sch/i.html?_nkw=DNA+double+helix+model&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=mendels-pea-crosses-what-punnett-squares-mendel-s-pea-crosses-what-punnett-squares-can-predict-g-dna-double-helix-model&amp;toolid=10001" data-ebay-localized-link="1" data-ebay-query="DNA double helix model" data-ebay-reference="mendels-pea-crosses-what-punnett-squares-mendel-s-pea-crosses-what-punnett-squares-can-predict-g-dna-double-helix-model" target="_blank" rel="sponsored nofollow noopener noreferrer">DNA double helix model</a> on<span data-ebay-domain-label>eBay.co.uk</span>.</p>
-<div class="fr-books-grid">
-
-<article class="fr-book-card" data-ebay-listing-card data-ebay-card-kind="listing" data-ebay-card-position="1" data-offer-freshness="current" data-offer-observed-at="2026-12-24T12:51:01Z">
-<a class="fr-book-cover" href="https://www.ebay.co.uk/itm/860261577646?_skw=DNA+double+helix+model&amp;hash=itemc84b95f3ae%3Ag%3Az6IAAeSwbI1rLNrm&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=mendels-pea-crosses-what-punnett-squares-mendel-s-pea-crosses-what-punnett-squares-can-predict-g-dna-double-helix-model&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="1" data-ebay-relevance-tier="unspecified" data-ebay-query="DNA double helix model" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=DNA+double+helix+model&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=mendels-pea-crosses-what-punnett-squares-mendel-s-pea-crosses-what-punnett-squares-can-predict-g-dna-double-helix-model&amp;toolid=10001" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="View listing on eBay: Wooden Dna Double Helix Model Scientific Learning Toy for Children Assembly Kit"><span class="fr-book-cover-fallback">eBay</span><img src="{{ '/assets/images/marketplace-covers/2a4590ad85763c32fc77.jpg' | relative_url }}" alt="Listing image for Wooden Dna Double Helix Model Scientific Learning Toy for Children Assembly Kit" loading="lazy" decoding="async" fetchpriority="low" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.fr-book-cover').classList.add('fr-book-cover-placeholder');"></a>
-<div class="fr-book-info">
-<p class="fr-book-kicker">Current eBay listing</p>
-<h3 class="fr-book-title">
-<a href="https://www.ebay.co.uk/itm/860261577646?_skw=DNA+double+helix+model&amp;hash=itemc84b95f3ae%3Ag%3Az6IAAeSwbI1rLNrm&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=mendels-pea-crosses-what-punnett-squares-mendel-s-pea-crosses-what-punnett-squares-can-predict-g-dna-double-helix-model&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="1" data-ebay-relevance-tier="unspecified" data-ebay-query="DNA double helix model" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=DNA+double+helix+model&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=mendels-pea-crosses-what-punnett-squares-mendel-s-pea-crosses-what-punnett-squares-can-predict-g-dna-double-helix-model&amp;toolid=10001" target="_blank" rel="sponsored nofollow noopener noreferrer">Wooden Dna Double Helix Model Scientific Learning Toy for Children Assembly Kit</a>
-</h3>
-<p class="fr-listing-meta"><span class="fr-listing-price">GBP 8.75</span><span class="fr-listing-shipping">Free shipping</span><span>New</span><span>Seller: geanormall (99.7% positive)</span></p>
-<div class="fr-book-actions">
-<a href="https://www.ebay.co.uk/itm/860261577646?_skw=DNA+double+helix+model&amp;hash=itemc84b95f3ae%3Ag%3Az6IAAeSwbI1rLNrm&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=mendels-pea-crosses-what-punnett-squares-mendel-s-pea-crosses-what-punnett-squares-can-predict-g-dna-double-helix-model&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="1" data-ebay-relevance-tier="unspecified" data-ebay-query="DNA double helix model" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=DNA+double+helix+model&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=mendels-pea-crosses-what-punnett-squares-mendel-s-pea-crosses-what-punnett-squares-can-predict-g-dna-double-helix-model&amp;toolid=10001" class="fr-amazon-btn" target="_blank" rel="sponsored nofollow noopener noreferrer">
-            View listing on eBay
-</a>
-</div>
-</div>
-</article>
-
-<article class="fr-book-card" data-ebay-listing-card data-ebay-card-kind="listing" data-ebay-card-position="2" data-offer-freshness="current" data-offer-observed-at="2026-12-24T12:51:01Z">
-<a class="fr-book-cover" href="https://www.ebay.co.uk/itm/800828217090?_skw=DNA+double+helix+model&amp;hash=itemba7514d702%3Ag%3AVxQAAeSwgZJrDFvV&amp;amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiLy7sdkSZ3DSOnJkegyrah1Y8dxSqsnGy3XQi07YM34xxlaN6tLGbuHMSSSet%2FUd70u92fREf5W72cdI3T%2FCj7kYibrlsryF1DxffhjKs8nTUmiRVUQstnKJC%2BA%2BUMiBDBcXImBOkj%2FAwm0zzVdO6NzPikl%2FgL1rmfSyoAdDAvjROuIzVvCEyVXN9ihS3%2BB7kA%2BC3M%2FppbRcXpGhI23oad0iJ4jzHlu6qpFapTJCQvaLYUY10sJuPesXBvvGd397lFtiT5LOkdcuDUiRHfLXhX97kumnQwAHgEQf9MWNsDtdQ%3D%3D&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=mendels-pea-crosses-what-punnett-squares-mendel-s-pea-crosses-what-punnett-squares-can-predict-g-dna-double-helix-model&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="2" data-ebay-relevance-tier="unspecified" data-ebay-query="DNA double helix model" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=DNA+double+helix+model&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=mendels-pea-crosses-what-punnett-squares-mendel-s-pea-crosses-what-punnett-squares-can-predict-g-dna-double-helix-model&amp;toolid=10001" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="View listing on eBay: Diy Dna Double Helix Structural Model Educational Toy Assembly Kit for Kids"><span class="fr-book-cover-fallback">eBay</span><img src="{{ '/assets/images/marketplace-covers/af8b18085ab059b63888.jpg' | relative_url }}" alt="Listing image for Diy Dna Double Helix Structural Model Educational Toy Assembly Kit for Kids" loading="lazy" decoding="async" fetchpriority="low" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.fr-book-cover').classList.add('fr-book-cover-placeholder');"></a>
-<div class="fr-book-info">
-<p class="fr-book-kicker">Current eBay listing</p>
-<h3 class="fr-book-title">
-<a href="https://www.ebay.co.uk/itm/800828217090?_skw=DNA+double+helix+model&amp;hash=itemba7514d702%3Ag%3AVxQAAeSwgZJrDFvV&amp;amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiLy7sdkSZ3DSOnJkegyrah1Y8dxSqsnGy3XQi07YM34xxlaN6tLGbuHMSSSet%2FUd70u92fREf5W72cdI3T%2FCj7kYibrlsryF1DxffhjKs8nTUmiRVUQstnKJC%2BA%2BUMiBDBcXImBOkj%2FAwm0zzVdO6NzPikl%2FgL1rmfSyoAdDAvjROuIzVvCEyVXN9ihS3%2BB7kA%2BC3M%2FppbRcXpGhI23oad0iJ4jzHlu6qpFapTJCQvaLYUY10sJuPesXBvvGd397lFtiT5LOkdcuDUiRHfLXhX97kumnQwAHgEQf9MWNsDtdQ%3D%3D&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=mendels-pea-crosses-what-punnett-squares-mendel-s-pea-crosses-what-punnett-squares-can-predict-g-dna-double-helix-model&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="2" data-ebay-relevance-tier="unspecified" data-ebay-query="DNA double helix model" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=DNA+double+helix+model&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=mendels-pea-crosses-what-punnett-squares-mendel-s-pea-crosses-what-punnett-squares-can-predict-g-dna-double-helix-model&amp;toolid=10001" target="_blank" rel="sponsored nofollow noopener noreferrer">Diy Dna Double Helix Structural Model Educational Toy Assembly Kit for Kids</a>
-</h3>
-<p class="fr-listing-meta"><span class="fr-listing-price">GBP 7.14</span><span class="fr-listing-shipping">Free shipping</span><span>New</span><span>Seller: trendemall (99.1% positive)</span></p>
-<div class="fr-book-actions">
-<a href="https://www.ebay.co.uk/itm/800828217090?_skw=DNA+double+helix+model&amp;hash=itemba7514d702%3Ag%3AVxQAAeSwgZJrDFvV&amp;amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiLy7sdkSZ3DSOnJkegyrah1Y8dxSqsnGy3XQi07YM34xxlaN6tLGbuHMSSSet%2FUd70u92fREf5W72cdI3T%2FCj7kYibrlsryF1DxffhjKs8nTUmiRVUQstnKJC%2BA%2BUMiBDBcXImBOkj%2FAwm0zzVdO6NzPikl%2FgL1rmfSyoAdDAvjROuIzVvCEyVXN9ihS3%2BB7kA%2BC3M%2FppbRcXpGhI23oad0iJ4jzHlu6qpFapTJCQvaLYUY10sJuPesXBvvGd397lFtiT5LOkdcuDUiRHfLXhX97kumnQwAHgEQf9MWNsDtdQ%3D%3D&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=mendels-pea-crosses-what-punnett-squares-mendel-s-pea-crosses-what-punnett-squares-can-predict-g-dna-double-helix-model&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="2" data-ebay-relevance-tier="unspecified" data-ebay-query="DNA double helix model" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=DNA+double+helix+model&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=mendels-pea-crosses-what-punnett-squares-mendel-s-pea-crosses-what-punnett-squares-can-predict-g-dna-double-helix-model&amp;toolid=10001" class="fr-amazon-btn" target="_blank" rel="sponsored nofollow noopener noreferrer">
-            View listing on eBay
-</a>
-</div>
-</div>
-</article>
-
-<article class="fr-book-card" data-ebay-listing-card data-ebay-card-kind="listing" data-ebay-card-position="3" data-offer-freshness="current" data-offer-observed-at="2026-12-24T12:51:01Z">
-<a class="fr-book-cover" href="https://www.ebay.co.uk/itm/407307038599?_skw=DNA+double+helix+model&amp;hash=item5ed5642f87%3Ag%3AJc8AAeSw6K9q2RpB&amp;amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIumGc1c29QYQ7oUebE8973fjo04cG8mSzBeW8wZLrknhnuqItEZU9kWONQCPaRH69T1Hxs93bFIHJRe6xLNIJr6RPFA3NKpqegMtKzdLuNCBZC1v85nNwfNy83cKjlat0XhVUylD7jukf1OtnyYavMggwmx4Sc%2FZN62Dzuog6Mb7148nWLo1eH6WtvBHhx7yR1j7xls2TGYfqDeRnOsDx5VLMc2hasbpwlOGu2iVIGhYWGh3MlTiRfTktKbAcyUCW2swzG4dZ27FajPfgwIkEfpDmu48cw9fJ5xPhWhRtAEQ%3D%3D&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=mendels-pea-crosses-what-punnett-squares-mendel-s-pea-crosses-what-punnett-squares-can-predict-g-dna-double-helix-model&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="3" data-ebay-relevance-tier="unspecified" data-ebay-query="DNA double helix model" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=DNA+double+helix+model&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=mendels-pea-crosses-what-punnett-squares-mendel-s-pea-crosses-what-punnett-squares-can-predict-g-dna-double-helix-model&amp;toolid=10001" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="View listing on eBay: Dna Double Helix Model Kit for Science Class DIY Plastic Assorted Color Durable"><span class="fr-book-cover-fallback">eBay</span><img src="{{ '/assets/images/marketplace-covers/aeb99949cda86ce94fa3.jpg' | relative_url }}" alt="Listing image for Dna Double Helix Model Kit for Science Class DIY Plastic Assorted Color Durable" loading="lazy" decoding="async" fetchpriority="low" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.fr-book-cover').classList.add('fr-book-cover-placeholder');"></a>
-<div class="fr-book-info">
-<p class="fr-book-kicker">Current eBay listing</p>
-<h3 class="fr-book-title">
-<a href="https://www.ebay.co.uk/itm/407307038599?_skw=DNA+double+helix+model&amp;hash=item5ed5642f87%3Ag%3AJc8AAeSw6K9q2RpB&amp;amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIumGc1c29QYQ7oUebE8973fjo04cG8mSzBeW8wZLrknhnuqItEZU9kWONQCPaRH69T1Hxs93bFIHJRe6xLNIJr6RPFA3NKpqegMtKzdLuNCBZC1v85nNwfNy83cKjlat0XhVUylD7jukf1OtnyYavMggwmx4Sc%2FZN62Dzuog6Mb7148nWLo1eH6WtvBHhx7yR1j7xls2TGYfqDeRnOsDx5VLMc2hasbpwlOGu2iVIGhYWGh3MlTiRfTktKbAcyUCW2swzG4dZ27FajPfgwIkEfpDmu48cw9fJ5xPhWhRtAEQ%3D%3D&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=mendels-pea-crosses-what-punnett-squares-mendel-s-pea-crosses-what-punnett-squares-can-predict-g-dna-double-helix-model&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="3" data-ebay-relevance-tier="unspecified" data-ebay-query="DNA double helix model" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=DNA+double+helix+model&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=mendels-pea-crosses-what-punnett-squares-mendel-s-pea-crosses-what-punnett-squares-can-predict-g-dna-double-helix-model&amp;toolid=10001" target="_blank" rel="sponsored nofollow noopener noreferrer">Dna Double Helix Model Kit for Science Class DIY Plastic Assorted Color Durable</a>
-</h3>
-<p class="fr-listing-meta"><span class="fr-listing-price">GBP 11.65</span><span class="fr-listing-shipping">Free shipping</span><span>New</span><span>Seller: simioustsd (99.5% positive)</span></p>
-<div class="fr-book-actions">
-<a href="https://www.ebay.co.uk/itm/407307038599?_skw=DNA+double+helix+model&amp;hash=item5ed5642f87%3Ag%3AJc8AAeSw6K9q2RpB&amp;amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIumGc1c29QYQ7oUebE8973fjo04cG8mSzBeW8wZLrknhnuqItEZU9kWONQCPaRH69T1Hxs93bFIHJRe6xLNIJr6RPFA3NKpqegMtKzdLuNCBZC1v85nNwfNy83cKjlat0XhVUylD7jukf1OtnyYavMggwmx4Sc%2FZN62Dzuog6Mb7148nWLo1eH6WtvBHhx7yR1j7xls2TGYfqDeRnOsDx5VLMc2hasbpwlOGu2iVIGhYWGh3MlTiRfTktKbAcyUCW2swzG4dZ27FajPfgwIkEfpDmu48cw9fJ5xPhWhRtAEQ%3D%3D&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=mendels-pea-crosses-what-punnett-squares-mendel-s-pea-crosses-what-punnett-squares-can-predict-g-dna-double-helix-model&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="3" data-ebay-relevance-tier="unspecified" data-ebay-query="DNA double helix model" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=DNA+double+helix+model&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=mendels-pea-crosses-what-punnett-squares-mendel-s-pea-crosses-what-punnett-squares-can-predict-g-dna-double-helix-model&amp;toolid=10001" class="fr-amazon-btn" target="_blank" rel="sponsored nofollow noopener noreferrer">
-            View listing on eBay
-</a>
-</div>
-</div>
-</article>
-
-<article class="fr-book-card" data-ebay-listing-card data-ebay-card-kind="listing" data-ebay-card-position="4" data-offer-freshness="current" data-offer-observed-at="2026-12-24T12:51:01Z">
-<a class="fr-book-cover" href="https://www.ebay.co.uk/itm/147723629432?_skw=DNA+double+helix+model&amp;hash=item226503b378%3Ag%3AxJ0AAeSwtnBrG05C&amp;amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiKyFOrBqftslVFXRjMeKy0tziB9EmZ9A0slClfBewsFrKk6%2BRRlTq934gHdErah89NXZTM%2Fl86obS9p1XRugrFR9V%2B2uG7KjnF1T8HvQ2hyKOh9DIPbaWoAY45zaJ3XdVjkTYr4TNHSX71tSyqETYFfw6eoMVZIEWunOnxZjrJVS7d7YODXG5NBsmewowIo2%2B39DQqCeMWn36C61vYztAterrh5prTMk4qIJFrSue%2BMEwOC%2BOrL0lnHJDFgXwtmSvir7fyg%2Bk3jEuOMlEcwd7L6zQNbK6tMo3hVFPIK%2Fn%2FAvw%3D%3D&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=mendels-pea-crosses-what-punnett-squares-mendel-s-pea-crosses-what-punnett-squares-can-predict-g-dna-double-helix-model&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="4" data-ebay-relevance-tier="unspecified" data-ebay-query="DNA double helix model" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=DNA+double+helix+model&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=mendels-pea-crosses-what-punnett-squares-mendel-s-pea-crosses-what-punnett-squares-can-predict-g-dna-double-helix-model&amp;toolid=10001" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="View listing on eBay: Educational Dna Double Helix Model Kit for Science Fair"><span class="fr-book-cover-fallback">eBay</span><img src="{{ '/assets/images/marketplace-covers/31126638f3ee6ec27420.jpg' | relative_url }}" alt="Listing image for Educational Dna Double Helix Model Kit for Science Fair" loading="lazy" decoding="async" fetchpriority="low" referrerpolicy="no-referrer" onerror="this.hidden=true;this.closest('.fr-book-cover').classList.add('fr-book-cover-placeholder');"></a>
-<div class="fr-book-info">
-<p class="fr-book-kicker">Current eBay listing</p>
-<h3 class="fr-book-title">
-<a href="https://www.ebay.co.uk/itm/147723629432?_skw=DNA+double+helix+model&amp;hash=item226503b378%3Ag%3AxJ0AAeSwtnBrG05C&amp;amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiKyFOrBqftslVFXRjMeKy0tziB9EmZ9A0slClfBewsFrKk6%2BRRlTq934gHdErah89NXZTM%2Fl86obS9p1XRugrFR9V%2B2uG7KjnF1T8HvQ2hyKOh9DIPbaWoAY45zaJ3XdVjkTYr4TNHSX71tSyqETYFfw6eoMVZIEWunOnxZjrJVS7d7YODXG5NBsmewowIo2%2B39DQqCeMWn36C61vYztAterrh5prTMk4qIJFrSue%2BMEwOC%2BOrL0lnHJDFgXwtmSvir7fyg%2Bk3jEuOMlEcwd7L6zQNbK6tMo3hVFPIK%2Fn%2FAvw%3D%3D&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=mendels-pea-crosses-what-punnett-squares-mendel-s-pea-crosses-what-punnett-squares-can-predict-g-dna-double-helix-model&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="4" data-ebay-relevance-tier="unspecified" data-ebay-query="DNA double helix model" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=DNA+double+helix+model&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=mendels-pea-crosses-what-punnett-squares-mendel-s-pea-crosses-what-punnett-squares-can-predict-g-dna-double-helix-model&amp;toolid=10001" target="_blank" rel="sponsored nofollow noopener noreferrer">Educational Dna Double Helix Model Kit for Science Fair</a>
-</h3>
-<p class="fr-listing-meta"><span class="fr-listing-price">GBP 10.65</span><span class="fr-listing-shipping">Free shipping</span><span>New</span><span>Seller: greeteshop (99.8% positive)</span></p>
-<div class="fr-book-actions">
-<a href="https://www.ebay.co.uk/itm/147723629432?_skw=DNA+double+helix+model&amp;hash=item226503b378%3Ag%3AxJ0AAeSwtnBrG05C&amp;amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiKyFOrBqftslVFXRjMeKy0tziB9EmZ9A0slClfBewsFrKk6%2BRRlTq934gHdErah89NXZTM%2Fl86obS9p1XRugrFR9V%2B2uG7KjnF1T8HvQ2hyKOh9DIPbaWoAY45zaJ3XdVjkTYr4TNHSX71tSyqETYFfw6eoMVZIEWunOnxZjrJVS7d7YODXG5NBsmewowIo2%2B39DQqCeMWn36C61vYztAterrh5prTMk4qIJFrSue%2BMEwOC%2BOrL0lnHJDFgXwtmSvir7fyg%2Bk3jEuOMlEcwd7L6zQNbK6tMo3hVFPIK%2Fn%2FAvw%3D%3D&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=mendels-pea-crosses-what-punnett-squares-mendel-s-pea-crosses-what-punnett-squares-can-predict-g-dna-double-helix-model&amp;toolid=10001" data-affiliate-merchant="ebay" data-affiliate-placement="listing_card" data-ebay-card-kind="listing" data-ebay-card-position="4" data-ebay-relevance-tier="unspecified" data-ebay-query="DNA double helix model" data-ebay-fallback-url="https://www.ebay.co.uk/sch/i.html?_nkw=DNA+double+helix+model&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=mendels-pea-crosses-what-punnett-squares-mendel-s-pea-crosses-what-punnett-squares-can-predict-g-dna-double-helix-model&amp;toolid=10001" class="fr-amazon-btn" target="_blank" rel="sponsored nofollow noopener noreferrer">
-            View listing on eBay
-</a>
-</div>
-</div>
-</article>
-</div>
-
-<div class="fr-section-footer">
-<a class="fr-browse-more" href="https://www.ebay.co.uk/sch/i.html?_nkw=DNA+double+helix+model&amp;mkevt=1&amp;mkcid=1&amp;mkrid=710-53481-19255-0&amp;campid=5339151051&amp;customid=mendels-pea-crosses-what-punnett-squares-mendel-s-pea-crosses-what-punnett-squares-can-predict-g-dna-double-helix-model&amp;toolid=10001" data-ebay-localized-link="1" data-ebay-query="DNA double helix model" data-ebay-reference="mendels-pea-crosses-what-punnett-squares-mendel-s-pea-crosses-what-punnett-squares-can-predict-g-dna-double-helix-model" target="_blank" rel="sponsored nofollow noopener noreferrer">
-          Browse more on<span data-ebay-domain-label>eBay.co.uk</span>
-</a>
-<p class="fr-disclosure">Example items shown for inspiration; availability and pricing can change. Genetics and Heredity: From Mendel to Gene Editing may earn a commission if you purchase through outbound eBay links.</p>
-</div>
-</div>
-</div>
-
-<script type="text/javascript">
-(function () {
-  if (window.PhoenixAffiliateLocation) return;
-  var localeMarketMap = {"de": "EBAY_DE", "de-at": "EBAY_AT", "de-ch": "EBAY_CH", "de-de": "EBAY_DE", "en": "EBAY_US", "en-au": "EBAY_AU", "en-ca": "EBAY_CA", "en-gb": "EBAY_GB", "en-ie": "EBAY_IE", "en-nz": "EBAY_AU", "en-uk": "EBAY_GB", "en-us": "EBAY_US", "es": "EBAY_ES", "es-es": "EBAY_ES", "fr": "EBAY_FR", "fr-be": "EBAY_BE", "fr-ca": "EBAY_CA", "fr-fr": "EBAY_FR", "it": "EBAY_IT", "it-it": "EBAY_IT", "nl": "EBAY_NL", "nl-be": "EBAY_BE", "nl-nl": "EBAY_NL"};
-  var timezoneRules = [{"market": "EBAY_IE", "pattern": "^Europe/Dublin$"}, {"market": "EBAY_GB", "pattern": "^Europe/(London|Belfast)$"}, {"market": "EBAY_CA", "pattern": "^America/(Toronto|Vancouver|Edmonton|Winnipeg|Halifax|St_Johns|Regina|Saskatoon|Whitehorse|Dawson|Moncton|Glace_Bay|Goose_Bay|Iqaluit|Yellowknife|Inuvik|Rankin_Inlet|Resolute|Cambridge_Bay|Fort_Nelson|Creston|Dawson_Creek)$"}, {"market": "EBAY_US", "pattern": "^America/"}, {"market": "EBAY_DE", "pattern": "^Europe/Berlin$"}, {"market": "EBAY_FR", "pattern": "^Europe/Paris$"}, {"market": "EBAY_IT", "pattern": "^Europe/Rome$"}, {"market": "EBAY_ES", "pattern": "^Europe/Madrid$"}, {"market": "EBAY_AU", "pattern": "^Australia/"}, {"market": "EBAY_AU", "pattern": "^Pacific/(Auckland|Chatham)$"}];
-  function normalize(value) {
-    return String(value || '').toLowerCase().replace(/_/g, '-').replace(/[^a-z0-9-]+/g, '');
-  }
-  function localeMatches() {
-    var languages = [];
-    var exactMarket = '';
-    var languageMarket = '';
-    try {
-      if (navigator.languages && navigator.languages.length) languages = Array.prototype.slice.call(navigator.languages);
-      else if (navigator.language) languages = [navigator.language];
-    } catch (err) {}
-    for (var i = 0; i< languages.length; i += 1) {
-      var normalized = normalize(languages[i]);
-      if (!normalized) continue;
-      if (localeMarketMap[normalized]) {
-        exactMarket = localeMarketMap[normalized];
-        break;
-      }
-      var languageOnly = normalized.split('-')[0];
-      if (!languageMarket && localeMarketMap[languageOnly]) languageMarket = localeMarketMap[languageOnly];
-    }
-    return { exact: exactMarket, language: languageMarket };
-  }
-  function inferFromLocale() {
-    var matches = localeMatches();
-    return matches.exact || matches.language || '';
-  }
-  function inferFromTimezone() {
-    var tz = '';
-    try { tz = String(Intl.DateTimeFormat().resolvedOptions().timeZone || ''); } catch (err) {}
-    if (!tz) return '';
-    for (var i = 0; i< timezoneRules.length; i += 1) {
-      var rule = timezoneRules[i] || {};
-      try {
-        if (new RegExp(rule.pattern).test(tz)) return rule.market;
-      } catch (err) {}
-    }
-    return '';
-  }
-  function inferMarket(available, options) {
-    available = Array.isArray(available) ? available : [];
-    options = options || {};
-    var storageKey = options.storageKey || 'phoenix-affiliate-market';
-    try {
-      var saved = window.localStorage && localStorage.getItem(storageKey);
-      if (saved && available.indexOf(saved) >= 0) return saved;
-    } catch (err) {}
-    var timezoneMarket = inferFromTimezone();
-    if (timezoneMarket && available.indexOf(timezoneMarket) >= 0) return timezoneMarket;
-    var localeMarkets = localeMatches();
-    if (localeMarkets.exact && available.indexOf(localeMarkets.exact) >= 0) return localeMarkets.exact;
-    if (localeMarkets.language && available.indexOf(localeMarkets.language) >= 0) return localeMarkets.language;
-    if (options.defaultMarket && available.indexOf(options.defaultMarket) >= 0) return options.defaultMarket;
-    return available[0] || '';
-  }
-  window.PhoenixAffiliateLocation = {
-    normalize: normalize,
-    inferMarket: inferMarket,
-    inferFromLocale: inferFromLocale,
-    inferFromTimezone: inferFromTimezone
-  };
-})();
-</script>
-<script type="text/javascript">
-(function () {
-  var sections = document.querySelectorAll('[data-ebay-localized-links]');
-  if (!sections.length) return;
-  var markets = {"EBAY_AU": {"campaign_id": "5339151051", "domain_label": "eBay.com.au", "label": "Australia", "mkrid": "705-53470-19255-0", "tool_id": "10001", "url_template": "https://www.ebay.com.au/sch/i.html?_nkw={query}"}, "EBAY_CA": {"campaign_id": "5339151051", "domain_label": "eBay.ca", "label": "Canada", "mkrid": "706-53473-19255-0", "tool_id": "10001", "url_template": "https://www.ebay.ca/sch/i.html?_nkw={query}"}, "EBAY_GB": {"campaign_id": "5339151051", "domain_label": "eBay.co.uk", "label": "UK", "mkrid": "710-53481-19255-0", "tool_id": "10001", "url_template": "https://www.ebay.co.uk/sch/i.html?_nkw={query}"}, "EBAY_IE": {"campaign_id": "5339151051", "domain_label": "eBay.ie", "label": "Ireland", "mkrid": "5282-53468-19255-0", "tool_id": "10001", "url_template": "https://www.ebay.ie/sch/i.html?_nkw={query}"}, "EBAY_US": {"campaign_id": "5339151051", "domain_label": "eBay.com", "label": "USA", "mkrid": "711-53200-19255-0", "tool_id": "10001", "url_template": "https://www.ebay.com/sch/i.html?_nkw={query}"}};
-  var defaultMarket = "EBAY_GB";
-  function encodeQuery(value) {
-    return encodeURIComponent(String(value || '').replace(/\s+/g, ' ').trim()).replace(/%20/g, '+');
-  }
-  function buildUrl(query, reference, marketId) {
-    var cfg = markets[marketId] || markets[defaultMarket];
-    if (!cfg) return '#';
-    var template = String(cfg.url_template || 'https://www.ebay.com/sch/i.html?_nkw={query}');
-    var url = template.replace('{query}', encodeQuery(query || '')).replace('{query_plain}', String(query || ''));
-    var joiner = url.indexOf('?') >= 0 ? '&' : '?';
-    var params = [];
-    if (cfg.mkrid) params.push('mkrid=' + encodeURIComponent(cfg.mkrid));
-    if (cfg.campaign_id) params.push('campid=' + encodeURIComponent(cfg.campaign_id));
-    params.push('mkevt=1');
-    params.push('mkcid=1');
-    params.push('toolid=' + encodeURIComponent(cfg.tool_id || '10001'));
-    if (reference) params.push('customid=' + encodeURIComponent(reference).slice(0, 256));
-    return url + joiner + params.join('&');
-  }
-  function domainLabel(marketId) {
-    var cfg = markets[marketId] || markets[defaultMarket] || {};
-    return cfg.domain_label || 'eBay';
-  }
-  function flagClass(marketId) {
-    return 'fr-ebay-market-flag fr-ebay-market-flag--' + String(marketId || '').toLowerCase().replace(/_/g, '-').replace(/[^a-z0-9-]+/g, '');
-  }
-  function closeMenu(section) {
-    var menu = section.querySelector('[data-ebay-market-menu]');
-    var trigger = section.querySelector('[data-ebay-market-trigger]');
-    var picker = section.querySelector('.fr-ebay-market-picker');
-    if (menu) menu.hidden = true;
-    if (trigger) trigger.setAttribute('aria-expanded', 'false');
-    if (picker) picker.classList.remove('fr-ebay-market-picker--open');
-  }
-  function availableMarkets(section) {
-    var select = section.querySelector('[data-ebay-market-select]');
-    if (select) {
-      return Array.prototype.slice.call(select.options)
-        .map(function (option) { return option.value; })
-        .filter(function (marketId) { return !!markets[marketId]; });
-    }
-    return Array.prototype.slice.call(section.querySelectorAll('[data-ebay-market-button]'))
-      .map(function (button) { return button.getAttribute('data-ebay-market-button'); })
-      .filter(function (marketId) { return !!markets[marketId]; });
-  }
-  function applyMarket(section, marketId, persist) {
-    var available = availableMarkets(section);
-    if (available.indexOf(marketId)< 0) marketId = available[0] || defaultMarket;
-    Array.prototype.slice.call(section.querySelectorAll('[data-ebay-localized-link]')).forEach(function (link) {
-      var query = link.getAttribute('data-ebay-query') || '';
-      var reference = link.getAttribute('data-ebay-reference') || '';
-      link.setAttribute('href', buildUrl(query, reference, marketId));
-    });
-    var select = section.querySelector('[data-ebay-market-select]');
-    if (select && available.indexOf(marketId) >= 0) select.value = marketId;
-    var selectedText = marketId;
-    if (select && select.selectedIndex >= 0) selectedText = select.options[select.selectedIndex].text;
-    Array.prototype.slice.call(section.querySelectorAll('[data-ebay-selected-market-label]')).forEach(function (label) {
-      label.textContent = selectedText;
-    });
-    Array.prototype.slice.call(section.querySelectorAll('[data-ebay-selected-market-flag], [data-ebay-trigger-market-flag]')).forEach(function (flag) {
-      flag.className = flagClass(marketId);
-    });
-    Array.prototype.slice.call(section.querySelectorAll('[data-ebay-trigger-market-label]')).forEach(function (label) {
-      label.textContent = selectedText;
-    });
-    Array.prototype.slice.call(section.querySelectorAll('[data-ebay-domain-label]')).forEach(function (label) {
-      label.textContent = domainLabel(marketId);
-    });
-    Array.prototype.slice.call(section.querySelectorAll('[data-ebay-market-option]')).forEach(function (button) {
-      button.setAttribute('aria-selected', button.getAttribute('data-ebay-market-option') === marketId ? 'true' : 'false');
-    });
-    Array.prototype.slice.call(section.querySelectorAll('[data-ebay-market-button]')).forEach(function (button) {
-      var active = button.getAttribute('data-ebay-market-button') === marketId;
-      button.setAttribute('aria-pressed', active ? 'true' : 'false');
-    });
-    section.setAttribute('data-ebay-selected-market', marketId);
-    if (persist) {
-      try { if (window.localStorage) localStorage.setItem('phoenix-ebay-market', marketId); } catch (err) {}
-    }
-    closeMenu(section);
-  }
-  sections.forEach(function (section) {
-    if (section.getAttribute('data-ebay-localized-init') === '1') return;
-    section.setAttribute('data-ebay-localized-init', '1');
-    var available = availableMarkets(section);
-    var marketId = defaultMarket;
-    if (window.PhoenixAffiliateLocation && window.PhoenixAffiliateLocation.inferMarket) {
-      marketId = window.PhoenixAffiliateLocation.inferMarket(available, {
-        storageKey: 'phoenix-ebay-market',
-        defaultMarket: defaultMarket
-      });
-    } else if (available.indexOf(defaultMarket)< 0) {
-      marketId = available[0] || defaultMarket;
-    }
-    var select = section.querySelector('[data-ebay-market-select]');
-    if (select) {
-      select.addEventListener('change', function () {
-        applyMarket(section, select.value, true);
-      });
-    }
-    var trigger = section.querySelector('[data-ebay-market-trigger]');
-    var menu = section.querySelector('[data-ebay-market-menu]');
-    if (trigger && menu) {
-      trigger.addEventListener('click', function (event) {
-        event.stopPropagation();
-        var expanded = trigger.getAttribute('aria-expanded') === 'true';
-        menu.hidden = expanded;
-        trigger.setAttribute('aria-expanded', expanded ? 'false' : 'true');
-        var picker = trigger.closest('.fr-ebay-market-picker');
-        if (picker) picker.classList.toggle('fr-ebay-market-picker--open', !expanded);
-      });
-      Array.prototype.slice.call(menu.querySelectorAll('[data-ebay-market-option]')).forEach(function (button) {
-        button.addEventListener('click', function (event) {
-          event.stopPropagation();
-          applyMarket(section, button.getAttribute('data-ebay-market-option'), true);
-        });
-      });
-      document.addEventListener('click', function () { closeMenu(section); });
-    }
-    Array.prototype.slice.call(section.querySelectorAll('[data-ebay-market-button]')).forEach(function (button) {
-      button.addEventListener('click', function () {
-        applyMarket(section, button.getAttribute('data-ebay-market-button'), true);
-      });
-    });
-    applyMarket(section, marketId, false);
-  });
-})();
-</script>
-</section>
 
 ## Endnotes {#endnotes}
 

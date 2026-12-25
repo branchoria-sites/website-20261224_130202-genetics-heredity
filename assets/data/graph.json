@@ -1291,6 +1291,11 @@
   },
   {
    "source": "/mendels-pea-crosses-what-punnett-squares/",
+   "target": "/self-test/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/mendels-pea-crosses-what-punnett-squares/",
    "target": "https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability",
    "kind": "cites"
   },
