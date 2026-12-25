@@ -3,7 +3,7 @@ layout: default
 title: "Affiliate & AI Disclosure"
 permalink: /disclosure/
 description: "How this site uses AI assistance and affiliate links."
-last_modified_at: "2026-12-24 19:44:08"
+last_modified_at: "2026-12-25 02:06:20"
 structured_data_article: false
 toc_items:
   - level: 2
@@ -24,7 +24,7 @@ Research, drafting and page assembly are assisted by AI tools, followed by autom
 
 ## Affiliate links {#affiliate-links}
 
-Some outbound links are affiliate links, meaning the site may earn a commission on qualifying purchases made after clicking them, at no additional cost to you. As an Amazon Associate, Mendel to CRISPR earns from qualifying purchases. Some eBay links on this page may earn a commission through the eBay Partner Network.
+Some outbound links are affiliate links, meaning the site may earn a commission on qualifying purchases made after clicking them, at no additional cost to you. Some eBay links on this page may earn a commission through the eBay Partner Network.
 
 ## Editorial independence {#editorial-independence}
 

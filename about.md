@@ -3,7 +3,7 @@ layout: default
 title: "About Mendel to CRISPR"
 permalink: /about/
 description: "What Mendel to CRISPR covers and how its content is produced."
-last_modified_at: "2026-12-24 19:44:08"
+last_modified_at: "2026-12-25 02:06:20"
 structured_data_article: false
 toc_items:
   - level: 2

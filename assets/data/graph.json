@@ -4,43 +4,43 @@
    "id": "/genetics-and-heredity-from-mendel/",
    "label": "How heredity works from Mendel's peas to CRISPR",
    "kind": "page",
-   "words": 2930
+   "words": 2822
   },
   {
    "id": "/crispr-gene-editing/",
    "label": "CRISPR gene editing: what it can and cannot settle",
    "kind": "page",
-   "words": 2118
+   "words": 2159
   },
   {
    "id": "/self-test/",
    "label": "Check your understanding: genetics questions and explained answers",
    "kind": "page",
-   "words": 1386
+   "words": 618
   },
   {
    "id": "/further-reading-mendel-dna-and-gene/",
    "label": "Further reading: Mendel, DNA and gene editing explained",
    "kind": "page",
-   "words": 1612
+   "words": 653
   },
   {
    "id": "/genetics-glossary-alleles-genotypes/",
    "label": "Genetics glossary: alleles, genotypes and CRISPR explained",
    "kind": "page",
-   "words": 1446
+   "words": 1346
   },
   {
    "id": "/genetics-learning-path-from-mendels-peas/",
    "label": "Genetics learning path: from Mendel's peas to CRISPR",
    "kind": "page",
-   "words": 1906
+   "words": 1840
   },
   {
    "id": "/mendels-pea-crosses-what-punnett-squares/",
    "label": "Mendel's pea crosses: what Punnett squares can predict",
    "kind": "page",
-   "words": 1855
+   "words": 1765
   }
  ],
  "edges": [
@@ -131,11 +131,6 @@
   },
   {
    "source": "/further-reading-mendel-dna-and-gene/",
-   "target": "/genetics-and-heredity-from-mendel/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/further-reading-mendel-dna-and-gene/",
    "target": "/genetics-glossary-alleles-genotypes/",
    "kind": "links_to"
   },
@@ -196,6 +191,11 @@
   },
   {
    "source": "/genetics-learning-path-from-mendels-peas/",
+   "target": "/genetics-and-heredity-from-mendel/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/genetics-learning-path-from-mendels-peas/",
    "target": "/genetics-glossary-alleles-genotypes/",
    "kind": "links_to"
   },
@@ -232,6 +232,11 @@
   {
    "source": "/mendels-pea-crosses-what-punnett-squares/",
    "target": "/genetics-learning-path-from-mendels-peas/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/mendels-pea-crosses-what-punnett-squares/",
+   "target": "/self-test/",
    "kind": "links_to"
   }
  ]

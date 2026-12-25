@@ -23,7 +23,7 @@
     },
     {
       "archetype": "educational",
-      "item_count": 7,
+      "item_count": 12,
       "page_role": "further_reading",
       "source": "front_matter",
       "title": "Further reading: Mendel, DNA and gene editing explained"
@@ -37,7 +37,7 @@
     },
     {
       "archetype": "educational",
-      "item_count": 7,
+      "item_count": 5,
       "page_role": "learning_path",
       "source": "front_matter",
       "title": "Genetics learning path: from Mendel's peas to CRISPR"

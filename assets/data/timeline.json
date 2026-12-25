@@ -20,41 +20,6 @@
   "page_title": "How heredity works from Mendel's peas to CRISPR"
  },
  {
-  "year": 1865,
-  "date": "1865",
-  "text": "Mendel’s pea experiments of 1865–1866 then become the point where crop breeding became a predictive science rather than selection by observation alone .",
-  "markers": [
-   5
-  ],
-  "page": "/further-reading-mendel-dna-and-gene/",
-  "page_title": "Further reading: Mendel, DNA and gene editing explained"
- },
- {
-  "year": 1865,
-  "date": "1865",
-  "text": "| Resource | Type and date | Why it is worth reading | Who it suits | |---|---|---|---| | Mendel’s 1865–1866 pea-hybrid experiments | Primary source; dates given in the crop-breeding review | The original reasoning behind discrete inheritance; read in a modern translation or scholarly edition so that nineteenth-century terms do not mislead | Advanced high-school and early-university students | | -",
-  "markers": [
-   1,
-   2,
-   3,
-   4,
-   5,
-   7
-  ],
-  "page": "/further-reading-mendel-dna-and-gene/",
-  "page_title": "Further reading: Mendel, DNA and gene editing explained"
- },
- {
-  "year": 1865,
-  "date": "1865",
-  "text": "The most substantial item in this list is the crop-breeding review, which treats the history of breeding as six eras and notes that crop breeding has shaped food supply for around 12,000 years, yet only became predictive after Mendel’s 1865–1866 pea experiments .",
-  "markers": [
-   5
-  ],
-  "page": "/further-reading-mendel-dna-and-gene/",
-  "page_title": "Further reading: Mendel, DNA and gene editing explained"
- },
- {
   "year": 1866,
   "date": "1866",
   "text": "Mendel’s work was published in 1866 and rediscovered around 1900; later work connected inheritance to chromosomes and DNA, and modern techniques have made it possible to read and edit DNA directly .",
@@ -64,6 +29,16 @@
   ],
   "page": "/genetics-and-heredity-from-mendel/",
   "page_title": "How heredity works from Mendel's peas to CRISPR"
+ },
+ {
+  "year": 1866,
+  "date": "1866",
+  "text": "Mendel's 1866 paper, Versuche über Pflanzen-Hybriden, is the starting point for discrete inheritance; read it in translation alongside a scholarly commentary rather than on its own .",
+  "markers": [
+   1
+  ],
+  "page": "/further-reading-mendel-dna-and-gene/",
+  "page_title": "Further reading: Mendel, DNA and gene editing explained"
  },
  {
   "year": 1866,
@@ -115,24 +90,33 @@
   "page_title": "Genetics learning path: from Mendel's peas to CRISPR"
  },
  {
-  "year": 2015,
-  "date": "2015",
-  "text": "At a 2015 international summit, scientists and ethicists debated “deep and disturbing questions” around diseases, designer babies and eugenics as experiments moved closer to altering human heredity .",
+  "year": 2012,
+  "date": "2012",
+  "text": "(2012), which showed that CRISPR-Cas9 could be programmed with RNA to cut a chosen DNA sequence ; Cong et al.",
   "markers": [
-   7
+   2
   ],
-  "page": "/genetics-and-heredity-from-mendel/",
-  "page_title": "How heredity works from Mendel's peas to CRISPR"
+  "page": "/further-reading-mendel-dna-and-gene/",
+  "page_title": "Further reading: Mendel, DNA and gene editing explained"
  },
  {
-  "year": 2015,
-  "date": "2015",
-  "text": "The Guardian (2015), “Scientists debate ethics of human gene editing at international summit.” A readable account of the 2015 summit and the “designer baby” and eugenics concerns; suits readers beginning the ethics module .",
+  "year": 2012,
+  "date": "2012",
+  "text": "Second, check the date and the evidence: a 2012 proof-of-principle paper and a 2019 review answer different questions.",
+  "markers": [],
+  "page": "/further-reading-mendel-dna-and-gene/",
+  "page_title": "Further reading: Mendel, DNA and gene editing explained"
+ },
+ {
+  "year": 2013,
+  "date": "2013",
+  "text": "(2013), which demonstrated editing in human and mouse cells ; and Doudna and Charpentier's 2014 review, which connects the mechanism to applications and limits .",
   "markers": [
-   7
+   3,
+   4
   ],
-  "page": "/genetics-and-heredity-from-mendel/",
-  "page_title": "How heredity works from Mendel's peas to CRISPR"
+  "page": "/further-reading-mendel-dna-and-gene/",
+  "page_title": "Further reading: Mendel, DNA and gene editing explained"
  },
  {
   "year": 2016,
@@ -147,46 +131,96 @@
  {
   "year": 2016,
   "date": "2016",
-  "text": "Author not stated (2016), “From Mendel’s discovery on pea to today’s plant genetics and breeding.” A 150th-anniversary perspective connecting Mendel’s work to modern plant breeding; useful for agricultural and botanical examples .",
+  "text": "Mendel – genetics founding father.” Places Mendel in his scientific and historical context and explains why his quantitative approach mattered; suits readers interested in the person behind the peas . “From Mendel’s discovery on pea to today’s plant genetics and breeding” (2016).",
   "markers": [
-   11
+   4
   ],
   "page": "/genetics-and-heredity-from-mendel/",
   "page_title": "How heredity works from Mendel's peas to CRISPR"
  },
  {
-  "year": 2018,
-  "date": "2018",
-  "text": "The Guardian (2018), “Carl Zimmer: ‘We shouldn’t look to our genes for a quick way to make life better’.” An interview that challenges simple genetic determinism and discusses heredity and gene editing; useful for thinking critically about hype .",
+  "year": 2019,
+  "date": "2019",
+  "text": "Pickar-Oliver and Gersbach's 2019 review in Nature Reviews Molecular Cell Biology is a clear guide to the next generation of CRISPR tools, including base and prime editing and the delivery problems that remain .",
   "markers": [
-   8
+   6
+  ],
+  "page": "/further-reading-mendel-dna-and-gene/",
+  "page_title": "Further reading: Mendel, DNA and gene editing explained"
+ },
+ {
+  "year": 2020,
+  "date": "2020",
+  "text": "The discovery of CRISPR-Cas9 as a programmable editing tool won the 2020 Nobel Prize in Chemistry for Emmanuelle Charpentier and Jennifer Doudna .",
+  "markers": [
+   13
   ],
   "page": "/genetics-and-heredity-from-mendel/",
   "page_title": "How heredity works from Mendel's peas to CRISPR"
  },
  {
-  "year": 2024,
-  "date": "2024",
-  "text": "From there, a review of crop breeding and a 2024 editorial on gene-targeted diagnostics show how far the questions have travelled .",
+  "year": 2020,
+  "date": "2020",
+  "text": "Global recommendations on the governance and oversight of human genome editing . **National Academies of Sciences, Engineering, and Medicine, Heritable Human Genome Editing (2020).** The international commission’s conclusions on the conditions under which heritable editing could ever be justified .",
   "markers": [
-   4,
+   7,
+   12
+  ],
+  "page": "/genetics-and-heredity-from-mendel/",
+  "page_title": "How heredity works from Mendel's peas to CRISPR"
+ },
+ {
+  "year": 2020,
+  "date": "2020",
+  "text": "The discovery of CRISPR-Cas9 as a programmable tool won the 2020 Nobel Prize in Chemistry for Emmanuelle Charpentier and Jennifer Doudna .",
+  "markers": [
+   13
+  ],
+  "page": "/crispr-gene-editing/",
+  "page_title": "CRISPR gene editing: what it can and cannot settle"
+ },
+ {
+  "year": 2020,
+  "date": "2020",
+  "text": "The Royal Swedish Academy of Sciences' account of the 2020 Nobel Prize in Chemistry puts the discovery in context .",
+  "markers": [
    5
   ],
   "page": "/further-reading-mendel-dna-and-gene/",
   "page_title": "Further reading: Mendel, DNA and gene editing explained"
  },
  {
-  "year": 2024,
-  "date": "2024",
-  "text": "The 2024 Frontiers editorial is much shorter but useful for showing how Mendel is framed in biomedical research.",
+  "year": 2020,
+  "date": "2020",
+  "text": "The US National Academies and the UK Royal Society's Heritable Human Genome Editing (2020) concluded that heritable editing should not be used to establish a pregnancy until precise genomic changes can be made reliably and without undesired changes .",
+  "markers": [
+   12
+  ],
+  "page": "/further-reading-mendel-dna-and-gene/",
+  "page_title": "Further reading: Mendel, DNA and gene editing explained"
+ },
+ {
+  "year": 2021,
+  "date": "2021",
+  "text": "World Health Organization, “Human genome editing” (2021).",
   "markers": [],
+  "page": "/genetics-and-heredity-from-mendel/",
+  "page_title": "How heredity works from Mendel's peas to CRISPR"
+ },
+ {
+  "year": 2021,
+  "date": "2021",
+  "text": "The World Health Organization's 2021 recommendations set out governance and oversight across nine areas, including registries, research and medical travel, and education and engagement .",
+  "markers": [
+   11
+  ],
   "page": "/further-reading-mendel-dna-and-gene/",
   "page_title": "Further reading: Mendel, DNA and gene editing explained"
  },
  {
   "year": 2025,
   "date": "2025",
-  "text": "In 2025 the US Food and Drug Administration approved gene-edited pigs resistant to porcine reproductive and respiratory syndrome, developed by the company Genus .",
+  "text": "In 2025 the US Food and Drug Administration approved an intentional genomic alteration in domestic pigs — a deletion of exon 7 of the CD163 gene, sponsored by Genus plc — intended to confer resistance to porcine reproductive and respiratory syndrome virus in homozygous animals .",
   "markers": [
    9
   ],

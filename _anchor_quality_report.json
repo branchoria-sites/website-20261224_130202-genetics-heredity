@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "links_scanned": 71,
-  "unreadable_destination_total": 22,
+  "links_scanned": 90,
+  "unreadable_destination_total": 20,
   "links": [
     {
       "page": "Genetics_and_heredity_from_Mendel_b1954e.md",
-      "anchor": "https://en.wikipedia.org/wiki/Genetics",
-      "target": "https://en.wikipedia.org/wiki/Genetics",
+      "anchor": "https://www.genome.gov/genetics-glossary",
+      "target": "https://www.genome.gov/genetics-glossary",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Genetics_and_heredity_from_Mendel_b1954e.md",
-      "anchor": "https://genetics.foundation/",
-      "target": "https://genetics.foundation/",
+      "anchor": "https://openstax.org/books/biology-2e/pages/12-introduction",
+      "target": "https://openstax.org/books/biology-2e/pages/12-introduction",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Genetics_and_heredity_from_Mendel_b1954e.md",
-      "anchor": "https://en.wikipedia.org/wiki/History\\_of\\_genetics",
-      "target": "https://en.wikipedia.org/wiki/History_of_genetics",
+      "anchor": "https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability",
+      "target": "https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability",
       "generic": false,
       "probable_mismatch": false
     },
@@ -40,29 +40,29 @@
     },
     {
       "page": "Genetics_and_heredity_from_Mendel_b1954e.md",
-      "anchor": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4385642/",
-      "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4385642/",
+      "anchor": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works",
+      "target": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Genetics_and_heredity_from_Mendel_b1954e.md",
-      "anchor": "https://www.theguardian.com/science/2015/dec/01/human-gene-editing-international-summit",
-      "target": "https://www.theguardian.com/science/2015/dec/01/human-gene-editing-international-summit",
+      "anchor": "https://www.who.int/health-topics/human-genome-editing",
+      "target": "https://www.who.int/health-topics/human-genome-editing",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Genetics_and_heredity_from_Mendel_b1954e.md",
-      "anchor": "https://www.theguardian.com/science/2018/aug/11/carl-zimmer-genetics-heredity-epigenetics-she-has-her-mothers-laugh",
-      "target": "https://www.theguardian.com/science/2018/aug/11/carl-zimmer-genetics-heredity-epigenetics-she-has-her-mothers-laugh",
+      "anchor": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
+      "target": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Genetics_and_heredity_from_Mendel_b1954e.md",
-      "anchor": "https://en.wikipedia.org/wiki/Plant\\_genetics",
-      "target": "https://en.wikipedia.org/wiki/Plant_genetics",
+      "anchor": "https://researchportal.murdoch.edu.au/esploro/outputs/journalArticle/From-Mendels-discovery-on-pea-to/991005542096707891",
+      "target": "https://researchportal.murdoch.edu.au/esploro/outputs/journalArticle/From-Mendels-discovery-on-pea-to/991005542096707891",
       "generic": false,
       "probable_mismatch": false
     },
@@ -75,50 +75,64 @@
     },
     {
       "page": "Genetics_and_heredity_from_Mendel_b1954e.md",
-      "anchor": "https://researchportal.murdoch.edu.au/esploro/outputs/journalArticle/From-Mendels-discovery-on-pea-to/991005542096707891",
-      "target": "https://researchportal.murdoch.edu.au/esploro/outputs/journalArticle/From-Mendels-discovery-on-pea-to/991005542096707891",
+      "anchor": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9335310/",
+      "target": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9335310/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Genetics_and_heredity_from_Mendel_b1954e.md",
+      "anchor": "https://www.nationalacademies.org/read/25665",
+      "target": "https://www.nationalacademies.org/read/25665",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Genetics_and_heredity_from_Mendel_b1954e.md",
+      "anchor": "https://www.nobelprize.org/prizes/chemistry/2020/press-release/",
+      "target": "https://www.nobelprize.org/prizes/chemistry/2020/press-release/",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce.md",
-      "anchor": "https://en.wikipedia.org/wiki/CRISPR\\_gene\\_editing",
-      "target": "https://en.wikipedia.org/wiki/CRISPR_gene_editing",
+      "anchor": "https://doi.org/10.1126/science.1225829",
+      "target": "https://doi.org/10.1126/science.1225829",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce.md",
-      "anchor": "https://www.hindustantimes.com/india-news/from-curing-disease-to-designer-babies-the-ethical-questions-crispr-cannot-avoid-future-101790059077880.html",
-      "target": "https://www.hindustantimes.com/india-news/from-curing-disease-to-designer-babies-the-ethical-questions-crispr-cannot-avoid-future-101790059077880.html",
+      "anchor": "https://doi.org/10.1126/science.1258096",
+      "target": "https://doi.org/10.1126/science.1258096",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce.md",
-      "anchor": "https://learningcorner.co/lesson/26174",
-      "target": "https://learningcorner.co/lesson/26174",
+      "anchor": "https://doi.org/10.1126/science.1231143",
+      "target": "https://doi.org/10.1126/science.1231143",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce.md",
-      "anchor": "https://www.technologyreview.com/2023/01/19/1067074/next-for-crispr/",
-      "target": "https://www.technologyreview.com/2023/01/19/1067074/next-for-crispr/",
+      "anchor": "https://doi.org/10.1038/nbt.3659",
+      "target": "https://doi.org/10.1038/nbt.3659",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce.md",
-      "anchor": "https://www.biologyjournal.net/archives/2026.v8.i10.A.1006/crispr-and-gene-editing-transforming-modern-zoological-research-a-review",
-      "target": "https://www.biologyjournal.net/archives/2026.v8.i10.A.1006/crispr-and-gene-editing-transforming-modern-zoological-research-a-review",
+      "anchor": "https://doi.org/10.1038/s41580-019-0131-5",
+      "target": "https://doi.org/10.1038/s41580-019-0131-5",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce.md",
-      "anchor": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2024.1279738/full",
-      "target": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2024.1279738/full",
+      "anchor": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works",
+      "target": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works",
       "generic": false,
       "probable_mismatch": false
     },
@@ -131,162 +145,232 @@
     },
     {
       "page": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce.md",
-      "anchor": "https://pged.org/wp-content/uploads/2024/08/LP\\_GenomeEditingAndCRISPR.pdf",
-      "target": "https://pged.org/wp-content/uploads/2024/08/LP_GenomeEditingAndCRISPR.pdf",
+      "anchor": "https://www.genome.gov/about-genomics/policy-issues/what-is-Genome-Editing",
+      "target": "https://www.genome.gov/about-genomics/policy-issues/what-is-Genome-Editing",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce.md",
-      "anchor": "https://www.technologyreview.com/2025/05/02/1116059/the-us-approves-crispr-pigs-for-food/",
-      "target": "https://www.technologyreview.com/2025/05/02/1116059/the-us-approves-crispr-pigs-for-food/",
+      "anchor": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/document/downloadFoi/16887",
+      "target": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/document/downloadFoi/16887",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce.md",
-      "anchor": "https://www.theukcatpeople.co.uk/post/crispr-gene-editing-ethics-medicine-interview-questions",
-      "target": "https://www.theukcatpeople.co.uk/post/crispr-gene-editing-ethics-medicine-interview-questions",
+      "anchor": "https://www.hfea.gov.uk/about-us/30th-anniversary-expert-series/embryos-genes-regulation-the-impact-of-scientific-progress-on-future-reproductive-medicine-and-the-hfea/",
+      "target": "https://www.hfea.gov.uk/about-us/30th-anniversary-expert-series/embryos-genes-regulation-the-impact-of-scientific-progress-on-future-reproductive-medicine-and-the-hfea/",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce.md",
-      "anchor": "https://orise.orau.gov/k12/documents/lesson-plans/future-in-our-genes-lesson-plan.pdf",
-      "target": "https://orise.orau.gov/k12/documents/lesson-plans/future-in-our-genes-lesson-plan.pdf",
+      "anchor": "https://www.who.int/publications/i/item/9789240030381",
+      "target": "https://www.who.int/publications/i/item/9789240030381",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce.md",
-      "anchor": "https://www.pbslearningmedia.org/resource/lesson-plan-gene-editing-and-crispr/lesson-plan-gene-editing-and-crispr/",
-      "target": "https://www.pbslearningmedia.org/resource/lesson-plan-gene-editing-and-crispr/lesson-plan-gene-editing-and-crispr/",
+      "anchor": "https://www.nationalacademies.org/read/25665",
+      "target": "https://www.nationalacademies.org/read/25665",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce.md",
+      "anchor": "https://www.nobelprize.org/prizes/chemistry/2020/press-release/",
+      "target": "https://www.nobelprize.org/prizes/chemistry/2020/press-release/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce.md",
+      "anchor": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/ethical-concerns",
+      "target": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/ethical-concerns",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce.md",
+      "anchor": "https://doi.org/10.1038/s41586-019-1711-4",
+      "target": "https://doi.org/10.1038/s41586-019-1711-4",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653.md",
-      "anchor": "https://achieve-academy.co.uk/gcse-resources/questions/edexcel-biology-genetics",
-      "target": "https://achieve-academy.co.uk/gcse-resources/questions/edexcel-biology-genetics",
+      "anchor": "https://www.genome.gov/genetics-glossary",
+      "target": "https://www.genome.gov/genetics-glossary",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653.md",
-      "anchor": "https://www.tes.com/teaching-resource/ks3-science-retrieval-practice-genetics-and-evolution-30-questions-answers-13465921",
-      "target": "https://www.tes.com/teaching-resource/ks3-science-retrieval-practice-genetics-and-evolution-30-questions-answers-13465921",
+      "anchor": "https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability",
+      "target": "https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653.md",
-      "anchor": "https://www.pearson.com/channels/genetics/explore/introduction-to-genetics/fundamentals-of-genetics/practice/1",
-      "target": "https://www.pearson.com/channels/genetics/explore/introduction-to-genetics/fundamentals-of-genetics/practice/1",
+      "anchor": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits",
+      "target": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653.md",
-      "anchor": "https://www.tes.com/teaching-resource/the-understanding-of-genetics-home-learning-worksheet-gcse-12723277",
-      "target": "https://www.tes.com/teaching-resource/the-understanding-of-genetics-home-learning-worksheet-gcse-12723277",
+      "anchor": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
+      "target": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653.md",
-      "anchor": "https://www.savemyexams.com/gcse/biology/aqa/18/topic-questions/6-inheritance-variation-and-evolution/6-3-the-development-of-understanding-of-genetics-and-evolution/exam-questions/",
-      "target": "https://www.savemyexams.com/gcse/biology/aqa/18/topic-questions/6-inheritance-variation-and-evolution/6-3-the-development-of-understanding-of-genetics-and-evolution/exam-questions/",
+      "anchor": "https://www.genome.gov/about-genomics/policy-issues/what-is-Genome-Editing",
+      "target": "https://www.genome.gov/about-genomics/policy-issues/what-is-Genome-Editing",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653.md",
-      "anchor": "https://www.bbc.co.uk/bitesize/articles/z3mhdnb",
-      "target": "https://www.bbc.co.uk/bitesize/articles/z3mhdnb",
+      "anchor": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works",
+      "target": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653.md",
-      "anchor": "https://mmerevise.co.uk/gcse-biology-revision/genetic-inheritance/",
-      "target": "https://mmerevise.co.uk/gcse-biology-revision/genetic-inheritance/",
+      "anchor": "https://www.who.int/health-topics/human-genome-editing",
+      "target": "https://www.who.int/health-topics/human-genome-editing",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653.md",
-      "anchor": "https://www.savemyexams.com/gcse/biology/aqa/18/revision-notes/6-inheritance-variation-and-evolution/6-3-the-development-of-understanding-of-genetics-and-evolution/6-3-3-the-understanding-of-genetics/",
-      "target": "https://www.savemyexams.com/gcse/biology/aqa/18/revision-notes/6-inheritance-variation-and-evolution/6-3-the-development-of-understanding-of-genetics-and-evolution/6-3-3-the-understanding-of-genetics/",
+      "anchor": "https://www.nationalacademies.org/read/25665",
+      "target": "https://www.nationalacademies.org/read/25665",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653.md",
+      "anchor": "https://www.nobelprize.org/prizes/chemistry/2020/press-release/",
+      "target": "https://www.nobelprize.org/prizes/chemistry/2020/press-release/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Genetics_and_heredity_from_Mendel_b1954e_genetics_check_understanding_b38653.md",
+      "anchor": "https://openstax.org/books/biology-2e/pages/12-introduction",
+      "target": "https://openstax.org/books/biology-2e/pages/12-introduction",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3.md",
-      "anchor": "https://en.wikipedia.org/wiki/Bibliography\\_of\\_eugenics",
-      "target": "https://en.wikipedia.org/wiki/Bibliography_of_eugenics",
+      "anchor": "http://www.mendelweb.org/MWpaptoc.html",
+      "target": "http://www.mendelweb.org/MWpaptoc.html",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3.md",
-      "anchor": "https://lohmann-breeders.com/media/2020/08/Brem\\_1.pdf",
-      "target": "https://lohmann-breeders.com/media/2020/08/Brem_1.pdf",
+      "anchor": "https://doi.org/10.1126/science.1225829",
+      "target": "https://doi.org/10.1126/science.1225829",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3.md",
-      "anchor": "https://science-x.net/post/the-history-of-genetics-from-mendels-peas-to-genome-editing",
-      "target": "https://science-x.net/post/the-history-of-genetics-from-mendels-peas-to-genome-editing",
+      "anchor": "https://doi.org/10.1126/science.1231143",
+      "target": "https://doi.org/10.1126/science.1231143",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3.md",
-      "anchor": "https://www.frontiersin.org/journals/molecular-medicine/articles/10.3389/fmmed.2024.1366963/full",
-      "target": "https://www.frontiersin.org/journals/molecular-medicine/articles/10.3389/fmmed.2024.1366963/full",
+      "anchor": "https://doi.org/10.1126/science.1258096",
+      "target": "https://doi.org/10.1126/science.1258096",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3.md",
-      "anchor": "https://www.biochemjournal.com/special-issue/2026.v10.i12S.D.11266/from-mendel-to-genome-editing-how-crop-breeding-strategies-evolved-and-where-they-are-heading",
-      "target": "https://www.biochemjournal.com/special-issue/2026.v10.i12S.D.11266/from-mendel-to-genome-editing-how-crop-breeding-strategies-evolved-and-where-they-are-heading",
+      "anchor": "https://www.nobelprize.org/prizes/chemistry/2020/press-release/",
+      "target": "https://www.nobelprize.org/prizes/chemistry/2020/press-release/",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3.md",
-      "anchor": "https://journalofscientificexploration.org/index.php/jse/article/view/294",
-      "target": "https://journalofscientificexploration.org/index.php/jse/article/view/294",
+      "anchor": "https://doi.org/10.1038/s41580-019-0131-5",
+      "target": "https://doi.org/10.1038/s41580-019-0131-5",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3.md",
-      "anchor": "https://www.biochemjournal.com/archives/2026/vol10issue12S/PartD/S-10-12-26-356.pdf",
-      "target": "https://www.biochemjournal.com/archives/2026/vol10issue12S/PartD/S-10-12-26-356.pdf",
+      "anchor": "https://www.simonandschuster.com/books/The-Gene/Siddhartha-Mukherjee/9781476733524",
+      "target": "https://www.simonandschuster.com/books/The-Gene/Siddhartha-Mukherjee/9781476733524",
       "generic": false,
       "probable_mismatch": false
     },
     {
-      "page": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463.md",
-      "anchor": "https://www.bioexplorer.net/biology-glossary/genetics/",
-      "target": "https://www.bioexplorer.net/biology-glossary/genetics/",
+      "page": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3.md",
+      "anchor": "https://www.simonandschuster.com/books/The-Code-Breaker/Walter-Isaacson/9781982115869",
+      "target": "https://www.simonandschuster.com/books/The-Code-Breaker/Walter-Isaacson/9781982115869",
       "generic": false,
       "probable_mismatch": false
     },
     {
-      "page": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463.md",
-      "anchor": "https://www.tes.com/teaching-resource/biology-glossary-36-genetic-engineering-and-biotechnology-300-key-terms-gcse-igcse-and-as-a-level-13606738",
-      "target": "https://www.tes.com/teaching-resource/biology-glossary-36-genetic-engineering-and-biotechnology-300-key-terms-gcse-igcse-and-as-a-level-13606738",
+      "page": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3.md",
+      "anchor": "https://www.routledge.com/How-we-Get-Mendel-Wrong-and-Why-it-Matters-Challenging-the-narrative-of-Mendelian-genetics/Kampourakis/p/book/9781032456904",
+      "target": "https://www.routledge.com/How-we-Get-Mendel-Wrong-and-Why-it-Matters-Challenging-the-narrative-of-Mendelian-genetics/Kampourakis/p/book/9781032456904",
       "generic": false,
       "probable_mismatch": false
     },
     {
-      "page": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463.md",
-      "anchor": "https://www.genome.gov/sites/default/files/media/files/2022-05/NHGRI-Talking-Glossary.pdf",
-      "target": "https://www.genome.gov/sites/default/files/media/files/2022-05/NHGRI-Talking-Glossary.pdf",
+      "page": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3.md",
+      "anchor": "https://www.genome.gov/genetics-glossary",
+      "target": "https://www.genome.gov/genetics-glossary",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3.md",
+      "anchor": "https://openstax.org/books/biology-2e/pages/12-introduction",
+      "target": "https://openstax.org/books/biology-2e/pages/12-introduction",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3.md",
+      "anchor": "https://www.who.int/publications/i/item/9789240030381",
+      "target": "https://www.who.int/publications/i/item/9789240030381",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3.md",
+      "anchor": "https://www.nationalacademies.org/read/25665",
+      "target": "https://www.nationalacademies.org/read/25665",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3.md",
+      "anchor": "https://www.hfea.gov.uk/about-us/30th-anniversary-expert-series/embryos-genes-regulation-the-impact-of-scientific-progress-on-future-reproductive-medicine-and-the-hfea/",
+      "target": "https://www.hfea.gov.uk/about-us/30th-anniversary-expert-series/embryos-genes-regulation-the-impact-of-scientific-progress-on-future-reproductive-medicine-and-the-hfea/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Genetics_and_heredity_from_Mendel_b1954e_genetics_further_reading_b1c6f3.md",
+      "anchor": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/ethical-concerns",
+      "target": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/ethical-concerns",
       "generic": false,
       "probable_mismatch": false
     },
@@ -299,6 +383,20 @@
     },
     {
       "page": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463.md",
+      "anchor": "https://openstax.org/books/biology-2e/pages/12-introduction",
+      "target": "https://openstax.org/books/biology-2e/pages/12-introduction",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463.md",
+      "anchor": "https://www.genome.gov/sites/default/files/media/files/2022-05/NHGRI-Talking-Glossary.pdf",
+      "target": "https://www.genome.gov/sites/default/files/media/files/2022-05/NHGRI-Talking-Glossary.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463.md",
       "anchor": "https://mymds.bham.ac.uk/genetics/glossary.htm",
       "target": "https://mymds.bham.ac.uk/genetics/glossary.htm",
       "generic": false,
@@ -306,8 +404,8 @@
     },
     {
       "page": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463.md",
-      "anchor": "https://precisionplants.co.uk/science/genetics/glossary",
-      "target": "https://precisionplants.co.uk/science/genetics/glossary",
+      "anchor": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits",
+      "target": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits",
       "generic": false,
       "probable_mismatch": false
     },
@@ -320,57 +418,64 @@
     },
     {
       "page": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463.md",
-      "anchor": "https://kortexdna.com/learn/genes/genetics-glossary",
-      "target": "https://kortexdna.com/learn/genes/genetics-glossary",
+      "anchor": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
+      "target": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463.md",
-      "anchor": "https://www.technologynetworks.com/proteomics/news/nhgri-launches-improved-online-talking-glossary-of-genetic-terms-203215",
-      "target": "https://www.technologynetworks.com/proteomics/news/nhgri-launches-improved-online-talking-glossary-of-genetic-terms-203215",
+      "anchor": "https://www.genome.gov/about-genomics/policy-issues/what-is-Genome-Editing",
+      "target": "https://www.genome.gov/about-genomics/policy-issues/what-is-Genome-Editing",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463.md",
-      "anchor": "https://archive.cdc.gov/www\\_cdc\\_gov/genomics/about/glossary.htm",
-      "target": "https://archive.cdc.gov/www_cdc_gov/genomics/about/glossary.htm",
+      "anchor": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works",
+      "target": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463.md",
-      "anchor": "https://pdsa.org/genetics-glossary",
-      "target": "https://pdsa.org/genetics-glossary",
+      "anchor": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/ethical-concerns",
+      "target": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/ethical-concerns",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463.md",
-      "anchor": "https://en.wikipedia.org/wiki/Glossary\\_of\\_cellular\\_and\\_molecular\\_biology\\_%280%E2%80%93L%29",
-      "target": "https://en.wikipedia.org/wiki/Glossary_of_cellular_and_molecular_biology_%280%E2%80%93L%29",
+      "anchor": "https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability",
+      "target": "https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463.md",
-      "anchor": "https://en.wikipedia.org/wiki/Outline\\_of\\_biology",
-      "target": "https://en.wikipedia.org/wiki/Outline_of_biology",
+      "anchor": "https://www.nobelprize.org/prizes/chemistry/2020/press-release/",
+      "target": "https://www.nobelprize.org/prizes/chemistry/2020/press-release/",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2.md",
-      "anchor": "https://www.hilarispublisher.com/open-access/genetics-in-the-modern-era-from-mendel-to-crispr.pdf",
-      "target": "https://www.hilarispublisher.com/open-access/genetics-in-the-modern-era-from-mendel-to-crispr.pdf",
+      "anchor": "Glossary",
+      "target": "/genetics-glossary-alleles-genotypes/",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2.md",
-      "anchor": "https://www.piqcue.com/genetics/roadmap/",
-      "target": "https://www.piqcue.com/genetics/roadmap/",
+      "anchor": "https://www.genome.gov/genetics-glossary",
+      "target": "https://www.genome.gov/genetics-glossary",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2.md",
+      "anchor": "https://openstax.org/books/biology-2e/pages/12-introduction",
+      "target": "https://openstax.org/books/biology-2e/pages/12-introduction",
       "generic": false,
       "probable_mismatch": false
     },
@@ -390,8 +495,8 @@
     },
     {
       "page": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2.md",
-      "anchor": "https://www.bbc.co.uk/bitesize/guides/z2rm3k7/revision/3",
-      "target": "https://www.bbc.co.uk/bitesize/guides/z2rm3k7/revision/3",
+      "anchor": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
+      "target": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
       "generic": false,
       "probable_mismatch": false
     },
@@ -404,15 +509,15 @@
     },
     {
       "page": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2.md",
-      "anchor": "https://www.thenational.academy/teachers/programmes/biology-secondary-ks4-higher-aqa/units/inheritance-genotype-and-phenotype/lessons/explaining-inheritance-mendel-and-beyond",
-      "target": "https://www.thenational.academy/teachers/programmes/biology-secondary-ks4-higher-aqa/units/inheritance-genotype-and-phenotype/lessons/explaining-inheritance-mendel-and-beyond",
+      "anchor": "https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability",
+      "target": "https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2.md",
-      "anchor": "https://curriculumlibrary.nshcs.org.uk/stp/specialty/SLS4-2-22/",
-      "target": "https://curriculumlibrary.nshcs.org.uk/stp/specialty/SLS4-2-22/",
+      "anchor": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works",
+      "target": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works",
       "generic": false,
       "probable_mismatch": false
     },
@@ -424,37 +529,65 @@
       "probable_mismatch": false
     },
     {
-      "page": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133.md",
-      "anchor": "https://raider.pressbooks.pub/biology1/chapter/9-punnett-squares/",
-      "target": "https://raider.pressbooks.pub/biology1/chapter/9-punnett-squares/",
+      "page": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2.md",
+      "anchor": "https://www.nobelprize.org/prizes/chemistry/2020/press-release/",
+      "target": "https://www.nobelprize.org/prizes/chemistry/2020/press-release/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2.md",
+      "anchor": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits",
+      "target": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Genetics_and_heredity_from_Mendel_b1954e_genetics_learning_path_d3a7a2.md",
+      "anchor": "https://www.who.int/health-topics/human-genome-editing",
+      "target": "https://www.who.int/health-topics/human-genome-editing",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133.md",
-      "anchor": "https://www.bbc.co.uk/bitesize/guides/z2rm3k7/revision/3",
-      "target": "https://www.bbc.co.uk/bitesize/guides/z2rm3k7/revision/3",
+      "anchor": "https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability",
+      "target": "https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133.md",
-      "anchor": "https://www.tes.com/en-au/teaching-resource/punnett-square-worksheet-mendel-pea-plants-phenotype-and-genotype-13683111",
-      "target": "https://www.tes.com/en-au/teaching-resource/punnett-square-worksheet-mendel-pea-plants-phenotype-and-genotype-13683111",
+      "anchor": "https://www.nature.com/scitable/topicpage/gregor-mendel-and-the-principles-of-inheritance-593/",
+      "target": "https://www.nature.com/scitable/topicpage/gregor-mendel-and-the-principles-of-inheritance-593/",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133.md",
-      "anchor": "https://www.bbc.co.uk/bitesize/guides/z2rm3k7/revision/5",
-      "target": "https://www.bbc.co.uk/bitesize/guides/z2rm3k7/revision/5",
+      "anchor": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits",
+      "target": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133.md",
-      "anchor": "https://punnettsquares.com/punnett-square-practice-problems",
-      "target": "https://punnettsquares.com/punnett-square-practice-problems",
+      "anchor": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
+      "target": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133.md",
+      "anchor": "Glossary",
+      "target": "/genetics-glossary-alleles-genotypes/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133.md",
+      "anchor": "https://www.genome.gov/genetics-glossary",
+      "target": "https://www.genome.gov/genetics-glossary",
       "generic": false,
       "probable_mismatch": false
     },
@@ -467,29 +600,29 @@
     },
     {
       "page": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133.md",
-      "anchor": "https://preply.com/en/blog/mendelian-genetics/",
-      "target": "https://preply.com/en/blog/mendelian-genetics/",
+      "anchor": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works",
+      "target": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133.md",
-      "anchor": "https://www.tes.com/teaching-resource/b6-08-development-of-genetics-aqa-gcse-biology-13585439",
-      "target": "https://www.tes.com/teaching-resource/b6-08-development-of-genetics-aqa-gcse-biology-13585439",
+      "anchor": "http://www.mendelweb.org/MWpaptoc.html",
+      "target": "http://www.mendelweb.org/MWpaptoc.html",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133.md",
-      "anchor": "https://en.wikipedia.org/wiki/Punnett\\_square",
-      "target": "https://en.wikipedia.org/wiki/Punnett_square",
+      "anchor": "https://www.nature.com/scitable/topicpage/gregor-mendel-a-private-scientist-6618227/",
+      "target": "https://www.nature.com/scitable/topicpage/gregor-mendel-a-private-scientist-6618227/",
       "generic": false,
       "probable_mismatch": false
     },
     {
       "page": "Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133.md",
-      "anchor": "https://www.thenational.academy/teachers/programmes/biology-secondary-ks4-higher-aqa/units/inheritance-genotype-and-phenotype/lessons/models-of-single-gene-inheritance-punnett-squares",
-      "target": "https://www.thenational.academy/teachers/programmes/biology-secondary-ks4-higher-aqa/units/inheritance-genotype-and-phenotype/lessons/models-of-single-gene-inheritance-punnett-squares",
+      "anchor": "https://openstax.org/books/biology-2e/pages/12-introduction",
+      "target": "https://openstax.org/books/biology-2e/pages/12-introduction",
       "generic": false,
       "probable_mismatch": false
     },
