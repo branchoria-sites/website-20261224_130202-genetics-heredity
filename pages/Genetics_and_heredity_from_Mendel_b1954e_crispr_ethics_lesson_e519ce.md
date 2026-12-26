@@ -487,8 +487,8 @@ next_link:
   permalink: /further-reading-mendel-dna-and-gene/
   short_title: Further Reading
   heading_title: 'Further reading: Mendel, DNA and gene editing explained'
-date: '2026-12-25 22:47:26'
-last_modified_at: '2026-12-25 22:47:26'
+date: '2026-12-26 01:52:52'
+last_modified_at: '2026-12-26 01:52:52'
 header:
   og_image: /assets/images/Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce-overview-social-4a8fc516c2.jpg
   preview_image: /assets/images/Genetics_and_heredity_from_Mendel_b1954e_crispr_ethics_lesson_e519ce-overview.webp
@@ -541,8 +541,56 @@ role_data:
   - Let the cell repair the break. Ideally the repair rewrites the faulty base; in practice it may instead introduce small insertions or deletions, or leave the DNA unchanged. The outcome depends on the repair route the cell takes, which is why the cut alone is not the edit.
   heading: 'CRISPR gene editing: what it can and cannot settle'
 source_count: 15
+site_identity:
+  version: 1
+  key: course
+  label: Course
+  kicker: Course
+  aria_label: Course contents
+  at_a_glance: Lesson at a glance
+  nav:
+    branch_kicker: Course navigation
+    branch_heading: Course navigation
+  role: lesson
+  heading: Course contents
+  position_label: Lesson
+  steps:
+  - title: How heredity works from Mendel's peas to CRISPR
+    permalink: /genetics-and-heredity-from-mendel/
+    role: overview
+    current: false
+  - title: Learning Path
+    permalink: /genetics-learning-path-from-mendels-peas/
+    role: learning_path
+    current: false
+  - title: CRISPR Lesson
+    permalink: /crispr-gene-editing/
+    role: lesson
+    current: true
+  - title: Self Test
+    permalink: /self-test/
+    role: check_understanding
+    current: false
+  - title: Glossary
+    permalink: /genetics-glossary-alleles-genotypes/
+    role: glossary
+    current: false
+  - title: Mendel Lesson
+    permalink: /mendels-pea-crosses-what-punnett-squares/
+    role: glossary
+    current: false
+  - title: Further Reading
+    permalink: /further-reading-mendel-dna-and-gene/
+    role: further_reading
+    current: false
+  previous:
+    title: Learning Path
+    permalink: /genetics-learning-path-from-mendels-peas/
+  next:
+    title: Self Test
+    permalink: /self-test/
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 26 December 2026</span></p>
 
 <!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search retrieval=enabled sources=14 grounding=retrieved citations=from-retrieved-sources -->
 
@@ -564,11 +612,11 @@ By the end of this lesson you should be able to:
 
 <!-- HIERARCHY_NAV_START -->
 
-<aside class="related-reports" aria-label="Related pages">
-<h2>Follow this branch</h2>
+<aside class="related-reports" aria-label="Course navigation">
+<h2>Course navigation</h2>
 <div class="related-reports-grid">
 <section class="related-reports-section related-reports-section-closest">
-<h3>More in this section</h3>
+<h3>Other lessons in this course</h3>
 <ul>
 <li><a href="{{ '/mendels-pea-crosses-what-punnett-squares/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Mendel Lesson</span><span class="article-branch-link-heading">Mendel&#x27;s pea crosses: what Punnett squares can predict</span></a></li>
 <li><a href="{{ '/further-reading-mendel-dna-and-gene/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Further Reading</span><span class="article-branch-link-heading">Further reading: Mendel, DNA and gene editing explained</span></a></li>

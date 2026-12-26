@@ -490,8 +490,8 @@ next_link:
   permalink: /genetics-learning-path-from-mendels-peas/
   short_title: Learning Path
   heading_title: 'Genetics learning path: from Mendel''s peas to CRISPR'
-date: '2026-12-25 22:47:30'
-last_modified_at: '2026-12-25 22:47:30'
+date: '2026-12-26 01:52:46'
+last_modified_at: '2026-12-26 01:52:46'
 header:
   og_image: /assets/images/Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463-overview-social-c74ecaeed3.jpg
   preview_image: /assets/images/Genetics_and_heredity_from_Mendel_b1954e_genetics_glossary_4b4463-overview.webp
@@ -624,8 +624,56 @@ role_data:
   - Each entry is short enough to scan quickly, with examples and contrasts where they help.
   heading: 'Genetics glossary: alleles, genotypes and CRISPR explained'
 source_count: 12
+site_identity:
+  version: 1
+  key: course
+  label: Course
+  kicker: Course
+  aria_label: Course contents
+  at_a_glance: Lesson at a glance
+  nav:
+    branch_kicker: Course navigation
+    branch_heading: Course navigation
+  role: glossary
+  heading: Course contents
+  position_label: Step 5 of 7
+  steps:
+  - title: How heredity works from Mendel's peas to CRISPR
+    permalink: /genetics-and-heredity-from-mendel/
+    role: overview
+    current: false
+  - title: Learning Path
+    permalink: /genetics-learning-path-from-mendels-peas/
+    role: learning_path
+    current: false
+  - title: CRISPR Lesson
+    permalink: /crispr-gene-editing/
+    role: lesson
+    current: false
+  - title: Self Test
+    permalink: /self-test/
+    role: check_understanding
+    current: false
+  - title: Glossary
+    permalink: /genetics-glossary-alleles-genotypes/
+    role: glossary
+    current: true
+  - title: Mendel Lesson
+    permalink: /mendels-pea-crosses-what-punnett-squares/
+    role: glossary
+    current: false
+  - title: Further Reading
+    permalink: /further-reading-mendel-dna-and-gene/
+    role: further_reading
+    current: false
+  previous:
+    title: Self Test
+    permalink: /self-test/
+  next:
+    title: Mendel Lesson
+    permalink: /mendels-pea-crosses-what-punnett-squares/
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 26 December 2026</span></p>
 
 <!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search retrieval=enabled sources=13 grounding=retrieved citations=from-retrieved-sources -->
 
@@ -643,11 +691,11 @@ This glossary explains the core vocabulary of [genetics and heredity]({{ 'geneti
 
 <!-- HIERARCHY_NAV_START -->
 
-<aside class="related-reports" aria-label="Related pages">
-<h2>Follow this branch</h2>
+<aside class="related-reports" aria-label="Course navigation">
+<h2>Course navigation</h2>
 <div class="related-reports-grid">
 <section class="related-reports-section related-reports-section-closest">
-<h3>More in this section</h3>
+<h3>Other lessons in this course</h3>
 <ul>
 <li><a href="{{ '/further-reading-mendel-dna-and-gene/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Further Reading</span><span class="article-branch-link-heading">Further reading: Mendel, DNA and gene editing explained</span></a></li>
 <li><a href="{{ '/crispr-gene-editing/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">CRISPR Lesson</span><span class="article-branch-link-heading">CRISPR gene editing: what it can and cannot settle</span></a></li>

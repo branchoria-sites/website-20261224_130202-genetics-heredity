@@ -450,9 +450,9 @@ sibling_links:
 branch_preview_limit: 99
 up_link:
   basename: Genetics_and_heredity_from_Mendel_b1954e
-  title: Genetics and heredity from Mendel to gene editing
+  title: How heredity works from Mendel's peas to CRISPR
   permalink: /genetics-and-heredity-from-mendel/
-  short_title: Genetics and heredity from Mendel to gene editing
+  short_title: How heredity works from Mendel's peas to CRISPR
   heading_title: How heredity works from Mendel's peas to CRISPR
 toc_items:
 - level: 2
@@ -502,8 +502,8 @@ next_link:
   permalink: /self-test/
   short_title: Self Test
   heading_title: 'Check your understanding: genetics questions and explained answers'
-date: '2026-12-25 22:47:51'
-last_modified_at: '2026-12-25 22:47:51'
+date: '2026-12-26 01:53:04'
+last_modified_at: '2026-12-26 01:53:04'
 header:
   og_image: /assets/images/Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133-overview-social-2346b1935a.jpg
   preview_image: /assets/images/Genetics_and_heredity_from_Mendel_b1954e_mendel_punnett_square_lesson_ce1133-overview.webp
@@ -573,8 +573,56 @@ role_data:
   - identify the assumptions and common mistakes that make Punnett-square answers go wrong.
   heading: 'Mendel''s pea crosses: what Punnett squares can predict'
 source_count: 11
+site_identity:
+  version: 1
+  key: course
+  label: Course
+  kicker: Course
+  aria_label: Course contents
+  at_a_glance: Lesson at a glance
+  nav:
+    branch_kicker: Course navigation
+    branch_heading: Course navigation
+  role: glossary
+  heading: Course contents
+  position_label: Step 6 of 7
+  steps:
+  - title: How heredity works from Mendel's peas to CRISPR
+    permalink: /genetics-and-heredity-from-mendel/
+    role: overview
+    current: false
+  - title: Learning Path
+    permalink: /genetics-learning-path-from-mendels-peas/
+    role: learning_path
+    current: false
+  - title: CRISPR Lesson
+    permalink: /crispr-gene-editing/
+    role: lesson
+    current: false
+  - title: Self Test
+    permalink: /self-test/
+    role: check_understanding
+    current: false
+  - title: Glossary
+    permalink: /genetics-glossary-alleles-genotypes/
+    role: glossary
+    current: false
+  - title: Mendel Lesson
+    permalink: /mendels-pea-crosses-what-punnett-squares/
+    role: glossary
+    current: true
+  - title: Further Reading
+    permalink: /further-reading-mendel-dna-and-gene/
+    role: further_reading
+    current: false
+  previous:
+    title: Glossary
+    permalink: /genetics-glossary-alleles-genotypes/
+  next:
+    title: Further Reading
+    permalink: /further-reading-mendel-dna-and-gene/
 ---
-<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 25 December 2026</span></p>
+<p class="article-attribution" data-article-attribution="1"><span class="attribution-updated" data-attribution-updated="1">Updated 26 December 2026</span></p>
 
 <!-- phoenix-provider: api model=deepseek-v4.1-flash-free mode=thinking+web_search requested_mode=thinking+web_search retrieval=enabled sources=12 grounding=retrieved citations=from-retrieved-sources -->
 
@@ -599,17 +647,17 @@ To predict the offspring of a simple single-gene cross, give each allele a lette
 
 <!-- HIERARCHY_NAV_START -->
 
-<aside class="related-reports" aria-label="Related pages">
-<h2>Follow this branch</h2>
+<aside class="related-reports" aria-label="Course navigation">
+<h2>Course navigation</h2>
 <div class="related-reports-grid">
 <section class="related-reports-section related-reports-section-closest">
-<h3>More in this section</h3>
+<h3>Other lessons in this course</h3>
 <ul>
-<li><a href="{{ '/genetics-glossary-alleles-genotypes/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Glossary</span><span class="article-branch-link-heading">Genetics glossary: alleles, genotypes and CRISPR explained</span></a></li>
-<li><a href="{{ '/crispr-gene-editing/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">CRISPR Lesson</span><span class="article-branch-link-heading">CRISPR gene editing: what it can and cannot settle</span></a></li>
 <li><a href="{{ '/genetics-and-heredity-from-mendel/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Genetics and heredity from Mendel to gene editing</span><span class="article-branch-link-heading">How heredity works from Mendel&#x27;s peas to CRISPR</span></a></li>
-<li><a href="{{ '/further-reading-mendel-dna-and-gene/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Further Reading</span><span class="article-branch-link-heading">Further reading: Mendel, DNA and gene editing explained</span></a></li>
 <li><a href="{{ '/genetics-learning-path-from-mendels-peas/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Learning Path</span><span class="article-branch-link-heading">Genetics learning path: from Mendel&#x27;s peas to CRISPR</span></a></li>
+<li><a href="{{ '/crispr-gene-editing/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">CRISPR Lesson</span><span class="article-branch-link-heading">CRISPR gene editing: what it can and cannot settle</span></a></li>
+<li><a href="{{ '/further-reading-mendel-dna-and-gene/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Further Reading</span><span class="article-branch-link-heading">Further reading: Mendel, DNA and gene editing explained</span></a></li>
+<li><a href="{{ '/self-test/' | relative_url }}" data-phoenix-title-provenance="slug"><span class="article-branch-link-short">Self Test</span><span class="article-branch-link-heading">Check your understanding: genetics questions and explained answers</span></a></li>
 </ul>
 </section>
 </div>

@@ -8,6 +8,8 @@
   "home_shape_selection_strategy": "legacy-resolvers",
   "copy_policy": "polished",
   "hero_title": "How heredity works from Mendel's peas to CRISPR",
-  "hero_description": "A practical guide to How heredity works from Mendel's peas to CRISPR, from the main overview to focused routes through the topic.",
-  "weak_landing_copy": []
+  "hero_description": "Genetics is the study of genes, genetic variation and heredity: how biological information is passed from one generation to the next and how it helps shape an organism’s traits. The field’s central insight is that inheritance comes in discrete units, written in a chemical code that nearly all living things read in the same way.",
+  "weak_landing_copy": [
+    "unbalanced curly single quote in lead copy (0 opening, 2 closing)"
+  ]
 }

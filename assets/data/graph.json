@@ -641,11 +641,6 @@
   },
   {
    "source": "/further-reading-mendel-dna-and-gene/",
-   "target": "/genetics-and-heredity-from-mendel/",
-   "kind": "links_to"
-  },
-  {
-   "source": "/further-reading-mendel-dna-and-gene/",
    "target": "/genetics-glossary-alleles-genotypes/",
    "kind": "links_to"
   },
@@ -1307,6 +1302,11 @@
   {
    "source": "/mendels-pea-crosses-what-punnett-squares/",
    "target": "/genetics-learning-path-from-mendels-peas/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/mendels-pea-crosses-what-punnett-squares/",
+   "target": "/self-test/",
    "kind": "links_to"
   },
   {

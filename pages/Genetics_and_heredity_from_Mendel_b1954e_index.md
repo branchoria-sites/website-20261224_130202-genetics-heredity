@@ -12,8 +12,8 @@ permalink: /genetics-and-heredity-from-mendel-to-gene-editing/contents/
 description: Guide to sub-topic pages of Genetics and heredity from Mendel to gene
   editing, covering CRISPR Lesson, Self Test and Further Reading and more.
 breadcrumb_title: 'Genetics and heredity from Mendel to gene editing: All Topics'
-date: '2026-12-25 22:45:45'
-last_modified_at: '2026-12-25 22:45:45'
+date: '2026-12-26 01:52:22'
+last_modified_at: '2026-12-26 01:52:22'
 media_optional: true
 layout: default
 is_topic_index: true
